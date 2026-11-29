@@ -19,4 +19,6 @@
 
 修改 `catalog.json` 后运行 `node scripts/sync-catalog.cjs`，同步首页内嵌数据与无脚本目录。
 
+`handbook/index.html#mode-focus-priority` 为现行四模式执行摘要。原混排模块完整保存在 `handbook/history/mode-budgets-2026-11-22.html`，旧确认分档与共用额度不再占据当前摘要；历史页仅供追溯，不用于下单。
+
 这是个人研究与执行纪律归档，不是投资建议、收益保证或对第三方业绩的独立审计。

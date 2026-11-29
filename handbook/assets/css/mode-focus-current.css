@@ -1,0 +1,310 @@
+/* 资料站 #mode-focus-priority 现行执行摘要样式（全部选择器严格限定于 #mode-focus-priority） */
+
+#mode-focus-priority {
+  --mfc-ink: #1b2220;
+  --mfc-ink-soft: #3a4440;
+  --mfc-muted: #5c6864;
+  --mfc-line: #dbe1dd;
+  --mfc-line-strong: #bac4be;
+  --mfc-surface: #ffffff;
+  --mfc-surface-soft: #f3f5f4;
+  --mfc-green: #17634f;
+  --mfc-green-soft: #ecf5f1;
+  --mfc-blue: #075fad;
+  --mfc-blue-soft: #edf4fb;
+  --mfc-red: #9e2a38;
+  --mfc-red-soft: #fdf2f3;
+
+  border: 0;
+  border-top: 2px solid var(--mfc-green);
+  border-bottom: 1px solid var(--mfc-line);
+  border-radius: 0;
+  margin: 22px 0 32px;
+  padding: 24px 0 26px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--mfc-ink);
+  font-size: 15px;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+#mode-focus-priority h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.38;
+  letter-spacing: 0;
+  color: var(--mfc-ink);
+}
+
+#mode-focus-priority p {
+  margin: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--mfc-ink-soft);
+}
+
+#mode-focus-priority strong {
+  color: var(--mfc-ink);
+}
+
+#mode-focus-priority a {
+  color: var(--mfc-blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+#mode-focus-priority a:hover {
+  color: #054986;
+}
+
+#mode-focus-priority a:focus-visible {
+  outline: 3px solid var(--mfc-blue);
+  outline-offset: 2px;
+}
+
+#mode-focus-priority .mfc-note {
+  color: var(--mfc-muted);
+  font-size: 14px;
+}
+
+/* 4 行现行模式对照表 */
+#mode-focus-priority .mfc-table-wrap {
+  margin: 14px 0 18px;
+  max-width: 100%;
+  overflow-x: visible;
+}
+
+#mode-focus-priority .mfc-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: var(--mfc-surface);
+  border-top: 2px solid var(--mfc-ink);
+  border-bottom: 1px solid var(--mfc-ink);
+  font-size: 14.5px;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+#mode-focus-priority .mfc-table thead th {
+  padding: 10px 12px;
+  background: var(--mfc-surface-soft);
+  border-bottom: 1px solid var(--mfc-line-strong);
+  border-right: 1px solid var(--mfc-line);
+  color: var(--mfc-ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+}
+
+#mode-focus-priority .mfc-table thead th:nth-child(1) { width: 22%; }
+#mode-focus-priority .mfc-table thead th:nth-child(2) { width: 9%; }
+#mode-focus-priority .mfc-table thead th:nth-child(3) { width: 39%; }
+#mode-focus-priority .mfc-table thead th:nth-child(4) { width: 30%; }
+
+#mode-focus-priority .mfc-table tbody th,
+#mode-focus-priority .mfc-table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid var(--mfc-line);
+  border-right: 1px solid var(--mfc-line);
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--mfc-ink-soft);
+}
+
+#mode-focus-priority .mfc-table th:last-child,
+#mode-focus-priority .mfc-table td:last-child {
+  border-right: 0;
+}
+
+#mode-focus-priority .mfc-table tbody tr:last-child th,
+#mode-focus-priority .mfc-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#mode-focus-priority .mfc-table tbody th[scope="row"] {
+  background: var(--mfc-surface-soft);
+  color: var(--mfc-ink);
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+#mode-focus-priority .mfc-table tbody th[scope="row"] small {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mfc-muted);
+}
+
+#mode-focus-priority .mfc-table tbody tr[data-tier="main1"] th[scope="row"] {
+  background: var(--mfc-green-soft);
+  border-left: 1px solid var(--mfc-green);
+}
+#mode-focus-priority .mfc-table tbody tr[data-tier="main1"] th[scope="row"] small,
+#mode-focus-priority .mfc-table tbody tr[data-tier="main1"] .mfc-pct {
+  color: var(--mfc-green);
+}
+
+#mode-focus-priority .mfc-table tbody tr[data-tier="main2"] th[scope="row"] {
+  background: var(--mfc-blue-soft);
+  border-left: 1px solid var(--mfc-blue);
+}
+#mode-focus-priority .mfc-table tbody tr[data-tier="main2"] th[scope="row"] small,
+#mode-focus-priority .mfc-table tbody tr[data-tier="main2"] .mfc-pct {
+  color: var(--mfc-blue);
+}
+
+#mode-focus-priority .mfc-pct {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 16px;
+  font-weight: 750;
+  color: var(--mfc-ink);
+  white-space: nowrap;
+}
+
+/* 表后风控顺序（三步 ol）与核心禁令 */
+#mode-focus-priority .mfc-guard {
+  margin: 0 0 14px;
+  padding: 12px 16px;
+  border-left: 1px solid var(--mfc-red);
+  background: var(--mfc-red-soft);
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--mfc-ink-soft);
+}
+
+#mode-focus-priority .mfc-steps {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  counter-reset: mfc-step;
+}
+
+#mode-focus-priority .mfc-steps li {
+  counter-increment: mfc-step;
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr);
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(158, 42, 56, 0.14);
+  font-size: 14px;
+}
+
+#mode-focus-priority .mfc-steps li:last-child {
+  border-bottom: 0;
+}
+
+#mode-focus-priority .mfc-steps li strong::before {
+  content: counter(mfc-step) ". ";
+  color: var(--mfc-red);
+}
+
+#mode-focus-priority .mfc-guard-ban {
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px solid rgba(158, 42, 56, 0.22);
+  font-size: 14px;
+}
+
+#mode-focus-priority .mfc-guard-ban strong {
+  color: var(--mfc-red);
+}
+
+#mode-focus-priority .mfc-risk-threshold {
+  color: var(--mfc-red);
+}
+
+/* 末尾最多 3 个链接 */
+#mode-focus-priority .mfc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0;
+  padding-top: 4px;
+  font-size: 14px;
+}
+
+#mode-focus-priority .mfc-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-weight: 600;
+}
+
+/* 移动端 <=700px：按模式纵向条目，字号 >=14px，零横溢出 */
+@media (max-width: 700px) {
+  #mode-focus-priority {
+    padding: 20px 0 22px;
+  }
+
+  #mode-focus-priority h2 {
+    font-size: 20px;
+  }
+
+  #mode-focus-priority .mfc-table {
+    display: block;
+    table-layout: auto;
+    border-top: 1px solid var(--mfc-line-strong);
+    border-bottom: 1px solid var(--mfc-line-strong);
+  }
+
+  #mode-focus-priority .mfc-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  #mode-focus-priority .mfc-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  #mode-focus-priority .mfc-table tbody tr {
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--mfc-line-strong);
+  }
+
+  #mode-focus-priority .mfc-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  #mode-focus-priority .mfc-table tbody th[scope="row"] {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border: 0;
+    border-left: 1px solid var(--mfc-line-strong);
+    font-size: 15px;
+  }
+
+  #mode-focus-priority .mfc-steps li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  #mode-focus-priority .mfc-table tbody td {
+    display: block;
+    width: 100%;
+    padding: 5px 2px;
+    border: 0;
+    font-size: 14px;
+  }
+
+  #mode-focus-priority .mfc-table tbody td[data-label]::before {
+    content: attr(data-label) "：";
+    font-weight: 700;
+    color: var(--mfc-muted);
+  }
+}

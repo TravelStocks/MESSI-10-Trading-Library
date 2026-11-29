@@ -8,20 +8,20 @@ const html = read('index.html');
 const between = (start, end) => html.slice(html.indexOf(`id="${start}"`), html.indexOf(`id="${end}"`));
 const source = 'https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-10-26_2026-10-30/';
 const priority = between('mode-focus-priority', 'framework-entry');
+const archivedPriority = read('history/mode-budgets-2026-11-22.html');
 const budgets = between('mode-budget-limits', 'handbook-entry-position');
 const opportunities = between('october-entry-cases', 'mode-entry-windows');
 const waves = between('wave-support-model', 'case-jinyao-crossing');
 const review = between('weekly-review-checks', 'handbook-expectation-study');
 
-test('super-priority mode discipline is the first module after the ten-step headline', () => {
+test('current four-mode summary follows the ten-step headline without obsolete budget cards', () => {
   assert.ok(html.indexOf('id="handbook-order"') < html.indexOf('id="mode-focus-priority"'));
   assert.ok(html.indexOf('id="mode-focus-priority"') < html.indexOf('id="framework-entry"'));
-  assert.match(priority, /超重点.*2026\.11\.22/);
-  assert.match(priority, /少才是根本点.*题材龙/);
-  assert.equal((priority.match(/weekly-budget/g) || []).length, 3);
-  assert.match(priority, /合计≤20%/);
-  assert.match(priority, /≤20%/);
-  assert.match(priority, /首次上板确认.*次日退出/);
+  assert.match(priority, /专注四类熟悉模式/);
+  assert.match(priority, /先控风险再出手/);
+  assert.doesNotMatch(priority, /weekly-budget|weekly-mode-grid|合计≤20%|旧确认分档|唯一主模式/);
+  for (const value of ['50%', '30%', '15%', '5%']) assert.ok(priority.includes(value), value);
+  assert.match(priority, /history\/mode-budgets-2026-11-22\.html/);
   assert.ok((html.match(/class="toc-link" href="#mode-focus-priority"/g) || []).length === 2);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
 });
@@ -33,7 +33,9 @@ test('historical mode caps remain sourced and do not become current allocation w
   assert.match(budgets, /固定首笔已被确认分档替代/);
   assert.match(budgets, /已有利润、强度延续/);
   assert.match(budgets, /取更低风险上限/);
-  assert.match(priority, /不等于账户满仓/);
+  assert.match(archivedPriority, /不等于账户满仓/);
+  assert.match(archivedPriority, /历史记录，不用于当前下单/);
+  assert.equal((archivedPriority.match(/weekly-budget/g) || []).length, 3);
   const browser = { window: {} };
   vm.runInNewContext(read('assets/data/october-lessons.js'), browser);
   const lessons = browser.window.M10_OCTOBER_LESSONS;
@@ -92,7 +94,9 @@ test('personal observations stay distinct from statistics, missed profits and ac
 
 test('new rules are always visible with valid section and source links', () => {
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
-  for (const module of [priority, budgets, opportunities, waves, review]) {
+  assert.doesNotMatch(priority, /<details|<summary/);
+  assert.match(priority, /MESSI-10-Trading-System\/#mode-comparison/);
+  for (const module of [archivedPriority, budgets, opportunities, waves, review]) {
     assert.doesNotMatch(module, /<details|<summary/);
     assert.ok(module.includes(source) || module.includes('2026-11-02_2026-11-06/'));
     for (const [, hash] of module.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.has(hash), hash);

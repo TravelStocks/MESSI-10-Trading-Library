@@ -43,3 +43,21 @@ test('deep links explain current mode status without changing historical rules',
   assert.match(historical, /50%/);
   assert.match(historical, /80\/12\/6\/2/);
 });
+
+test('the execution summary replaces mixed historical tiers with four current mode rows', () => {
+  const html = read('handbook/index.html');
+  const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
+  const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
+  assert.equal((body.match(/<tr\b/g) || []).length, 4);
+  const text = section.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
+  for (const phrase of ['相对昨收', '尾盘确认', '七至八成', '五成', '单位净值', '高点回撤', '盘前', '冰点转暖']) assert.ok(text.includes(phrase), phrase);
+  assert.match(text, /不是.*仓位/);
+  assert.match(text, /更严/);
+  assert.doesNotMatch(section, /weekly-mode-grid|weekly-budget|旧确认分档|唯一主模式|合计≤20%/);
+  const archive = read('handbook/history/mode-budgets-2026-11-22.html');
+  assert.match(archive, /<base href="\.\.\/index\.html">/);
+  assert.match(archive, /可能唯一≤50% · 确认唯一≤100%/);
+  assert.match(archive, /合计≤20%/);
+  assert.match(archive, /监管反核 · 少做/);
+  assert.match(archive, /不用于当前下单/);
+});
