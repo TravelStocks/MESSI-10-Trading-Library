@@ -61,3 +61,35 @@ test('the execution summary replaces mixed historical tiers with four current mo
   assert.match(archive, /监管反核 · 少做/);
   assert.match(archive, /不用于当前下单/);
 });
+
+test('every mode exposes separate day and intraday entry and exit conditions', () => {
+  const html = read('handbook/index.html');
+  const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
+  const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
+  const rows = [...body.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map(m => m[1]);
+  assert.equal(rows.length, 4);
+  for (const row of rows) {
+    for (const column of ['买点', '卖点']) {
+      const cell = row.match(new RegExp(`<td[^>]*data-label="${column}"[^>]*>([\\s\\S]*?)<\\/td>`))?.[1];
+      assert.ok(cell, column);
+      assert.match(cell, /<dt\b[^>]*>\s*择日\s*<\/dt>/);
+      assert.match(cell, /<dt\b[^>]*>\s*分时\s*<\/dt>/);
+    }
+    assert.match(row, /data-label="仓位"/);
+  }
+  const text = rows.map(row => row.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '));
+  for (const row of text) assert.match(row, /中等及以上天时/);
+  assert.match(text[0], /竞价超预期.*主动点火.*板上大单确认/);
+  assert.match(text[0], /断板转弱/);
+  assert.match(text[1], /相对昨收涨幅\s*≥\s*5%/);
+  assert.match(text[1], /同日/);
+  assert.match(text[1], /首次收盘跌幅\s*≥\s*5%.*3\/4/);
+  assert.match(text[1], /连续两[日天].*走弱/);
+  assert.match(text[1], /低开超过\s*4%/);
+  assert.match(text[2], /不套.*二波/);
+  assert.doesNotMatch(text[2], /3\/4|收盘跌幅\s*≥\s*5%/);
+  assert.match(text[3], /四板.*兑现/);
+  assert.match(text[3], /总龙退出/);
+  assert.match(text[3], /题材持续/);
+  assert.match(text[3], /核验成交/);
+});

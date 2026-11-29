@@ -101,9 +101,9 @@
   white-space: normal;
 }
 
-#mode-focus-priority .mfc-table thead th:nth-child(1) { width: 22%; }
-#mode-focus-priority .mfc-table thead th:nth-child(2) { width: 9%; }
-#mode-focus-priority .mfc-table thead th:nth-child(3) { width: 39%; }
+#mode-focus-priority .mfc-table thead th:nth-child(1) { width: 18%; }
+#mode-focus-priority .mfc-table thead th:nth-child(2) { width: 30%; }
+#mode-focus-priority .mfc-table thead th:nth-child(3) { width: 22%; }
 #mode-focus-priority .mfc-table thead th:nth-child(4) { width: 30%; }
 
 #mode-focus-priority .mfc-table tbody th,
@@ -135,9 +135,17 @@
   font-weight: 700;
 }
 
+#mode-focus-priority .mfc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-top: 6px;
+}
+
 #mode-focus-priority .mfc-table tbody th[scope="row"] small {
-  display: block;
-  margin-top: 4px;
+  display: inline;
+  margin-top: 0;
   font-size: 14px;
   font-weight: 500;
   color: var(--mfc-muted);
@@ -167,6 +175,41 @@
   font-weight: 750;
   color: var(--mfc-ink);
   white-space: nowrap;
+}
+
+/* 买点 / 卖点单元格内“择日 / 分时”两小段 */
+#mode-focus-priority .mfc-split {
+  margin: 0;
+  padding: 0;
+}
+
+#mode-focus-priority .mfc-split > div + div {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--mfc-line);
+}
+
+#mode-focus-priority .mfc-split dt {
+  margin: 0 0 2px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--mfc-ink);
+}
+
+#mode-focus-priority .mfc-table td[data-label="买点"] .mfc-split dt {
+  color: var(--mfc-green);
+}
+
+#mode-focus-priority .mfc-table td[data-label="卖点"] .mfc-split dt {
+  color: var(--mfc-red);
+}
+
+#mode-focus-priority .mfc-split dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--mfc-ink-soft);
 }
 
 /* 表后风控顺序（三步 ol）与核心禁令 */
@@ -238,8 +281,8 @@
   font-weight: 600;
 }
 
-/* 移动端 <=700px：按模式纵向条目，字号 >=14px，零横溢出 */
-@media (max-width: 700px) {
+/* 窄屏 <=900px：按模式纵向条目，避免 4 列过窄；字号 >=14px，零横溢出 */
+@media (max-width: 900px) {
   #mode-focus-priority {
     padding: 20px 0 22px;
   }
@@ -271,7 +314,7 @@
 
   #mode-focus-priority .mfc-table tbody tr {
     display: block;
-    padding: 12px 0;
+    padding: 14px 0;
     border-bottom: 1px solid var(--mfc-line-strong);
   }
 
@@ -283,7 +326,7 @@
     display: block;
     width: 100%;
     padding: 8px 10px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     border: 0;
     border-left: 1px solid var(--mfc-line-strong);
     font-size: 15px;
@@ -297,14 +340,31 @@
   #mode-focus-priority .mfc-table tbody td {
     display: block;
     width: 100%;
-    padding: 5px 2px;
+    padding: 8px 2px;
     border: 0;
+    border-bottom: 1px solid var(--mfc-line);
     font-size: 14px;
   }
 
+  #mode-focus-priority .mfc-table tbody td:last-child {
+    border-bottom: 0;
+    padding-bottom: 2px;
+  }
+
   #mode-focus-priority .mfc-table tbody td[data-label]::before {
-    content: attr(data-label) "：";
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
     font-weight: 700;
-    color: var(--mfc-muted);
+    color: var(--mfc-ink);
+  }
+
+  #mode-focus-priority .mfc-table tbody td[data-label="买点"]::before {
+    color: var(--mfc-green);
+  }
+
+  #mode-focus-priority .mfc-table tbody td[data-label="卖点"]::before {
+    color: var(--mfc-red);
   }
 }
