@@ -84,3 +84,22 @@ test('monthly caution is separate from account and recession drawdown stops', ()
   assert.ok(source.indexOf('data-monthly-risk-correction') < source.indexOf('达到 15% 时直接执行红牌停手规则'));
   assert.match(source, /达到 15% 时直接执行红牌停手规则/);
 });
+
+test('all current handbook views unify weekly 5 percent high-water drawdown and historical doc keeps correction notice', () => {
+  const framework = read('framework-model/index.html');
+  const obsoleteWeekly = /不是周内高点回撤|周亏按周初权益|以周初权益为基准|以周初账户权益为基准|本周剩余时间停止新开仓|本周停止新开仓|周亏停开仓/;
+  for (const [name, content] of [['handbook/index.html', home], ['handbook/life-strategy/index.html', page], ['handbook/framework-model/index.html', framework]]) {
+    assert.doesNotMatch(content, obsoleteWeekly, name);
+  }
+  const weather = home.slice(home.indexOf('id="weather-budget-1120"'), home.indexOf('id="mode-budget-limits"'));
+  for (const phrase of ['扣除交易费用、剔除出入金影响的单位净值', '周初净值计入当周高点', '当周高点回撤达到5%', '暂停本周常规试错与计划外新开仓', '盘前明确定义的冰点转暖强信号', '1–2成', '其他更严风控优先']) {
+    assert.ok(weather.includes(phrase), phrase);
+  }
+  const doc = read('docs/2026-11-22-signal-logic-notion.md');
+  assert.match(doc, /更正旁注（2026-11-29）/);
+  assert.match(doc, /当周单位净值高点回撤达到5%/);
+  assert.match(doc, /冰点转暖强信号/);
+  assert.match(doc, /周初净值计入当周高点/);
+  assert.ok(doc.indexOf('更正旁注（2026-11-29）') < doc.indexOf('周亏仍以周初权益为基准'));
+  assert.match(doc, /周亏仍以周初权益为基准，达到5%后本周停止新开仓、预算为0/);
+});
