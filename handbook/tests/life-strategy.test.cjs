@@ -61,3 +61,26 @@ test('all topic-page local anchors and image paths resolve', () => {
   for (const [, id] of page.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id), id);
   for (const [, src] of page.matchAll(/<img[^>]*src="([^"]+)"/g)) assert.ok(fs.existsSync(path.resolve(root, 'life-strategy', src)), src);
 });
+
+test('monthly caution is separate from account and recession drawdown stops', () => {
+  const monthly = page.match(/<tr>\s*<th>自然月度<\/th>[\s\S]*?<\/tr>/)?.[0];
+  assert.ok(monthly);
+  assert.match(monthly, /15%[\s\S]*谨慎警戒/);
+  assert.match(monthly, /不自动停止开仓或归零预算/);
+  assert.match(monthly, /10%[\s\S]*仓位上限强制折半/);
+  assert.doesNotMatch(monthly, /红牌停手|本月新增预算0/);
+  const account = page.match(/<tr>\s*<th>账户或退潮阶段[\s\S]*?<\/tr>/)?.[0];
+  assert.ok(account);
+  assert.match(account, /15%/);
+  assert.match(account, /无条件清仓退出，暂停实盘至少 1~2 周/);
+  for (const text of [home, page]) {
+    assert.match(text, /data-monthly-risk-rule/);
+    assert.match(text, /不自动停止开仓/);
+    assert.match(text, /月度15%谨慎警戒/);
+  }
+  const source = read('life-strategy/source.html');
+  assert.match(source, /data-monthly-risk-correction/);
+  assert.match(source, /2026-11-29 本人更正/);
+  assert.ok(source.indexOf('data-monthly-risk-correction') < source.indexOf('达到 15% 时直接执行红牌停手规则'));
+  assert.match(source, /达到 15% 时直接执行红牌停手规则/);
+});

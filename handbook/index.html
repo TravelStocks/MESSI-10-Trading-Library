@@ -45,7 +45,7 @@
 <p class="label">战略总纲 / 2026年11月完整定稿</p>
 <h2 id="life-strategy-entry-title">30岁人生交易战略<br>与执行手册</h2>
 <p class="life-entry-lead">保留内核，重写参数，弃赌从商。先以小资金验证系统，再凭实盘证据放大；年龄、愿景和回本冲动，都不进入仓位计算。</p>
-<dl class="life-entry-facts"><div><dt>反脆弱底盘</dt><dd>10万元封顶<span>5 + 5 分步入金 · 零杠杆</span></dd></div><div><dt>当前任务</dt><dd>小资金验证<span>2027年5月评估 · 不达标顺延</span></dd></div><div><dt>执行底线</dt><dd>15%回撤红线<span>8%–10%黄牌减速 · 15%红牌停手</span></dd></div></dl>
+<dl class="life-entry-facts"><div><dt>反脆弱底盘</dt><dd>10万元封顶<span>5 + 5 分步入金 · 零杠杆</span></dd></div><div><dt>当前任务</dt><dd>小资金验证<span>2027年5月评估 · 不达标顺延</span></dd></div><div><dt>账户与退潮红线</dt><dd>15%回撤红线<span>8%–10%黄牌减速 · 15%红牌停手</span></dd></div></dl>
 <nav aria-label="人生战略入口"><a class="life-entry-primary" href="./life-strategy/index.html">进入完整战略手册 →</a><a href="#life-strategy-overview">战略总纲</a><a href="#life-strategy-roadmap">行动路线</a><a href="#life-strategy-admission">入金前七项核验</a><a href="./life-strategy/index.html#risk">五级风控</a></nav>
 <p class="life-entry-note">2000万元与3亿元是远期愿景，不是期限任务或收益承诺。现行周回撤口径已按本定稿更新，触线后仍以更严的风控约束为先。</p>
 </section>
@@ -298,7 +298,7 @@
 <button class="state-btn" data-state="defer" type="button">顺延</button>
 </div>
 </div>
-<p class="gate-desc">核查单笔 5%（极端 8%）、周内 5%、月内 15% 及跨月总回撤 15% 的边界。列出最差一笔交易对整户的影响，以及触线时的实际动作。</p>
+<p class="gate-desc">分别核查单笔5%（极端8%）、周内5%、月度15%谨慎警戒及跨月总回撤15%的边界。月度警戒不自动停开仓，账户与退潮红牌另核；列出最差一笔交易对整户的影响及各规则触发时的实际动作。</p>
 <input aria-label="03 风险控制证据备注" class="gate-note-input" placeholder="填写证据备注：如最差单笔亏损%、最大总回撤%、触线停手记录…" type="text"/>
 </li>
 <li class="gate-item" data-id="04" data-title="防守与纪律">
@@ -512,7 +512,8 @@
 <div class="preorder-gate">
 <p class="preorder-kicker">开仓资格 / 先查回撤触发</p>
 <p class="preorder-gate-rule"><strong>距当周净值高点回撤达到5%，暂停常规试错与计划外新开仓。</strong></p>
-<p>以扣费、剔除出入金影响的单位净值计算，周初净值计入当周高点。仅有盘前明确定义的冰点转暖强信号，才允许不超过一至两成验证；黄牌、月度限仓、15%红牌等更严规则优先。<strong>先核五级风控，再核下面四问。</strong> <a href="#weather-budget-1120">查看天时预算表</a></p>
+<p>以扣费、剔除出入金影响的单位净值计算，周初净值计入当周高点。仅有盘前明确定义的冰点转暖强信号，才允许不超过一至两成验证；黄牌、月回撤10%限仓、账户或退潮15%红牌等更严规则优先。<strong>先核五级风控，再核下面四问。</strong> <a href="#weather-budget-1120">查看天时预算表</a></p>
+<p data-monthly-risk-rule><strong>月亏15% · 谨慎警戒：</strong>达到后更加小心谨慎，不自动停止开仓，也不单凭月亏把新增预算归零；仍逐笔核对天时、模式买点、仓位预算及其他独立风控。<small>2026-11-29 本人更正。</small></p>
 </div>
 <section id="pretrade-reminders" aria-labelledby="pretrade-reminders-title">
 <h2 id="pretrade-reminders-title">买前警醒</h2>
@@ -602,7 +603,7 @@
 </div>
 <div class="mfc-guard">
 <ol class="mfc-steps">
-<li><strong>先核周风险</strong><span>以扣费、剔除出入金影响的单位净值计，<b class="mfc-risk-threshold">当周高点回撤达5%</b> 暂停常规试错与计划外新开仓；唯一例外为盘前明确定义的冰点转暖强信号（≤1–2成验证），更严风控（黄牌、月度限仓、15%红牌）一律优先。</span></li>
+<li><strong>先核周风险</strong><span>以扣费、剔除出入金影响的单位净值计，<b class="mfc-risk-threshold">当周高点回撤达5%</b> 暂停常规试错与计划外新开仓；唯一例外为盘前明确定义的冰点转暖强信号（≤1–2成验证），更严风控（黄牌、月回撤10%限仓、账户或退潮15%红牌）一律优先。月亏15%为谨慎警戒，不自动停开仓。</span></li>
 <li><strong>再定天时与预算</strong><span>按当前账户总资产核算风险预算，各项上限不叠加。</span></li>
 <li><strong>最后核买点与退出</strong><span>只做模式内买点，开仓前写清失效条件与退出动作。</span></li>
 </ol>
@@ -3050,7 +3051,7 @@
 <div class="lesson-point-grid"><section><h4>效应 · 不能只报题材名</h4><ul class="rule-bullets"><li>写观察区间、题材、地位、阶段、参与方式、切入节点与退出窗口，描述可重复辨认的条件。</li><li>正反样本、统一收益基准、能否成交、费用滑点、T+1、不利波动一并记录；盘中最高不等于可兑现净收益。</li><li>与前期同口径比较增强、延续或衰减；效应不一定平滑衰减，没有清晰证据就记未识别到，不制造交易理由。</li></ul></section><section><h4>节点 · 先分层，后验证</h4><ul class="rule-bullets"><li>分别判断整体情绪、题材板块、核心个股；写此前状态、当前阶段及关键变化，不拿单票代表全市场。</li><li>同时留支持与反对证据、时点、后续确认与失效条件；不确定就明确记录。</li><li>事后区分判断错误、证据出现太晚、执行偏离；不用后来结果重写当时判断，节点清楚也不自动要求交易。</li></ul></section></div>
 <p class="weekly-critical"><strong>“五板后断板仍有溢价”只作待验证假设：</strong>两篇原帖、完整名单、观察日期、五板／断板定义和收益基准未齐；补全成功与失败样本、可兑现结果及失效口径前，不写必有溢价、胜率或新增买入规则。</p>
 <p><strong>每日记录：</strong>观察区间 → 效应集中处 → 共性条件与节点 → 正反样本与收益口径 → 较前期变化 → 确认／失效证据 → 是否匹配自身模式 → 计划与实际动作。</p>
-<h4>少、零与模式做减法</h4><ul class="rule-bullets"><li>“不是找出路，而是断退路”是砍掉无优势模式，不是取消止损、资金安全或逼自己盈利；市场不匹配时可减少参与。</li><li>龙头有高位风险，低位也有选择不确定性；不把个人对模式更熟悉解释为必然安全。</li><li>回撤先减压、休息或减少资金压力；原笔记10%／15%仅为当时举例，现行15%红牌与月度10%预警按<a href="./life-strategy/index.html#risk">11/28五级风控</a>执行。出金另记，不算交易盈利。</li><li>大业10、襄阳15、时代15个点仅为本人事后模式模拟，不计入实盘或账户收益；本周KISS保留聚焦、重新核加仓依据、允许0仓、停止非主模式重仓。</li></ul>
+<h4>少、零与模式做减法</h4><ul class="rule-bullets"><li>“不是找出路，而是断退路”是砍掉无优势模式，不是取消止损、资金安全或逼自己盈利；市场不匹配时可减少参与。</li><li>龙头有高位风险，低位也有选择不确定性；不把个人对模式更熟悉解释为必然安全。</li><li>回撤先减压、休息或减少资金压力；原笔记10%／15%仅为当时举例，现行账户或退潮15%红牌、月度10%限仓与月度15%谨慎警戒按<a href="./life-strategy/index.html#risk">现行五级风控</a>执行。出金另记，不算交易盈利。</li><li>大业10、襄阳15、时代15个点仅为本人事后模式模拟，不计入实盘或账户收益；本周KISS保留聚焦、重新核加仓依据、允许0仓、停止非主模式重仓。</li></ul>
 <p class="weekly-source">来源：<a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-02_2026-11-06/#profit-effect">赚钱效应研究</a>、<a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-02_2026-11-06/#expectation-management">节点训练</a>、<a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-02_2026-11-06/#learning">半夏学习吸收</a>、<a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-02_2026-11-06/#lessons">模式模拟</a>。演讲、帖子及书籍表述均为本人转述，不冒充独立核验引文；寻找下一效应不授权临时换模式。</p>
 </section>
 <section class="weekly-rules" id="expectation-check-20261106" aria-labelledby="expectation-check-title">
