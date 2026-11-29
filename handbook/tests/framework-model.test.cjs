@@ -53,6 +53,7 @@ test('the model page uses the latest chain, separates supplements and versions, 
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(ids.length, new Set(ids).size);
   for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+    if (/^https:\/\//.test(href)) { assert.equal(new URL(href).protocol, 'https:'); continue; }
     if (href.startsWith('#')) assert.ok(ids.includes(href.slice(1)), href);
     else assert.ok(existsSync(resolve(dir, href.split(/[?#]/)[0])), href);
   }

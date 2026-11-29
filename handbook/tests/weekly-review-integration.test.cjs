@@ -26,7 +26,7 @@ test('super-priority mode discipline is the first module after the ten-step head
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
 });
 
-test('new mode caps do not multiply across stocks or turn planned entry into account allocation', () => {
+test('historical mode caps remain sourced and do not become current allocation weights', () => {
   assert.match(budgets, /账户总资产/);
   assert.match(budgets, /共用原额度，不是每只各20%/);
   assert.match(budgets, /该票计划仓位为分母/);
@@ -46,7 +46,8 @@ test('new mode caps do not multiply across stocks or turn planned entry into acc
   for (const file of ['index.html', 'framework-model/index.html', '资料库 - 龙头周期复盘/index.html']) {
     assert.match(read(file), /data\/october-lessons.js\?v=20261106/);
   }
-  assert.match(read('framework-model/index.html'), /超重点.*2026\.11\.06/);
+  assert.match(read('framework-model/index.html'), /历史纪律.*2026\.11\.06/);
+  assert.match(read('framework-model/index.html'), /不是现行授权/);
   assert.match(read('战法2 - 低位接力/A股一进二战法手册网页版/index.html'), /合格切换最高账户20%/);
   assert.match(html, /id="weekly-lessons-20261030"/);
 });

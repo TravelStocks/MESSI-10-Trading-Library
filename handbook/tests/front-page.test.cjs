@@ -55,12 +55,12 @@ test('the nine strategy entries are ordered and retain their existing destinatio
   const entries = html.match(/<div class="hero-entry-actions">([\s\S]*?)<\/div>/)[1];
   const labels = [...entries.matchAll(/<strong>(.*?)<\/strong>/g)].map((match) => match[1].replace(/<[^>]*>/g, ''));
   assert.deepEqual([...entries.matchAll(/class="mode-rank">([^<]+)</g)].map(m => m[1]),
-    ['主模式 · 80%', '次模式 · 12%', '次模式 · 6%', '次模式 · 2%']);
+    ['主线一 · 最熟悉 · 50%', '主线二 · 第二熟悉方向 · 30%', '主线二 · 第二熟悉方向 · 15%', '辅助模式 · 严格择机 · 5%']);
   assert.deepEqual(labels, [
-    '战法1：唯一性中高位连扳龙-龙头主升2',
-    '战法2：连板龙转趋势龙-龙头二波',
-    '战法3：题材发酵主升切换成轮动题材市场情绪高标锚定-抱团情绪龙',
-    '战法4：总龙趋势下补涨连板龙-补涨龙中位3板',
+    '战法1：题材第一波主升二阶段连板龙',
+    '战法2：龙头二波',
+    '战法3：抱团龙',
+    '战法4：补涨三板龙',
     '战法5：进监管后反核龙头继续连扳-龙头主升3',
     '战法6：低位接力选次日竞价最强-切换',
     '战法7：龙头反抽以及监管套利',
@@ -84,7 +84,7 @@ test('the nine strategy entries are ordered and retain their existing destinatio
   }
   assert.match(entries, /entry-pending[\s\S]*?战法9：补涨[\s\S]*?内容待补充/);
   assert.match(entries, /<span class="strategy-stage">-龙头主升3<\/span>/);
-  assert.match(entries, /<span class="strategy-stage">-补涨龙中位3板<\/span>/);
+  assert.match(entries, /<strong>战法4：补涨三板龙<\/strong>/);
   const crowdLeader = entries.match(/<a class="entry-link entry-blue" id="strategy-9" href="#strategy-9-model">([\s\S]*?)<\/a>/)[1];
   assert.match(crowdLeader, /案例：九阳股份、圣阳股份/);
   assert.match(crowdLeader, /查看战法/);
