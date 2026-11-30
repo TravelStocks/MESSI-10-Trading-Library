@@ -10,5 +10,10 @@
 .study-no { font: 600 12px/1.5 monospace; color: #52636b; }
 #leader-study small { display: block; margin-top: 4px; font-size: 14px; color: #475665; line-height: 1.6; }
 #leader-study label:has(input:checked) strong { color: #17634f; }
+#leader-study .study-subhead { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; margin: 18px 0 8px; padding-top: 12px; border-top: 1px solid #b9c5c0; }
+#leader-study .study-subhead h3 { margin: 0; font-size: 16px; line-height: 1.45; color: #17634f; }
+#leader-study .study-subhead a { font-size: 14px; color: #075fad; text-underline-offset: 3px; }
+#leader-study .study-subhead a:focus-visible { outline: 2px solid #075fad; outline-offset: 2px; }
+#leader-study ol.study-weekly-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
 @media (max-width: 950px) { #leader-study ol { grid-template-columns: repeat(2,minmax(0,1fr)); } }
-@media (max-width: 600px) { #leader-study ol { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { #leader-study ol, #leader-study ol.study-weekly-list { grid-template-columns: 1fr; } }
