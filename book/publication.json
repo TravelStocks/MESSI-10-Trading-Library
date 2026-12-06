@@ -8,13 +8,13 @@
   "files": [
     {
       "path": "index.html",
-      "bytes": 128322,
-      "sha256": "7042719c67dae4482a319015f916e5251f90bc9d14475a54c1ba64a97d75b9c9"
+      "bytes": 128298,
+      "sha256": "a4ff091319012b0f693af9cce1aa09d536f53f37506fc576718c59fff10e2299"
     },
     {
       "path": "complete.html",
-      "bytes": 627735,
-      "sha256": "b6b26367ea4213edb95272f843f94447a312b2fbaf067237b1f6bd668942eff8"
+      "bytes": 627711,
+      "sha256": "82d2b502423da032eaab302484916cf5f96a5b437fb9e743482794dce1401a37"
     },
     {
       "path": "knowledge.html",
@@ -68,18 +68,18 @@
     },
     {
       "path": "trading-system-book-online.pdf",
-      "bytes": 2338150,
-      "sha256": "6fe45b1d37b9274d4e206253d6bad858778aa92d3ae10902f714bfb477623b40"
+      "bytes": 2336083,
+      "sha256": "16930139705a501d77a6991a26743056dea1c421d6110991caa7a0705eba65a8"
     },
     {
       "path": "complete-book-online.pdf",
-      "bytes": 5750640,
-      "sha256": "033ccfd3de9655afe679badb3f0b9c0d2c1da422781c3bf95b3ebaf402a2788d"
+      "bytes": 5748835,
+      "sha256": "80ec05e5c9ef4c51aa7164e2a38e41bd53540d0b727450fde5c9461ef1c71706"
     },
     {
       "path": "knowledge-appendix-online.pdf",
       "bytes": 4690582,
-      "sha256": "48b5626c192e712f280ac4fa781921a87c30814de629a2be6eccf3b945009517"
+      "sha256": "bc7bce834e197c5b8d697f30e941f7f8455b2e22ab7bfac21027874c3bc1b91a"
     },
     {
       "path": "assets/case-jinjian.png",
