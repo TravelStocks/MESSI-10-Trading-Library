@@ -17,7 +17,7 @@ const review = between('weekly-review-checks', 'handbook-expectation-study');
 test('current four-mode summary follows the ten-step headline without obsolete budget cards', () => {
   assert.ok(html.indexOf('id="handbook-order"') < html.indexOf('id="mode-focus-priority"'));
   assert.ok(html.indexOf('id="mode-focus-priority"') < html.indexOf('id="framework-entry"'));
-  assert.match(priority, /专注四类熟悉模式/);
+  assert.match(priority, /专注熟悉模式/);
   assert.match(priority, /先控风险再出手/);
   assert.doesNotMatch(priority, /weekly-budget|weekly-mode-grid|合计≤20%|旧确认分档|唯一主模式/);
   for (const value of ['50%', '30%', '15%', '5%']) assert.ok(priority.includes(value), value);

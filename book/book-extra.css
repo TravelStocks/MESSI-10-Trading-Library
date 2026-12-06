@@ -46,6 +46,13 @@
   #guiding-principles h4{font-size:20px;margin:0}
   #guiding-principles .principle-item>p{font-size:14px;line-height:1.7}
 }
+@media screen{
+  #ch10-core-dip table{table-layout:fixed;width:100%}
+  #ch10-core-dip th{width:100px}
+}
+@media screen and (max-width:700px){
+  #ch10-core-dip th{width:84px}
+}
 @media print{.volume-links,.edition-links{display:none}.node-index>li{break-inside:avoid}.source-links{font-size:8pt!important}.chapter-summary{font-size:11pt!important}main#book h1{font-size:30pt!important}main#book h2{font-size:20pt!important}main#book h3{font-size:13pt!important}}
 @media print{
   ol.contents-list{gap:0!important;margin:8pt 0!important}

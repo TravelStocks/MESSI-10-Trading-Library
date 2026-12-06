@@ -5,12 +5,13 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '../..');
 const read = name => fs.readFileSync(path.join(root, name), 'utf8');
 
-test('catalog, embedded data and no-script entries share the four current modes', () => {
+test('catalog preserves four allocated modes and adds the unallocated core-dip branch', () => {
   const catalog = JSON.parse(read('catalog.json'));
   const html = read('index.html');
   assert.deepEqual(JSON.parse(html.match(/<script id="catalog-data" type="application\/json">([\s\S]*?)<\/script>/)[1]), catalog);
   const modes = catalog.filter(item => item.category === '龙头模式');
-  assert.deepEqual(modes.map(item => Number(item.title.match(/(\d+)%/)[1])), [50, 30, 15, 5]);
+  assert.deepEqual(modes.filter(item => /\d+%/.test(item.title)).map(item => Number(item.title.match(/(\d+)%/)[1])), [50, 30, 15, 5]);
+  assert.equal(modes.filter(item => item.url.endsWith('#core-dip-buying')).length, 1);
   const fallback = html.slice(html.indexOf('<div id="catalog-static-fallback">'));
   for (const item of catalog) {
     assert.ok(fallback.includes(item.title), item.title);
@@ -44,11 +45,11 @@ test('deep links explain current mode status without changing historical rules',
   assert.match(historical, /80\/12\/6\/2/);
 });
 
-test('the execution summary replaces mixed historical tiers with four current mode rows', () => {
+test('the execution summary separates current modes from historical tiers', () => {
   const html = read('handbook/index.html');
   const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
   const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
-  assert.equal((body.match(/<tr\b/g) || []).length, 4);
+  assert.equal((body.match(/<tr\b/g) || []).length, 5);
   const text = section.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
   for (const phrase of ['相对昨收', '尾盘确认', '七至八成', '五成', '单位净值', '高点回撤', '盘前', '冰点转暖']) assert.ok(text.includes(phrase), phrase);
   assert.match(text, /不是.*仓位/);
@@ -67,7 +68,7 @@ test('every mode exposes separate day and intraday entry and exit conditions', (
   const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
   const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
   const rows = [...body.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map(m => m[1]);
-  assert.equal(rows.length, 4);
+  assert.equal(rows.length, 5);
   for (const row of rows) {
     for (const column of ['买点', '卖点']) {
       const cell = row.match(new RegExp(`<td[^>]*data-label="${column}"[^>]*>([\\s\\S]*?)<\\/td>`))?.[1];
@@ -92,4 +93,7 @@ test('every mode exposes separate day and intraday entry and exit conditions', (
   assert.match(text[3], /总龙退出/);
   assert.match(text[3], /题材持续/);
   assert.match(text[3], /核验成交/);
+  assert.match(text[4], /核心低吸/);
+  assert.match(text[4], /不追高/);
+  assert.match(text[4], /未设独立/);
 });
