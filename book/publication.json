@@ -8,13 +8,13 @@
   "files": [
     {
       "path": "index.html",
-      "bytes": 114946,
-      "sha256": "581c87c0c23f2ba7cea57b75b5645fd019a6df575436999a362a314300e5e8f3"
+      "bytes": 119604,
+      "sha256": "e7e70c1b2497ba5801c5c7b95efa4b5bf15fa08e7f70ae7b7476d0cd9865b6ff"
     },
     {
       "path": "complete.html",
-      "bytes": 614359,
-      "sha256": "992690da960cc169d66d5872ba62454b1eabd790057f37b0860eb224e34b88a0"
+      "bytes": 619017,
+      "sha256": "6cbda12c276fa197f313d5c0d00087176e20b2d55d77222cd1cedb6c2662f243"
     },
     {
       "path": "knowledge.html",
@@ -68,13 +68,13 @@
     },
     {
       "path": "trading-system-book-online.pdf",
-      "bytes": 2235037,
-      "sha256": "e518fce5ac238b84474fbd133220418a9cf014f3ee72d6d38c79eefc755169a2"
+      "bytes": 2261273,
+      "sha256": "9ce9dfd97f187a00420bf83a40d9548c3c26f0b75223bc1d62cf1708953b5ea6"
     },
     {
       "path": "complete-book-online.pdf",
-      "bytes": 5677941,
-      "sha256": "f9590a70d149cb03cfcda7624c93c2304f6fc1bab680b38f62effe23337a6e19"
+      "bytes": 5696892,
+      "sha256": "53758cdad9928520bed2995d2fcd88e688d725a8a3c29083dea7509d03894eb6"
     },
     {
       "path": "knowledge-appendix-online.pdf",
