@@ -119,7 +119,7 @@
     .fact-cell dd.is-loss { color: var(--green); }
     .fact-cell dd small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 2px; }
 
-    .section { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .section { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); scroll-margin-top: 68px; }
     .section:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
     .section h2 {
       margin: 0 0 10px;
@@ -260,6 +260,7 @@
       .two-col { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
+      .topbar { position: static; }
       .topbar-inner { padding: 10px 14px; }
       .page { padding: 0 10px; margin: 10px auto 24px; }
       .sheet { padding: 18px 14px 22px; }
@@ -386,10 +387,36 @@
             <div class="row-idx">05</div>
             <div class="row-body">
               <h4>注意力和新增资金集中到最有资格的标的</h4>
-              <p>若龙头资格和买点均成立，新增决策优先龙头，而不是继续给次优选择加仓。若龙头无合格机会，只有题材持续性、核心主动性与承接条件独立成立时才研究核心；否则不做。</p>
+              <p>若龙头资格和买点均成立，新增决策优先审核龙头。大级别题材持续、非龙头核心地位与承接条件成立时，可按主线二之三：核心低吸独立审核；核心只低吸，不追高、不套用龙头板上确认。存在龙头不等于禁止做核心，也不把核心当作错过龙头后的自动替代单。</p>
             </div>
           </li>
         </ol>
+      </section>
+
+      <!-- 02B 两类买点边界对照：主线二之三：核心低吸 -->
+      <section class="section" id="core-dip-boundary" aria-labelledby="sec-coredip-title">
+        <h2 id="sec-coredip-title"><span class="sec-num">02B</span>两类买点对照：龙头合格回封确认 vs 主线二之三·核心低吸</h2>
+        <p class="muted">同步现行总交易手册 <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#core-dip-buying" target="_blank" rel="noopener">主线二之三：核心低吸 ↗</a> 与 <a href="data/core-dip-rule-2026-12-06.json">核心低吸规则同步稿</a>。<b>上方 12 月 3 日原图中的红字标注（“去做龙头的板上确认回封买点”）仅针对龙头回封，绝不适用于非龙头核心的追板或追高。</b></p>
+
+        <div class="two-col">
+          <div class="role-block">
+            <span class="role-tag role-leader">龙头买点 · 既有龙头模式</span>
+            <h3>龙头：合格回封确认</h3>
+            <p>确认龙头地位后，按既有龙头模式审核开板放量后的承接与合格回封确认买点。</p>
+            <p class="muted"><b>边界：</b>不是开板即买，也不保证回封成功；龙头的板上确认买法不得套用于核心。</p>
+          </div>
+          <div class="role-block">
+            <span class="role-tag role-core">非龙头核心买点 · 主线二之三</span>
+            <h3>核心：回踩企稳承接低吸</h3>
+            <p>大级别题材持续且非龙头核心身份成立（非被动跟风）时独立审核，<b>不以龙头不存在或买不到龙头为必要前提</b>；只低吸，不追高、不套龙头板上确认。择日看大级别题材分歧回踩或承接窗口，分时等回踩企稳与承接确认。</p>
+            <p class="muted"><b>边界：</b><b>中等天时的右侧指承接确认，不等于打板</b>，不抄无承接底；存在龙头不等于禁止做核心，但龙头同时给合格机会时新增买入仍优先审核龙头，核心不是错过龙头后的自动替代单。</p>
+          </div>
+        </div>
+
+        <ul class="constraint-list">
+          <li><strong>无独立比例或阈值，不改原侧重：</strong>本次未设独立模式侧重、仓位、低吸跌幅、时间或卖点阈值，不补造；不改 50/30/15/5 原模式侧重，不继承主升满仓、抱团单票五成或龙头二波专属卖出阈值。</li>
+          <li><strong>退出与现行风控优先：</strong>已有核心遇被动修复冲高仍按原定兑现或失效预案处理，不因龙头回封改追涨或加仓；现行切换纪律与 5% 周单位净值高点回撤风控始终优先，规则新增不代表历史证通买点或仓位已经合规。</li>
+        </ul>
       </section>
 
       <!-- 03 决策顺序与两处事后自评 -->
@@ -416,7 +443,7 @@
           </li>
           <li class="ordered-row">
             <div class="row-idx">05</div>
-            <div class="row-body"><p>若龙头机会已失去，接受错过；研究核心需重新核验，不把更高位置重仓追补或买核心当作必做的替代单。</p></div>
+            <div class="row-body"><p>若龙头机会已失去，接受错过，不在更高位置重仓追补。核心低吸可在大级别题材下独立审核，不以错过龙头为必要前提；须确认回踩企稳与承接，只低吸不追高、不用龙头板上确认买法，不是必做替代单。</p></div>
           </li>
         </ol>
 
@@ -528,10 +555,12 @@
         <div class="source-links">
           <span>归档材料与并列入口：</span>
           <a href="data/case-study.json">对照案例整理稿</a>
+          <a href="data/core-dip-rule-2026-12-06.json">核心低吸规则同步稿</a>
           <a href="data/trade-evidence.json">脱敏交割与资金证据</a>
           <a href="data/leader-daily-archive.json">常山北明日线归档</a>
           <a href="assets/leader-core-2026-12-03.png" target="_blank" rel="noopener">12月3日分时批注原图 ↗</a>
           <a href="../kelai-mainline-2026-11/">并列案例：克来机电标准案例</a>
+          <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#core-dip-buying" target="_blank" rel="noopener">总手册：核心低吸 ↗</a>
           <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">返回现行总手册 ↗</a>
           <a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-30_2026-12-04/#initiative-review" target="_blank" rel="noopener">原周复盘弃子争先节 ↗</a>
         </div>
