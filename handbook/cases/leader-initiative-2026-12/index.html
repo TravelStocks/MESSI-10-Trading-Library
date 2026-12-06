@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>弃子争先：常山北明与证通电子对照案例 | MESSI-10 交易手册资料库</title>
+  <meta name="description" content="常山北明（000158）与证通电子（002197）弃子争先对照案例：与克来机电标准案例并列，重点说明主线龙头给出合格机会时为何优先龙头、五步决策顺序、现实交易规则约束及已核交割证据。">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --surface-soft: #f4f6f4;
+      --ink: #1b2220;
+      --ink-soft: #3a4440;
+      --muted: #5c6864;
+      --line: #dbe1dd;
+      --green: #17634f;
+      --green-soft: #ecf5f1;
+      --blue: #075fad;
+      --blue-soft: #edf4fb;
+      --red: #9e2a38;
+      --red-soft: #fdf2f3;
+      --amber: #8a5308;
+      --amber-soft: #fcf6ea;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; min-width: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.75 var(--font-sans);
+      letter-spacing: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { color: #054986; }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+      font-size: 13.5px;
+    }
+    .topbar-brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+    .topbar-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+
+    .page {
+      max-width: 1120px;
+      margin: 18px auto 32px;
+      padding: 0 24px;
+    }
+    .sheet {
+      background: var(--surface);
+      border: 0;
+      border-radius: 0;
+      padding: 28px 32px 32px;
+    }
+
+    .case-head { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 22px; }
+    .case-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink-soft);
+    }
+    .badge-blue { background: var(--blue-soft); border-color: #c7ddf3; color: var(--blue); }
+    .badge-green { background: var(--green-soft); border-color: #c2dfd4; color: var(--green); }
+    h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.35; letter-spacing: 0; }
+    .lead { margin: 0 0 10px; color: var(--ink-soft); font-size: 14.5px; }
+    .core-bar {
+      margin: 14px 0 16px;
+      padding: 12px 16px;
+      background: var(--blue-soft);
+      border: 1px solid #cde0f3;
+      border-left: 4px solid var(--blue);
+      border-radius: 4px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .fact-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+    }
+    .fact-cell {
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 10px 12px;
+      background: var(--surface-soft);
+    }
+    .fact-cell dt { font-size: 12px; color: var(--muted); margin: 0 0 2px; }
+    .fact-cell dd { margin: 0; font-size: 15px; font-weight: 700; color: var(--ink); }
+    .fact-cell dd.is-profit { color: var(--red); }
+    .fact-cell dd.is-loss { color: var(--green); }
+    .fact-cell dd small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+
+    .section { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .section:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      line-height: 1.4;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      letter-spacing: 0;
+    }
+    .section h3 { margin: 18px 0 8px; font-size: 16px; line-height: 1.45; color: var(--ink); letter-spacing: 0; }
+    .sec-num { font-family: var(--font-mono); font-size: 13px; color: var(--blue); font-weight: 700; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+
+    /* 主对照原图 */
+    .case-figure {
+      margin: 12px 0 6px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--surface-soft);
+    }
+    .case-figure-link { display: block; background: #fff; }
+    .case-figure img { display: block; width: 100%; height: auto; }
+    .case-figure figcaption {
+      margin-top: 8px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+    .figure-bar {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* 角色两栏 */
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 12px 0; }
+    .role-block {
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 14px 16px;
+      background: var(--surface-soft);
+    }
+    .role-block h3 { margin: 0 0 6px; font-size: 15.5px; }
+    .role-tag {
+      display: inline-block;
+      margin-bottom: 6px;
+      padding: 1px 7px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .role-leader { background: var(--blue-soft); color: var(--blue); }
+    .role-core { background: var(--green-soft); color: var(--green); }
+    .role-block p { margin: 6px 0 0; font-size: 14px; }
+
+    /* 顺序要点列表（五条为何优先龙头 / 五步决策顺序） */
+    .ordered-rows { list-style: none; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--line); }
+    .ordered-row {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+    .row-idx {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      border: 1px solid #cde0f3;
+      border-radius: 4px;
+      text-align: center;
+      padding: 3px 0;
+    }
+    .row-body h4 { margin: 0 0 4px; font-size: 15px; color: var(--ink); letter-spacing: 0; }
+    .row-body p { margin: 0; font-size: 14px; color: var(--ink-soft); }
+
+    /* 自评对照 */
+    .mistake-block {
+      border: 1px solid #ebd7b3;
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      border-radius: 4px;
+      padding: 12px 14px;
+    }
+    .mistake-block h4 { margin: 0 0 6px; font-size: 15px; color: var(--ink); }
+    .mistake-block p { margin: 4px 0; font-size: 14px; }
+
+    /* 约束清单 */
+    .constraint-list { list-style: none; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--line); }
+    .constraint-list li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .constraint-list strong { color: var(--ink); }
+
+    /* 表格 */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0; border: 1px solid var(--line); border-radius: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--surface-soft); font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    .num { font-family: var(--font-mono); white-space: nowrap; }
+    .nowrap { white-space: nowrap; }
+    .is-profit { color: var(--red); font-weight: 700; }
+    .is-loss { color: var(--green); font-weight: 700; }
+
+    .result-box {
+      margin: 12px 0;
+      padding: 12px 16px;
+      border: 1px solid #c7ddf3;
+      border-left: 4px solid var(--blue);
+      background: var(--blue-soft);
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .clean-list { margin: 8px 0 0; padding-left: 20px; }
+    .clean-list li { margin: 6px 0; font-size: 14px; }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .source-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+
+    @media (max-width: 820px) {
+      .fact-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .topbar-inner { padding: 10px 14px; }
+      .page { padding: 0 10px; margin: 10px auto 24px; }
+      .sheet { padding: 18px 14px 22px; }
+      h1 { font-size: 21px; }
+      .fact-strip { grid-template-columns: 1fr; }
+      .ordered-row { grid-template-columns: 36px minmax(0, 1fr); gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-brand" href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">MESSI-10 交易手册 · 标准案例库</a>
+      <nav class="topbar-links" aria-label="案例导航">
+        <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">返回现行总手册 ↗</a>
+        <a href="../kelai-mainline-2026-11/">并列案例：克来机电标准案例</a>
+        <a href="https://travelstocks.github.io/MESSI-10-Trading-Library/">资料库首页 ↗</a>
+        <a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-30_2026-12-04/#initiative-review" target="_blank" rel="noopener">原周复盘弃子争先节 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="sheet">
+      <header class="case-head">
+        <div class="case-badges">
+          <span class="badge badge-blue">选择与执行对照案例 · 弃子争先</span>
+          <span class="badge badge-green">常山北明 000158 vs 证通电子 002197</span>
+          <span class="badge">实盘记录 2026-12-02 至 12-04</span>
+          <span class="badge">本人指定纳入 · 2026-12-06</span>
+        </div>
+        <h1>弃子争先：常山北明与证通电子对照案例</h1>
+        <p class="lead"><b>并列定位：</b>与<a href="../kelai-mainline-2026-11/">克来机电标准案例</a>并列。克来说明主线龙头的建仓、加仓与兑现过程；本例说明龙头与非龙头核心之间的优先级、机会窗口与执行约束。本例是选择与执行对照案例，<b>不是假想换股盈利案例</b>。</p>
+
+        <div class="core-bar">
+          <b>核心原则：</b>先确认主线和龙头地位，再比较可执行买点。龙头给出符合模式、承接和风控的机会时，新增买入优先研究龙头，不因已持有非龙头核心而继续追加；不为了等核心反弹少亏一点，错过龙头的合格窗口。原持仓是否退出与新标的是否买入分别审核。
+        </div>
+
+        <dl class="fact-strip" aria-label="对照案例核心事实">
+          <div class="fact-cell">
+            <dt>证通电子真实买入</dt>
+            <dd>7 笔 · 1,000 股<small>12/02 买 200 + 12/03 买 800，成本 9,947 元</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>常山北明本周成交</dt>
+            <dd>0 笔<small>未发生买入或换股，不编造模拟收益</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>证通期末估值（未卖出）</dt>
+            <dd class="is-profit">周五浮盈 +173 元<small>周四浮亏 −217 元；仍未退出，非亏损闭环</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>12/03 各自日涨跌</dt>
+            <dd><span class="is-profit">常山 +9.99%</span> / <span class="is-loss">证通 −5.81%</span><small>相对各自昨收，不是换股收益差</small></dd>
+          </div>
+        </dl>
+      </header>
+
+      <!-- 01 12月3日分时对照原图（置前部） -->
+      <section class="section" id="comparison-chart" aria-labelledby="sec-chart-title">
+        <h2 id="sec-chart-title"><span class="sec-num">01</span>2026年12月3日分时对照原图（本人批注原样保留）</h2>
+        <figure class="case-figure">
+          <a class="case-figure-link" href="assets/leader-core-2026-12-03.png" target="_blank" rel="noopener">
+            <img src="assets/leader-core-2026-12-03.png" width="1198" height="822" alt="2026年12月3日常山北明与证通电子分时对照原图，保留红字与箭头">
+          </a>
+          <figcaption>本人提供的 12 月 3 日分时对照批注原图，红字与箭头原样保留。图中文字为事后复盘观点，不是已发生换股证明；不同价格轴的线条距离不能计算收益差。</figcaption>
+          <div class="figure-bar">
+            <span>12/03 收盘核对：常山北明开/高/收 22.36、低 21.81（较前收 20.33 涨 <b class="is-profit">+9.99%</b>）；证通电子收 9.73（较前收 10.33 跌 <b class="is-loss">−5.81%</b>）。</span>
+            <a href="assets/leader-core-2026-12-03.png" target="_blank" rel="noopener">新窗口查看原图 ↗</a>
+          </div>
+        </figure>
+      </section>
+
+      <!-- 02 角色定位与为何龙头优先 -->
+      <section class="section" id="why-leader-first" aria-labelledby="sec-why-title">
+        <h2 id="sec-why-title"><span class="sec-num">02</span>角色区分与“龙头给合格机会时为何优先龙头”</h2>
+
+        <div class="two-col">
+          <div class="role-block">
+            <span class="role-tag role-leader">本人确认的本轮龙头</span>
+            <h3>常山北明（000158）</h3>
+            <p><b>观察重点：</b>作为题材强弱的重要观察标的，优先核验其开板换手、承接、回封与主导性。</p>
+            <p class="muted"><b>边界：</b>龙头身份是本人本轮判断；不是永远最强，也不意味着任何开板、任何价格都值得买。</p>
+          </div>
+          <div class="role-block">
+            <span class="role-tag role-core">本人确认的非龙头核心前排</span>
+            <h3>证通电子（002197）</h3>
+            <p><b>观察重点：</b>仍有核心辨识度，但不能把跟随修复当作龙头主动性，不能照搬龙头的买点与仓位预期。</p>
+            <p class="muted"><b>边界：</b><b>证通电子是非龙头核心，不是跟风股</b>，不因非龙头标签就机械清仓；买点和持仓处理要独立核验。</p>
+          </div>
+        </div>
+
+        <h3>龙头给出合格机会时，为何优先龙头（5 点核心理由）</h3>
+        <ol class="ordered-rows">
+          <li class="ordered-row">
+            <div class="row-idx">01</div>
+            <div class="row-body">
+              <h4>争的是主动权，不是名称</h4>
+              <p>按本人对本轮主从关系的观察，龙头更能代表题材的核心预期，非龙头核心的修复可能依赖龙头带动。优先研究主导者，是减少对被动回流的依赖；常山跌则证通必跌并不是已验证因果。</p>
+            </div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">02</div>
+            <div class="row-body">
+              <h4>合格窗口可能比等待反弹更重要</h4>
+              <p>当已确认的龙头首次提供可执行的承接或回封机会，窗口可能短于原持仓修复所需时间。等核心反弹少亏一点，可能换来龙头价格更高或买不到的代价；本例未核精确机会成本，不编造损益差。</p>
+            </div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">03</div>
+            <div class="row-body">
+              <h4>主线正确，不等于买谁都一样</h4>
+              <p>本人已承认早盘分歧中加重证通仓位的买点不好、非龙头核心仓位过重。认可华为算力主线，不自动证明核心的时点与仓位合理，也不自动授权龙头满仓。</p>
+            </div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">04</div>
+            <div class="row-body">
+              <h4>先手来自计划，不来自事后涨幅</h4>
+              <p>相对有利的位置可以减少追高的被动，但需要当时的承接、压力、异动和风险预算证据。六板比七板早不等于低风险；不能拿收盘强弱或后续涨幅倒推当时必买。</p>
+            </div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">05</div>
+            <div class="row-body">
+              <h4>注意力和新增资金集中到最有资格的标的</h4>
+              <p>若龙头资格和买点均成立，新增决策优先龙头，而不是继续给次优选择加仓。若龙头无合格机会，只有题材持续性、核心主动性与承接条件独立成立时才研究核心；否则不做。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 03 决策顺序与两处事后自评 -->
+      <section class="section" id="decision-and-mistakes" aria-labelledby="sec-seq-title">
+        <h2 id="sec-seq-title"><span class="sec-num">03</span>五步决策顺序与本人两处事后自评</h2>
+
+        <h3>复盘沉淀的五步决策顺序（新增资金优先审龙头，买卖分开审核）</h3>
+        <ol class="ordered-rows">
+          <li class="ordered-row">
+            <div class="row-idx">01</div>
+            <div class="row-body"><p>先确认主线阶段、题材梯队和龙头地位，不先从自己已有的持仓倒推结论。</p></div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">02</div>
+            <div class="row-body"><p>审核龙头是否有合格且可执行的机会：承接、回封质量、压力与异动、可成交条件和风险预算缺一项都不能自动放行。</p></div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">03</div>
+            <div class="row-body"><p>若机会合格，<b>新增买入优先龙头</b>；旧核心按原定退出计划与可卖数量处理，<b>退出和新买是两次独立决策</b>。</p></div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">04</div>
+            <div class="row-body"><p>若等待旧仓反弹会错过窗口，不把少亏一点作为拖延借口；但不突破交收、冻结或既有切换禁忌，更不追价完成换票。</p></div>
+          </li>
+          <li class="ordered-row">
+            <div class="row-idx">05</div>
+            <div class="row-body"><p>若龙头机会已失去，接受错过；研究核心需重新核验，不把更高位置重仓追补或买核心当作必做的替代单。</p></div>
+          </li>
+        </ol>
+
+        <h3>本人两处事后自评（自评与事实边界分列）</h3>
+        <div class="two-col">
+          <div class="mistake-block">
+            <h4>自评一：第一次合格机会未切入</h4>
+            <p><b>本人自评：</b>本人认为早已识别常山北明的龙头地位，却仍在证通电子上加重仓位。</p>
+            <p class="muted"><b>核验边界：</b>这是选择与执行的事后自评；尚不能证明当时任意时刻均有可成交的龙头买点。</p>
+          </div>
+          <div class="mistake-block">
+            <h4>自评二：等待原持仓反弹，错过先手</h4>
+            <p><b>本人自评：</b>本人认为想等非龙头少亏一点再出，延误了龙头的好买点。</p>
+            <p class="muted"><b>核验边界：</b>不能由此补造证通卖单或常山买单；准确延误时长、可卖数量和成交路径仍待核。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 现实执行约束与交易规则 -->
+      <section class="section" id="execution-constraints" aria-labelledby="sec-constraint-title">
+        <h2 id="sec-constraint-title"><span class="sec-num">04</span>现实执行约束：交收、冻结、现金路径与现行风控</h2>
+        <ul class="constraint-list">
+          <li><strong>当日新买不可立即卖出（T+1 交收约束）：</strong>12 月 3 日实际新买证通电子 800 股，依<a href="https://docs.static.szse.cn/www/lawrules/rule/trade/current/W020260424690713155663.pdf#page=7" target="_blank" rel="noopener">深圳证券交易所交易规则（2026年修订）第3.1.4—3.1.5条 ↗</a>，当日买入股票次一交易日方可卖出，不能在当天将这 800 股立即卖出换股。因此必须把<b>新增资金优先级的选择放在买入核心之前审查</b>。</li>
+          <li><strong>前日旧仓可卖状态待核：</strong>12 月 2 日已买 200 股，但 12 月 3 日收盘截图显示可用 0 股、冻结 1,000 股；不能据此反推全天均冻结，也不能直接认定开盘那 200 股必可卖，准确可卖状态仍待核。</li>
+          <li><strong>现金已被实际路径占用：</strong>12 月 3 日 09:33:40 第一笔加仓后，现金由 4,341.79 元降至 340.79 元；后续卖出科创半导 ETF 与中嘉博创回款后又买入证通电子，最后现金余 243.32 元。下节现金序列反映真实资金占用，不是假想换股资金表。</li>
+          <li><strong>现行风控与纪律不豁免：</strong>仍服从现行 <b>5% 周单位净值高点回撤风控</b>、模式仓位上限和既有切换纪律；本案例不新增换票豁免或满仓授权，亦非任何开板都买。此前五分钟估值观察到约 5.49% 及 8.47% 回撤，不用全周盈利证明未触线；实际首次触线时刻仍待核。</li>
+        </ul>
+      </section>
+
+      <!-- 05 已核交割证据与资金序列 -->
+      <section class="section" id="trade-evidence" aria-labelledby="sec-evidence-title">
+        <h2 id="sec-evidence-title"><span class="sec-num">05</span>已核交割证据：证通 7 笔买入、12/03 现金路径与估值口径</h2>
+
+        <h3>表一：证通电子（002197）7 笔真实买入记录（常山北明本周 0 笔成交）</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>编号</th>
+                <th>日期</th>
+                <th>时间</th>
+                <th>方向</th>
+                <th>数量</th>
+                <th>成交价</th>
+                <th>成交金额</th>
+                <th>佣金</th>
+                <th>含费净现金流</th>
+                <th>操作后持股</th>
+                <th>累计含费成本</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="num">#1</td><td class="nowrap">2026-12-02</td><td class="num">09:30:02</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">9.35</td><td class="num">935.00</td><td class="num">5.00</td><td class="num">−940.00</td><td class="num">100</td><td class="num">940.00</td></tr>
+              <tr><td class="num">#2</td><td class="nowrap">2026-12-02</td><td class="num">09:36:23</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">9.45</td><td class="num">945.00</td><td class="num">5.00</td><td class="num">−950.00</td><td class="num">200</td><td class="num">1,890.00</td></tr>
+              <tr><td class="num">#3</td><td class="nowrap">2026-12-03</td><td class="num">09:33:40</td><td class="is-profit">买入</td><td class="num">400</td><td class="num">9.99</td><td class="num">3,996.00</td><td class="num">5.00</td><td class="num">−4,001.00</td><td class="num">600</td><td class="num">5,891.00</td></tr>
+              <tr><td class="num">#4</td><td class="nowrap">2026-12-03</td><td class="num">09:38:26</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">10.07</td><td class="num">1,007.00</td><td class="num">5.00</td><td class="num">−1,012.00</td><td class="num">700</td><td class="num">6,903.00</td></tr>
+              <tr><td class="num">#5</td><td class="nowrap">2026-12-03</td><td class="num">09:38:50</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">10.02</td><td class="num">1,002.00</td><td class="num">5.00</td><td class="num">−1,007.00</td><td class="num">800</td><td class="num">7,910.00</td></tr>
+              <tr><td class="num">#6</td><td class="nowrap">2026-12-03</td><td class="num">09:39:48</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">9.90</td><td class="num">990.00</td><td class="num">5.00</td><td class="num">−995.00</td><td class="num">900</td><td class="num">8,905.00</td></tr>
+              <tr><td class="num">#7</td><td class="nowrap">2026-12-03</td><td class="num">09:54:09</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">10.37</td><td class="num">1,037.00</td><td class="num">5.00</td><td class="num">−1,042.00</td><td class="num">1,000</td><td class="num"><b>9,947.00</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="result-box">
+          <b>持仓结果边界（非亏损闭环）：</b>证通电子 1,000 股摊薄含费成本 <b>9.947 元</b>（总成本 9,947.00 元）。12 月 3 日（周四）按确认收盘截图 9.73 元计市值 9,730.00 元、浮亏 <b class="is-loss">−217.00 元</b>（现金 243.32 元、仓位 97.56%、可用 0 / 冻结 1,000）；12 月 4 日（周五）持股不动按 15:00 收盘价 10.12 元估值市值 10,120.00 元、浮盈 <b class="is-profit">+173.00 元</b>，仍未卖出。<b>不能只挑周四浮亏证明选择错误，也不能用周五回升消除买点与仓位问题；未发生的常山换股交易不计算模拟收益。</b>
+        </div>
+
+        <h3>表二：2026-12-03 实际现金变动序列（起始现金 4,341.79 元 → 期末 243.32 元）</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>代码与名称</th>
+                <th>方向</th>
+                <th>数量</th>
+                <th>含费净现金流</th>
+                <th>变动后现金余额</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="num">09:33:40</td><td>002197 证通电子</td><td class="is-profit">买入</td><td class="num">400</td><td class="num">−4,001.00</td><td class="num">340.79</td></tr>
+              <tr><td class="num">09:37:33</td><td>588170 科创半导ETF</td><td class="is-loss">卖出</td><td class="num">3,800</td><td class="num">+3,016.00</td><td class="num">3,356.79</td></tr>
+              <tr><td class="num">09:38:26</td><td>002197 证通电子</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">−1,012.00</td><td class="num">2,344.79</td></tr>
+              <tr><td class="num">09:38:50</td><td>002197 证通电子</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">−1,007.00</td><td class="num">1,337.79</td></tr>
+              <tr><td class="num">09:39:48</td><td>002197 证通电子</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">−995.00</td><td class="num">342.79</td></tr>
+              <tr><td class="num">09:51:01</td><td>000889 中嘉博创</td><td class="is-loss">卖出</td><td class="num">200</td><td class="num">+942.53</td><td class="num">1,285.32</td></tr>
+              <tr><td class="num">09:54:09</td><td>002197 证通电子</td><td class="is-profit">买入</td><td class="num">100</td><td class="num">−1,042.00</td><td class="num"><b>243.32</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">交割事实不证明每笔当时动机，仅呈现实际资金占用路径；本周完整交割中常山北明成交为 0 笔。</p>
+      </section>
+
+      <!-- 06 仍待核验事项（5 项） -->
+      <section class="section" id="pending-evidence" aria-labelledby="sec-pending-title">
+        <h2 id="sec-pending-title"><span class="sec-num">06</span>仍待核验事项（5 项）</h2>
+        <ol class="clean-list">
+          <li>常山首次开板、承接、回封的精确时间及当时可成交条件；原图和日线不能替代逐笔证据。</li>
+          <li>龙头机会时刻与证通每笔下单、可卖数量及现金可用性的同轴核验。</li>
+          <li>每笔事前计划、预算、失效条件及既有切换纪律的适用情况。</li>
+          <li>原话“8 个点对 4 个点”的起止时点与成本基准；不据此计算机会损失。</li>
+          <li>冻结 1,000 股的性质、券商日盈亏算法及真实首次 5% 触线时点；沿用原周报待核，不在案例中宣告解决。</li>
+        </ol>
+      </section>
+
+      <footer>
+        <div><b>资料口径声明：</b>本对照案例页用于训练主线龙头与非龙头核心的优先级判断与执行约束，不构成投资建议，不改写总手册既有风控阈值。</div>
+        <div class="source-links">
+          <span>归档材料与并列入口：</span>
+          <a href="data/case-study.json">对照案例整理稿</a>
+          <a href="data/trade-evidence.json">脱敏交割与资金证据</a>
+          <a href="data/leader-daily-archive.json">常山北明日线归档</a>
+          <a href="assets/leader-core-2026-12-03.png" target="_blank" rel="noopener">12月3日分时批注原图 ↗</a>
+          <a href="../kelai-mainline-2026-11/">并列案例：克来机电标准案例</a>
+          <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">返回现行总手册 ↗</a>
+          <a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-30_2026-12-04/#initiative-review" target="_blank" rel="noopener">原周复盘弃子争先节 ↗</a>
+        </div>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
