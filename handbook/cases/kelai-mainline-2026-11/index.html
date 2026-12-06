@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>克来机电：主线行情下的龙头买卖标准案例 | MESSI-10 交易手册资料库</title>
+  <meta name="description" content="克来机电（603960）2026年11月23日至12月1日主线行情下的龙头买卖标准案例：四步判断与执行流程、336根真实五分钟K线、7日行情对照、跨周6笔真实交割、正向自评、复盘训练与风险边界。">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --surface-soft: #f4f6f4;
+      --ink: #1b2220;
+      --ink-soft: #3a4440;
+      --muted: #5c6864;
+      --line: #dbe1dd;
+      --line-strong: #bac4be;
+      --green: #17634f;
+      --green-soft: #ecf5f1;
+      --blue: #075fad;
+      --blue-soft: #edf4fb;
+      --red: #9e2a38;
+      --red-soft: #fdf2f3;
+      --amber: #8a5308;
+      --amber-soft: #fcf6ea;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; min-width: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.75 var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    a:hover { color: #054986; }
+    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+      font-size: 13.5px;
+    }
+    .topbar-brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+    .topbar-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+
+    .page {
+      max-width: 1120px;
+      margin: 18px auto 32px;
+      padding: 0 24px;
+    }
+    .sheet {
+      background: var(--surface);
+      border: 0;
+      border-radius: 0;
+      padding: 28px 32px 32px;
+    }
+
+    .case-head { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 22px; }
+    .case-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink-soft);
+    }
+    .badge-green { background: var(--green-soft); border-color: #c2dfd4; color: var(--green); }
+    .badge-blue { background: var(--blue-soft); border-color: #c7ddf3; color: var(--blue); }
+    h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.35; letter-spacing: 0; }
+    .lead { margin: 0 0 10px; color: var(--ink-soft); font-size: 15px; }
+    .core-bar {
+      margin: 14px 0 16px;
+      padding: 12px 16px;
+      background: var(--blue-soft);
+      border: 1px solid #cde0f3;
+      border-left: 4px solid var(--blue);
+      border-radius: 4px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .fact-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+    }
+    .fact-cell {
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 10px 12px;
+      background: var(--surface-soft);
+    }
+    .fact-cell dt { font-size: 12px; color: var(--muted); margin: 0 0 2px; }
+    .fact-cell dd { margin: 0; font-size: 15px; font-weight: 700; color: var(--ink); }
+    .fact-cell dd.is-profit { color: var(--red); }
+    .fact-cell dd.is-loss { color: var(--green); }
+    .fact-cell dd small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+
+    .section { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .section:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      line-height: 1.4;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .sec-num { font-family: var(--font-mono); font-size: 13px; color: var(--blue); font-weight: 700; }
+    .muted { color: var(--muted); font-size: 13.5px; }
+
+    /* 四步标准流程：单独顺序清单，非嵌套卡片 */
+    .process-list { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+    .process-step {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+    .step-index {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      border: 1px solid #cde0f3;
+      border-radius: 4px;
+      text-align: center;
+      padding: 4px 0;
+    }
+    .step-body h3 { margin: 0 0 8px; font-size: 16px; line-height: 1.4; color: var(--ink); }
+    .step-rows { margin: 0; display: grid; gap: 6px; }
+    .step-row { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: 8px; font-size: 14px; }
+    .step-row dt { font-weight: 700; color: var(--ink-soft); }
+    .step-row dd { margin: 0; color: var(--ink); }
+    .step-row.is-boundary dt { color: var(--amber); }
+    .step-row.is-boundary dd { color: var(--muted); }
+
+    /* 外部336根5分钟图独立横滚容器 */
+    .chart-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: #fff;
+      padding: 8px;
+      margin: 10px 0 6px;
+    }
+    .case-chart { display: block; width: 100%; min-width: 960px; height: auto; }
+    .chart-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* 表格 */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0; border: 1px solid var(--line); border-radius: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--surface-soft); font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    .num { font-family: var(--font-mono); white-space: nowrap; }
+    .nowrap { white-space: nowrap; }
+    .is-profit { color: var(--red); font-weight: 700; }
+    .is-loss { color: var(--green); font-weight: 700; }
+
+    .notice {
+      margin: 10px 0;
+      padding: 10px 14px;
+      border: 1px solid #ebd7b3;
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      border-radius: 4px;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+    .risk-box {
+      margin: 12px 0;
+      padding: 12px 16px;
+      border: 1px solid #ecc6cb;
+      border-left: 4px solid var(--red);
+      background: var(--red-soft);
+      border-radius: 4px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .review-box {
+      margin: 12px 0;
+      padding: 12px 16px;
+      border: 1px solid #c2dfd4;
+      border-left: 4px solid var(--green);
+      background: var(--green-soft);
+      border-radius: 4px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .clean-list { margin: 8px 0 0; padding-left: 20px; }
+    .clean-list li { margin: 6px 0; font-size: 14px; }
+
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 10px; }
+    .col-block { border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; background: var(--surface-soft); }
+    .col-block h3 { margin: 0 0 8px; font-size: 15.5px; color: var(--ink); }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .source-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+
+    @media (max-width: 820px) {
+      .fact-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .topbar-inner { padding: 10px 14px; }
+      .page { padding: 0 10px; margin: 10px auto 24px; }
+      .sheet { padding: 18px 14px 22px; }
+      h1 { font-size: 21px; }
+      .fact-strip { grid-template-columns: 1fr; }
+      .process-step { grid-template-columns: 1fr; gap: 8px; }
+      .step-index { width: 52px; }
+      .step-row { grid-template-columns: 1fr; gap: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-brand" href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">MESSI-10 交易手册 · 标准案例库</a>
+      <nav class="topbar-links" aria-label="案例导航">
+        <a href="https://travelstocks.github.io/MESSI-10-Trading-System/#leader-essence">返回现行主手册 ↗</a>
+        <a href="https://travelstocks.github.io/MESSI-10-Trading-Library/">资料库首页 ↗</a>
+        <a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-30_2026-12-04/#kelai-case-review" target="_blank" rel="noopener">原周复盘案例节 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="sheet">
+      <header class="case-head">
+        <div class="case-badges">
+          <span class="badge badge-green">主线一 · 主升标准案例</span>
+          <span class="badge badge-blue">克来机电 603960</span>
+          <span class="badge">行情 2026-11-23 至 12-01 · 交易 11-26 至 11-30</span>
+          <span class="badge">本人指定纳入 · 2026-12-06</span>
+        </div>
+        <h1>克来机电：主线行情下的龙头买卖标准案例</h1>
+        <p class="lead"><b>案例定性：</b>本人指定的正向标准案例，用于训练主线判断、买卖点和退出复盘；不等于每笔历史操作均已证明满足全部事前条件。本页将已核交割/行情事实与本人阶段回忆、事后预期严格分列。</p>
+
+        <div class="core-bar">
+          <b>核心原则：</b>以主线与龙头地位为前提，观察分歧承接和回流确认，按事前预算建仓与加仓；遇到断板、量能与压力变化，结合大盘、题材、个股三者次日预案兑现退出。<b>复制判断与执行过程，不复制固定板数、七个点卖出或满仓比例。</b>
+        </div>
+
+        <dl class="fact-strip" aria-label="案例核心事实摘要">
+          <div class="fact-cell">
+            <dt>跨周闭环净盈亏</dt>
+            <dd class="is-profit">+1,085.00 元<small>买含费 8,546.08 / 卖净 9,631.08</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>真实交割结构</dt>
+            <dd>6 笔（400 股归零）<small>1 建仓 + 3 加仓 + 2 卖出</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>卖出相对前收</dt>
+            <dd>+7.15% / +7.06%<small>加权 24.115 元；日高 24.58 在 14:45</small></dd>
+          </div>
+          <div class="fact-cell">
+            <dt>退出后次日表现</dt>
+            <dd class="is-loss">−9.99%（12/01）<small>336 根 5m 行情区间 11/23–12/01</small></dd>
+          </div>
+        </dl>
+      </header>
+
+      <!-- 01 四步标准流程 -->
+      <section class="section" id="four-step-process" aria-labelledby="sec-process-title">
+        <h2 id="sec-process-title"><span class="sec-num">01</span>四步标准流程：标准动作、案例事实与核验边界</h2>
+        <p class="muted">复盘与盘前对照时，按以下四步顺序逐项核对，避免把事后盈利倒推为事前完整合规。</p>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <div class="step-index">01</div>
+            <div class="step-body">
+              <h3>环境确认：先主线，再龙头</h3>
+              <dl class="step-rows">
+                <div class="step-row">
+                  <dt>标准动作</dt>
+                  <dd>记录大盘环境、题材强度与梯队响应，确认龙头地位和所属模式；区分分化与分歧，检查次日压力、异动风险及账户风控。</dd>
+                </div>
+                <div class="step-row">
+                  <dt>案例事实</dt>
+                  <dd>11/23 至 11/25 连续一字的个股 OHLC 已核；启动、续强、分化及机器人主线定位是本人的阶段回忆。</dd>
+                </div>
+                <div class="step-row is-boundary">
+                  <dt>核验边界</dt>
+                  <dd>仅个股一字不够证明整个板块强度；题材梯队、大盘共振和监管异动的原始证据仍待补。</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <div class="step-index">02</div>
+            <div class="step-body">
+              <h3>分歧建仓：看承接与合格触发</h3>
+              <dl class="step-rows">
+                <div class="step-row">
+                  <dt>标准动作</dt>
+                  <dd>在主线及龙头资格仍成立时审查开板放量后的承接、回封与失效条件；事前写明预算，不以开板本身自动触发买入。</dd>
+                </div>
+                <div class="step-row">
+                  <dt>案例事实</dt>
+                  <dd>11/26 09:38:57 买入 100 股，20.46 元（含费净流出 2,051.02 元）；当日开 20.20、高 20.46、低 19.24、收 20.46。</dd>
+                </div>
+                <div class="step-row is-boundary">
+                  <dt>核验边界</dt>
+                  <dd>五分钟行情不能证明该成交前的逐笔回封顺序与完整信号，不能因后来封板将买点自动评为完全合规。</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <div class="step-index">03</div>
+            <div class="step-body">
+              <h3>回流加仓：逐笔确认，分清时段</h3>
+              <dl class="step-rows">
+                <div class="step-row">
+                  <dt>标准动作</dt>
+                  <dd>独立核验题材回流、龙头主动性和承接，并服从既有仓位上限与失效保护；不是无条件摊低成本。</dd>
+                </div>
+                <div class="step-row">
+                  <dt>案例事实</dt>
+                  <dd>11/27 共 3 次各买入 100 股：09:30:21 @ 21.71、09:36:30 @ 21.07、13:02:48 @ 22.02；累计持仓 400 股。</dd>
+                </div>
+                <div class="step-row is-boundary">
+                  <dt>核验边界</dt>
+                  <dd>前两笔是早盘成交，仅第三笔发生在午后，不能把全部加仓改称午后强回流确认买点；各笔事前信号和预算仍待核。</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <div class="step-index">04</div>
+            <div class="step-body">
+              <h3>兑现退出：执行预案，结束暴露</h3>
+              <dl class="step-rows">
+                <div class="step-row">
+                  <dt>标准动作</dt>
+                  <dd>结合大盘、题材、个股的次日预案与转弱保护处理持仓，避免把良性断板当作低风险保证；退出不以卖在最高点为目标。</dd>
+                </div>
+                <div class="step-row">
+                  <dt>案例事实</dt>
+                  <dd>11/30 11:24:11 卖 300 股 @ 24.12，11:29:55 卖 100 股 @ 24.10，持仓归零；相对 11/27 前收 22.51 分别约 +7.15%、+7.06%。</dd>
+                </div>
+                <div class="step-row is-boundary">
+                  <dt>核验边界</dt>
+                  <dd>不是最高点卖出：当日最高 24.58 在 14:45 五分钟栏出现。12/01 约跌 9.99% 是退出后的观察，不能反推当时已知或保证下一案例结果。</dd>
+                </div>
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 02 真实336根5分钟K线图 -->
+      <section class="section" id="case-chart" aria-labelledby="sec-chart-title">
+        <h2 id="sec-chart-title"><span class="sec-num">02</span>跨周五分钟真实 K 线与 6 笔成交标点（11/23–12/01）</h2>
+        <p class="muted">共 336 根真实五分钟 OHLC 及成交量柱，6 个编号标点与下方交割表一一对应。三个关键时点（11/27 13:10、11/30 14:45、12/01 15:00）经<a href="data/kelai-quote-check-2026-12-06.json">关键时点同源复核稿</a>向原公开行情来源重抓一致（同来源校验，非第二独立数据源）。</p>
+        <div class="chart-wrap">
+          <img class="case-chart" src="data/kelai-case-2026-12-06.svg" width="1600" height="600" alt="克来机电 2026年11月23日至12月1日 336根真实五分钟K线与6笔买卖标记" loading="lazy">
+        </div>
+        <div class="chart-bar">
+          <span>336根五分钟K线，6个编号对应下方真实成交。</span>
+          <a href="data/kelai-case-2026-12-06.svg" target="_blank" rel="noopener">新窗口直接打开原图 ↗</a>
+        </div>
+      </section>
+
+      <!-- 03 七日对照：行情事实 vs 本人回忆 -->
+      <section class="section" id="daily-comparison" aria-labelledby="sec-daily-title">
+        <h2 id="sec-daily-title"><span class="sec-num">03</span>七日逐日对照：已核行情事实与本人阶段回忆分列</h2>
+        <p class="muted">本人已确认口述“23 至 30 号”即 2026 年 11 月 23 日至 30 日；下表将客观五分钟聚合日线与本人事后阶段回忆分开列示。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>本人阶段回忆（非已核盘面定性）</th>
+                <th>开 / 高 / 低 / 收（元）</th>
+                <th>成交量（股）</th>
+                <th>日涨跌幅</th>
+                <th>已核交割</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="nowrap">2026-11-23</td>
+                <td>题材启动爆发，一字</td>
+                <td class="num">15.37 / 15.37 / 15.37 / 15.37</td>
+                <td class="num">2,416,300</td>
+                <td class="num">—</td>
+                <td class="nowrap">0 笔</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-11-24</td>
+                <td>续强，一字</td>
+                <td class="num">16.91 / 16.91 / 16.91 / 16.91</td>
+                <td class="num">1,544,900</td>
+                <td class="num is-profit">+10.02%</td>
+                <td class="nowrap">0 笔</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-11-25</td>
+                <td>分化，龙头一字</td>
+                <td class="num">18.60 / 18.60 / 18.60 / 18.60</td>
+                <td class="num">3,825,153</td>
+                <td class="num is-profit">+9.99%</td>
+                <td class="nowrap">0 笔</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-11-26</td>
+                <td>开板放量分歧，弱回流</td>
+                <td class="num">20.20 / 20.46 / 19.24 / 20.46</td>
+                <td class="num">64,918,452</td>
+                <td class="num is-profit">+10.00%</td>
+                <td class="nowrap">买 1 笔（#1）</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-11-27</td>
+                <td>共振大盘与题材强回流，5 进 6</td>
+                <td class="num">21.11 / 22.51 / 20.26 / 22.51</td>
+                <td class="num">62,350,349</td>
+                <td class="num is-profit">+10.02%</td>
+                <td class="nowrap">买 3 笔（早盘 2 + 午后 1）</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-11-30</td>
+                <td>良性断板，爆量与异动压力下兑现</td>
+                <td class="num">22.51 / 24.58 / 22.00 / 23.63</td>
+                <td class="num">73,962,434</td>
+                <td class="num is-profit">+4.98%</td>
+                <td class="nowrap">卖 2 笔（#5、#6 归零）</td>
+              </tr>
+              <tr>
+                <td class="nowrap">2026-12-01</td>
+                <td>盘前大盘分歧预期，卖出后股价下跌</td>
+                <td class="num">21.27 / 21.95 / 21.27 / 21.27</td>
+                <td class="num">11,548,424</td>
+                <td class="num is-loss">−9.99%</td>
+                <td class="nowrap">0 笔（已空仓）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 04 六笔跨周真实交割 -->
+      <section class="section" id="case-fills" aria-labelledby="sec-fills-title">
+        <h2 id="sec-fills-title"><span class="sec-num">04</span>跨周 6 笔真实交割明细（11/26–11/30）</h2>
+        <div class="notice">
+          <b>统计口径提醒：</b>本案例横跨两个自然周（前周 11/26–11/27 买入 4 笔、后周 11/30 卖出 2 笔），仅作为标准案例闭环教学展示，<b>请勿重复计入任意单周的逐笔成交统计或账户收益</b>。
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>编号</th>
+                <th>日期</th>
+                <th>时间</th>
+                <th>方向与时段标注</th>
+                <th>股数</th>
+                <th>成交价</th>
+                <th>成交金额</th>
+                <th>含费净现金流</th>
+                <th>操作后持股</th>
+                <th>累计净额</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num">#1</td>
+                <td class="nowrap">2026-11-26</td>
+                <td class="num">09:38:57</td>
+                <td class="is-profit nowrap">买入（初始建仓）</td>
+                <td class="num">100</td>
+                <td class="num">20.46</td>
+                <td class="num">2,046.00</td>
+                <td class="num">−2,051.02</td>
+                <td class="num">100</td>
+                <td class="num">−2,051.02</td>
+              </tr>
+              <tr>
+                <td class="num">#2</td>
+                <td class="nowrap">2026-11-27</td>
+                <td class="num">09:30:21</td>
+                <td class="is-profit nowrap">买入（早盘加仓）</td>
+                <td class="num">100</td>
+                <td class="num">21.71</td>
+                <td class="num">2,171.00</td>
+                <td class="num">−2,176.02</td>
+                <td class="num">200</td>
+                <td class="num">−4,227.04</td>
+              </tr>
+              <tr>
+                <td class="num">#3</td>
+                <td class="nowrap">2026-11-27</td>
+                <td class="num">09:36:30</td>
+                <td class="is-profit nowrap">买入（早盘加仓）</td>
+                <td class="num">100</td>
+                <td class="num">21.07</td>
+                <td class="num">2,107.00</td>
+                <td class="num">−2,112.02</td>
+                <td class="num">300</td>
+                <td class="num">−6,339.06</td>
+              </tr>
+              <tr>
+                <td class="num">#4</td>
+                <td class="nowrap">2026-11-27</td>
+                <td class="num">13:02:48</td>
+                <td class="is-profit nowrap">买入（午后加仓）</td>
+                <td class="num">100</td>
+                <td class="num">22.02</td>
+                <td class="num">2,202.00</td>
+                <td class="num">−2,207.02</td>
+                <td class="num">400</td>
+                <td class="num">−8,546.08</td>
+              </tr>
+              <tr>
+                <td class="num">#5</td>
+                <td class="nowrap">2026-11-30</td>
+                <td class="num">11:24:11</td>
+                <td class="is-loss nowrap">卖出（较前收 +7.15%）</td>
+                <td class="num">300</td>
+                <td class="num">24.12</td>
+                <td class="num">7,236.00</td>
+                <td class="num">+7,227.31</td>
+                <td class="num">100</td>
+                <td class="num">−1,318.77</td>
+              </tr>
+              <tr>
+                <td class="num">#6</td>
+                <td class="nowrap">2026-11-30</td>
+                <td class="num">11:29:55</td>
+                <td class="is-loss nowrap">卖出（较前收 +7.06%）</td>
+                <td class="num">100</td>
+                <td class="num">24.10</td>
+                <td class="num">2,410.00</td>
+                <td class="num">+2,403.77</td>
+                <td class="num">0</td>
+                <td class="num is-profit">+1,085.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">闭环合计：买入含费总成本 <b>8,546.08 元</b> · 卖出净回款 <b>9,631.08 元</b> · 净收益 <b class="is-profit">+1,085.00 元</b> · 加权卖价 <b>24.115 元</b>（相对 11/27 收盘 22.51 元约 +7.13%）。</p>
+      </section>
+
+      <!-- 05 正向自评与风控边界 -->
+      <section class="section" id="review-and-boundary" aria-labelledby="sec-review-title">
+        <h2 id="sec-review-title"><span class="sec-num">05</span>正向自评、逐项核对与现行风控边界</h2>
+
+        <div class="review-box">
+          <b>本人正向自评与已核正向事实：</b>本人明确评价本轮建仓、加仓和兑现做得好，要求作为标准案例长期学习。已核的正向事实是完成 400 股跨周闭环、净收益 <b>1,085.00 元</b>，并于次日下跌前退出；<b>不把盈利等同于全部信号和风险条件均已验证</b>。
+        </div>
+
+        <ul class="clean-list">
+          <li><b>建仓、加仓、清仓出局：</b>交割为 1 笔初始建仓、3 笔加仓、2 笔卖出；“清仓”与“出局”是最终持仓归零状态，不另虚构第 4 种成交步骤。</li>
+          <li><b>11/27 分时时段不可混称：</b>09:30:21、09:36:30 为早盘买入，仅 13:02:48 位于午后，不能把全部三笔都称为午后回流确认单。</li>
+          <li><b>七个点左右兑现与非最高点：</b>两笔卖出较前收 22.51 元分别约 +7.15% 与 +7.06%，与回忆一致；但 11/30 日内最高 24.58 出现在 14:45 五分钟 K 线（晚于卖出），并非当日最高点卖出。</li>
+          <li><b>良性断板不等于抗跌保证：</b>即便将 11/30 归为良性断板，12/01 收盘较前收仍约 −9.99%，“最多小绿盘负一负二”不是风险上限。</li>
+        </ul>
+
+        <div class="risk-box">
+          <b>现行风控边界（严格不放宽、不补新阈值）：</b>本案例不新增模式、不放宽总手册现行仓位与 <b>5% 周净值高点回撤规则</b>。六至八板仍属既有高位风险分类；不得从本案例推出“六板必买”“七板必有溢价”“良性断板次日最多跌一两个点”或“连续两天分歧题材必然结束”。
+        </div>
+      </section>
+
+      <!-- 06 可复用复盘训练与未核边界 -->
+      <section class="section" id="exercise-and-pending" aria-labelledby="sec-exercise-title">
+        <h2 id="sec-exercise-title"><span class="sec-num">06</span>可复用复盘训练与未核边界清单</h2>
+        <div class="two-col">
+          <div class="col-block">
+            <h3>可复用复盘训练（3 步）</h3>
+            <ol class="clean-list">
+              <li>遮住后续 K 线，分别停在 11/26、11/27 三次买入前，写明大盘、题材、个股证据，哪些已知、哪些只是预期。</li>
+              <li>每次开仓或加仓前记录资格、触发、仓位预算、最大可承受损失和失效动作；不因本轮盈利省略门禁。</li>
+              <li>停在 11/30 两次卖出前，写出继续持有和退出的条件；区分已执行动作、当天实际高点与次日事后结果。</li>
+            </ol>
+          </div>
+          <div class="col-block">
+            <h3>仍待补核的原始证据（4 项）</h3>
+            <ol class="clean-list">
+              <li>11/23 至 11/30 题材梯队、涨停响应与大盘共振的同时间证据。</li>
+              <li>五进六等板数、监管异动压力及次日预期的当时依据。</li>
+              <li>四笔买入前的精确承接回封信号、盘前计划和仓位预算。</li>
+              <li>两笔卖出当时具体触发与原定保护条件；不以事后下跌补造动机。</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div><b>资料口径声明：</b>本案例页为个人交易复盘与标准流程训练记录，不构成投资建议或收益保证，不改写总手册既有风控阈值。</div>
+        <div class="source-links">
+          <span>本地归档材料：</span>
+          <a href="data/case-standard.json">标准案例整理稿</a>
+          <a href="data/kelai-case-2026-12-06.json">克来机电案例核算数据</a>
+          <a href="data/kelai-case-2026-12-06.svg" target="_blank" rel="noopener">克来跨周案例原图 ↗</a>
+          <a href="data/kelai-quote-check-2026-12-06.json">关键时点同源复核稿</a>
+          <a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-11-30_2026-12-04/#kelai-case-review" target="_blank" rel="noopener">原周度交割复盘案例节 ↗</a>
+        </div>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
