@@ -8,23 +8,23 @@
   "files": [
     {
       "path": "index.html",
-      "bytes": 105019,
-      "sha256": "54755cb9bad7b5479ea4b59d3f3fc83c181a2a90a679a6f59290d4b3b4281060"
+      "bytes": 114946,
+      "sha256": "581c87c0c23f2ba7cea57b75b5645fd019a6df575436999a362a314300e5e8f3"
     },
     {
       "path": "complete.html",
-      "bytes": 604117,
-      "sha256": "365cc4404e7cf93dc4ad1202d969f43bdb101ba158d2f8575cbfbf21ae8d56db"
+      "bytes": 614359,
+      "sha256": "992690da960cc169d66d5872ba62454b1eabd790057f37b0860eb224e34b88a0"
     },
     {
       "path": "knowledge.html",
-      "bytes": 501730,
-      "sha256": "70dc0ab6596e63c95e9630e416d056a99d42d042e45577af4b81b3350e69a0ee"
+      "bytes": 502096,
+      "sha256": "ca5cde625eea2ef7982465edb535d6df5b29131d2085e6710d5a77dfc85036ff"
     },
     {
       "path": "sources.html",
-      "bytes": 484608,
-      "sha256": "fc664bbb7a3bc760c27c222d81624880d165f46c23bcd51dcb24212176400a4f"
+      "bytes": 484884,
+      "sha256": "49c1202a9701a5a49003deba18e5ccfe7e402e5e32c63ddb1cb030a5ba3ff9e8"
     },
     {
       "path": "book.css",
@@ -37,6 +37,11 @@
       "sha256": "aa3630c524822eb01cf409cda139e7fdded11983a924f824d307daa33bf2aa97"
     },
     {
+      "path": "book-chapter-six.css",
+      "bytes": 9247,
+      "sha256": "36cc22dac4779d2d10dbca2e08d52c40b10cbe99bd2e365a595dd454a0ccb6a9"
+    },
+    {
       "path": "book.js",
       "bytes": 17086,
       "sha256": "de5692d1a6856f5cd5ca401dce49431f1ca2543d22b5f4e0dbf316499b3742dc"
@@ -44,7 +49,7 @@
     {
       "path": "coverage.csv",
       "bytes": 283735,
-      "sha256": "c61239784fb0ae93ca26d2efd0076e5141cb7341844176ea50791f4c5d63dc42"
+      "sha256": "d8e61410f0df72d929b319491f8025b833473921ac7e490df3550e0cae8e0a93"
     },
     {
       "path": "knowledge-points.json",
@@ -63,18 +68,18 @@
     },
     {
       "path": "trading-system-book-online.pdf",
-      "bytes": 2168256,
-      "sha256": "5c4ce62e8f94422107efdd1ab13bfaf532a1bbd4d46ba6313f522868b3331dfd"
+      "bytes": 2235037,
+      "sha256": "e518fce5ac238b84474fbd133220418a9cf014f3ee72d6d38c79eefc755169a2"
     },
     {
       "path": "complete-book-online.pdf",
-      "bytes": 5626697,
-      "sha256": "7d2c5fbf17a27088962223c145b67499da59b78effa90b6e60673460142bba57"
+      "bytes": 5677941,
+      "sha256": "f9590a70d149cb03cfcda7624c93c2304f6fc1bab680b38f62effe23337a6e19"
     },
     {
       "path": "knowledge-appendix-online.pdf",
       "bytes": 4690582,
-      "sha256": "5bb2321f0fd44a7e3ff74abe9788031b4d9cb50ab1dcf133ede113d5a9919922"
+      "sha256": "5fa06a62fa06c3e61607a97929a69540b8e452655595acc5187fd9aa6c7ac208"
     },
     {
       "path": "assets/case-jinjian.png",

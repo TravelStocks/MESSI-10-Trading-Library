@@ -1093,7 +1093,7 @@ MESSI-10-Trading-Library,handbook/framework-model/source-data.js,57838,13ca3897a
 MESSI-10-Trading-Library,handbook/framework-model/style.css,6456,581f4cd59bcdcdf2218dba7928179c2550310cf9289e44fd1e3375467a425a43,other,辅助文件，已盘点保留,0
 MESSI-10-Trading-Library,handbook/framework-model/trading-system.xmind,566263,36b61352f5aae7af9e6619efd9393790d8e50eb2d0607dbb321a136f7f87eec0,other,辅助文件，已盘点保留,0
 MESSI-10-Trading-Library,handbook/history/mode-budgets-2026-11-22.html,5386,1e39153780db371f34acc77152641c221e7c2ebb21d4a668967523bb1c860323,content,资料或数据归档，原快照保留，不逐行搬入正文,0
-MESSI-10-Trading-Library,handbook/index.html,393680,ea49f4c1226d8705560902baade0f7964cd8cdc8b2b935deefea176a0463e5cd,content,正文/附录直接引用 14 次,14
+MESSI-10-Trading-Library,handbook/index.html,393680,ea49f4c1226d8705560902baade0f7964cd8cdc8b2b935deefea176a0463e5cd,content,正文/附录直接引用 17 次,17
 MESSI-10-Trading-Library,handbook/life-strategy/app.js,13707,f5534a6154ab150f6947e2f20b5dad9274b8976f84144e6cfa939ba5491b394f,model-code,模型及实现，按知识条目提炼,0
 MESSI-10-Trading-Library,handbook/life-strategy/index.html,49588,62c7851535a6a2826ce48ca006cb2f90d632a38d7ec14125d4e865063c2945af,content,正文/附录直接引用 3 次,3
 MESSI-10-Trading-Library,handbook/life-strategy/source.html,18740,e0dd2394f01496acebfc28a94bc984eaf96f9f179715ab4183e3ade4524327e9,content,资料或数据归档，原快照保留，不逐行搬入正文,0
@@ -1281,7 +1281,7 @@ MESSI-10-Trading-System,framework-model/original-map.png,372036,acfa8267245722bb
 MESSI-10-Trading-System,framework-model/source-data.js,57838,13ca3897a6ea9bbc64b7fa4d47cb7f93fc08e5850c9b59e9a86b10801cbdc21e,model-code,模型及实现，按知识条目提炼,0
 MESSI-10-Trading-System,framework-model/style.css,6456,581f4cd59bcdcdf2218dba7928179c2550310cf9289e44fd1e3375467a425a43,other,辅助文件，已盘点保留,0
 MESSI-10-Trading-System,framework-model/trading-system.xmind,566263,36b61352f5aae7af9e6619efd9393790d8e50eb2d0607dbb321a136f7f87eec0,other,辅助文件，已盘点保留,0
-MESSI-10-Trading-System,index.html,45342,8fabace9c243d0b92b2eedbc83c9cbd9411fc79d62d7e1b5860f768799d37ab3,content,正文/附录直接引用 11 次,11
+MESSI-10-Trading-System,index.html,45342,8fabace9c243d0b92b2eedbc83c9cbd9411fc79d62d7e1b5860f768799d37ab3,content,正文/附录直接引用 13 次,13
 MESSI-10-Trading-System,life-strategy/app.js,13707,f5534a6154ab150f6947e2f20b5dad9274b8976f84144e6cfa939ba5491b394f,model-code,模型及实现，按知识条目提炼,0
 MESSI-10-Trading-System,life-strategy/index.html,761,936d5369252649b617d8629289f2b512cebc4d5139faa9dd297f2345d04ffd58,content,资料或数据归档，原快照保留，不逐行搬入正文,0
 MESSI-10-Trading-System,life-strategy/source.html,766,eaf330a4acb8658e652679d88c4d1cc305ac150b8cd07e2078f7d0791582347c,content,资料或数据归档，原快照保留，不逐行搬入正文,0
