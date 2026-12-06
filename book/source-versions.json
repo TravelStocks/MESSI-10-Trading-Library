@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "daily-trading-workbench",
+    "sha": "f3784c57475fd5b63ff41a11bdc8bb4ecf53280d",
+    "commit_date": "2026-12-05T18:09:33Z",
+    "message": "Refresh public market observations",
+    "url": "https://github.com/TravelStocks/daily-trading-workbench/tree/f3784c57475fd5b63ff41a11bdc8bb4ecf53280d",
+    "archive_sha256": "4d6164dae1813fe633707ad8ac2e03a0a42a146874d615051276da3c3ece3b00"
+  },
+  {
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "sha": "4dc20d6cb9368d4f0c3deb66472f243169870a18",
+    "commit_date": "2026-12-05T03:48:36Z",
+    "message": "Publish latest weekly review through December 4, account curve and theme-rhythm archive",
+    "url": "https://github.com/TravelStocks/weekly-monthly-quarterly-yearly-trading-review/tree/4dc20d6cb9368d4f0c3deb66472f243169870a18",
+    "archive_sha256": "070c42ff4a92c8b6a93eed5b36aa0b5770bd829ca6190eec66abaa94b2433e19"
+  },
+  {
+    "repo": "daily-trading-review",
+    "sha": "28b630e6831a7e5b1f15aa8f8a58ff6b2df51a8e",
+    "commit_date": "2026-12-04T15:02:11Z",
+    "message": "Publish 2026-12-03 full review with five visual modules",
+    "url": "https://github.com/TravelStocks/daily-trading-review/tree/28b630e6831a7e5b1f15aa8f8a58ff6b2df51a8e",
+    "archive_sha256": "7b6060c3c5fa5510be8b05150d0863fa94a2c2e902d184e8f9033cf8530339c6"
+  },
+  {
+    "repo": "MESSI-10-Trading-Library",
+    "sha": "85f81df7c0edf474feff0302e5d5ac36e7a7ffca",
+    "commit_date": "2026-11-30T01:17:14Z",
+    "message": "Extend study checklist with weekly practice tasks",
+    "url": "https://github.com/TravelStocks/MESSI-10-Trading-Library/tree/85f81df7c0edf474feff0302e5d5ac36e7a7ffca",
+    "archive_sha256": "e6eaadc234113e9669fc73512242422ec0f24fdf56269f0200c6d9009a73abd1"
+  },
+  {
+    "repo": "MESSI-10-Trading-System",
+    "sha": "c22aa50fa8f512cc97c8e722d8f7368c3ae2ca0a",
+    "commit_date": "2026-11-30T01:17:13Z",
+    "message": "Add four weekly training goals to study checklist",
+    "url": "https://github.com/TravelStocks/MESSI-10-Trading-System/tree/c22aa50fa8f512cc97c8e722d8f7368c3ae2ca0a",
+    "archive_sha256": "4f0682028b204c3e0b574c38f54f721cc36714b5a6ba49ac38a871ca609f100c"
+  }
+]

@@ -1,0 +1,3021 @@
+[
+  {
+    "id": "P001",
+    "topic": "判断顺序",
+    "point": "天时决定仓位，天时、地利、人和共同决定买卖点",
+    "status": "current",
+    "source_paths": [
+      "2026-09-21_2026-09-30/index.html#decision-framework"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P001"
+  },
+  {
+    "id": "P002",
+    "topic": "判断顺序",
+    "point": "固定十步：天时→地利→题材→阶段→个股→地位→模式→仓位→买点→卖点",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#decision-framework"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P002"
+  },
+  {
+    "id": "P003",
+    "topic": "判断顺序",
+    "point": "阶段是前置条件，不是买后解释",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#decision-framework"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P003"
+  },
+  {
+    "id": "P004",
+    "topic": "判断顺序",
+    "point": "天时先看赚钱效应、亏钱效应、情绪周期、量能、连板高度与监管压力",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#decision-framework"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P004"
+  },
+  {
+    "id": "P005",
+    "topic": "判断顺序",
+    "point": "本人后续确认：天时不好慢进快出、先兑现；天时好才快进慢出。弱天时常规不新增，受限例外另核",
+    "status": "current",
+    "source_paths": [
+      "2026-09-21_2026-09-30/index.html#second-review"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P005"
+  },
+  {
+    "id": "P006",
+    "topic": "判断顺序",
+    "point": "个股条件再好，不能覆盖天时给出的仓位约束",
+    "status": "current",
+    "source_paths": [
+      "2026-09-21_2026-09-30/index.html#decision-framework"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P006"
+  },
+  {
+    "id": "P007",
+    "topic": "判断顺序",
+    "point": "先停止放大错误，再稳定复制优势，不靠增加出手数量",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P007"
+  },
+  {
+    "id": "P008",
+    "topic": "周期与龙头",
+    "point": "永远以龙头的节奏定义板块的节奏",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P008"
+  },
+  {
+    "id": "P009",
+    "topic": "周期与龙头",
+    "point": "龙头一字顶死或迅速拉板＝分化或强高潮；首次开板放量＝大分歧",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P009"
+  },
+  {
+    "id": "P010",
+    "topic": "周期与龙头",
+    "point": "分化标志：约2—3个、最多3—4个前排仍一致，其他前排开始断板",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P010"
+  },
+  {
+    "id": "P011",
+    "topic": "周期与龙头",
+    "point": "分歧标志是龙头自身开板放量，而非后排下跌",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#group-definitions"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P011"
+  },
+  {
+    "id": "P012",
+    "topic": "周期与龙头",
+    "point": "分歧后回流：前排开到零轴附近仍能回流上板",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P012"
+  },
+  {
+    "id": "P013",
+    "topic": "周期与龙头",
+    "point": "龙头回封只证明自身转强，其他核心仍须独立验证",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#boundaries"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P013"
+  },
+  {
+    "id": "P014",
+    "topic": "周期与龙头",
+    "point": "“强强弱强弱”是本轮案例路径，不是固定天数模板",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P014"
+  },
+  {
+    "id": "P015",
+    "topic": "周期与龙头",
+    "point": "周期五阶段：启动、高潮、分化、分歧、退潮或二波",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#group-definitions"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P015"
+  },
+  {
+    "id": "P016",
+    "topic": "周期与龙头",
+    "point": "旧周期补跌与新主线候选加强可以并存",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P016"
+  },
+  {
+    "id": "P017",
+    "topic": "周期与龙头",
+    "point": "龙头身份不能替代买点；同一票换环境、阶段、买点就是新判断",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P017"
+  },
+  {
+    "id": "P018",
+    "topic": "买点",
+    "point": "普通龙头三类触发：竞价超预期缺口、回封大单半路、板上连续大单进攻",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P018"
+  },
+  {
+    "id": "P019",
+    "topic": "买点",
+    "point": "1/4口径＝进攻大单≥上方压单×1/4，只是准备排单信号",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P019"
+  },
+  {
+    "id": "P020",
+    "topic": "买点",
+    "point": "二波三项同日：突破上一波最高价＋相对昨收≥5%＋当天尾盘确认",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#core"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P020"
+  },
+  {
+    "id": "P021",
+    "topic": "买点",
+    "point": "二波5%以昨收为基准，不是比上一波最高价再涨5%",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#core"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P021"
+  },
+  {
+    "id": "P022",
+    "topic": "买点",
+    "point": "龙二波首次主动突破才是买点，不再创新高是卖点，错过不补追",
+    "status": "current",
+    "source_paths": [
+      "2026-11-09_2026-11-13/index.html#priority-rules"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P022"
+  },
+  {
+    "id": "P023",
+    "topic": "买点",
+    "point": "补涨只研究三板且地位确认，四板起不再新开仓",
+    "status": "current",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/mode-boundaries-2026-11-06.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P023"
+  },
+  {
+    "id": "P024",
+    "topic": "买点",
+    "point": "监管反核只做监管函首日首次反核上板，≤两成、次日退出",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/mode-boundaries-2026-11-06.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P024"
+  },
+  {
+    "id": "P025",
+    "topic": "买点",
+    "point": "同身位PK未决不参与，等胜负明确再研究；胜出也不等于必须追",
+    "status": "current",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/three-mistakes-2026-11-06.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P025"
+  },
+  {
+    "id": "P026",
+    "topic": "买点",
+    "point": "低吸前提：核心地位有效、有辨识度与主动性、抛压释放后承接有效、题材有回流空间",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P026"
+  },
+  {
+    "id": "P027",
+    "topic": "买点",
+    "point": "买不到不降级到被动跟风，也不为成交追价",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P027"
+  },
+  {
+    "id": "P028",
+    "topic": "买点",
+    "point": "竞价超预期与缺口是独立触发，不靠盘中随后承接追认",
+    "status": "current",
+    "source_paths": [
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P028"
+  },
+  {
+    "id": "P029",
+    "topic": "买点",
+    "point": "板上换手：下方抛压≤买一封单1/10可暂不退出，属持仓观察非买点",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/jinyao-board-turnover.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P029"
+  },
+  {
+    "id": "P030",
+    "topic": "买点",
+    "point": "补涨2进3成功后当晚准备次日隔夜排单，排不到就放弃",
+    "status": "observation",
+    "source_paths": [
+      "2026-10-08_2026-10-16/index.html#priority-title"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P030"
+  },
+  {
+    "id": "P031",
+    "topic": "卖点",
+    "point": "断板转弱、承接或题材逻辑失效即退出，不摊平",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P031"
+  },
+  {
+    "id": "P032",
+    "topic": "卖点",
+    "point": "二波专属退出：首次收盘跌≥5%减3/4、连弱两天退出、低开>4%不能速回昨收退出",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#core"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P032"
+  },
+  {
+    "id": "P033",
+    "topic": "卖点",
+    "point": "抓到龙后两板要保护，第四天只做验证，不强板机械减半",
+    "status": "historical",
+    "source_paths": [
+      "2026-06-08_2026-06-12/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P033"
+  },
+  {
+    "id": "P034",
+    "topic": "卖点",
+    "point": "真分歧日非龙头核心的冲高是被动修复，优先视为减仓窗口",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P034"
+  },
+  {
+    "id": "P035",
+    "topic": "卖点",
+    "point": "条件单纪律：−5%条件止损执行成功，小亏但纪律被验证",
+    "status": "current",
+    "source_paths": [
+      "2026-06-08_2026-06-12/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P035"
+  },
+  {
+    "id": "P036",
+    "topic": "卖点",
+    "point": "冲高卖出后尾盘再接是独立交易，须重新满足承接与回流条件",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P036"
+  },
+  {
+    "id": "P037",
+    "topic": "卖点",
+    "point": "减仓不要求卖在最高点，跟随冲高按预案兑现",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#three-screen"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P037"
+  },
+  {
+    "id": "P038",
+    "topic": "卖点",
+    "point": "深水与持续走弱是独立退出信号，不等反抽",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#core"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P038"
+  },
+  {
+    "id": "P039",
+    "topic": "卖点",
+    "point": "趋势失效线未设前不摊平；破位后继续走弱进入冷静模式",
+    "status": "current",
+    "source_paths": [
+      "2026-07-06_2026-07-10/index.html#ticket-analysis"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P039"
+  },
+  {
+    "id": "P040",
+    "topic": "卖点",
+    "point": "高潮次日不接力，只减仓、清仓",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P040"
+  },
+  {
+    "id": "P041",
+    "topic": "仓位",
+    "point": "强天时条件齐备总仓上限可到满仓，中等七至八成，弱天时空仓为主",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P041"
+  },
+  {
+    "id": "P042",
+    "topic": "仓位",
+    "point": "额度是上限不是任务，不是必须打满",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P042"
+  },
+  {
+    "id": "P043",
+    "topic": "仓位",
+    "point": "“可能唯一≤50%、确认唯一≤100%”的确认分档为历史口径",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P043"
+  },
+  {
+    "id": "P044",
+    "topic": "仓位",
+    "point": "“首笔强天时80%、弱天时50%”为历史口径",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P044"
+  },
+  {
+    "id": "P045",
+    "topic": "仓位",
+    "point": "现行模式侧重50/30/15/5，是注意力分配不是仓位配额",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P045"
+  },
+  {
+    "id": "P046",
+    "topic": "仓位",
+    "point": "现行二波、补涨无独立固定百分比，不照搬主升或抱团上限",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P046"
+  },
+  {
+    "id": "P047",
+    "topic": "仓位",
+    "point": "抱团单只通常低于五成，仅强天时可至五成，各票共用预算",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P047"
+  },
+  {
+    "id": "P048",
+    "topic": "仓位",
+    "point": "弱天时只考虑一至两成右侧确认，空仓优先",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P048"
+  },
+  {
+    "id": "P049",
+    "topic": "仓位",
+    "point": "“好票五至六成例外”条件未补齐前不推广",
+    "status": "open",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P049"
+  },
+  {
+    "id": "P050",
+    "topic": "仓位",
+    "point": "分几笔买入不能掩盖最终单票过度集中",
+    "status": "observation",
+    "source_paths": [
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P050"
+  },
+  {
+    "id": "P051",
+    "topic": "仓位",
+    "point": "二波与抱团优先分仓参与，主升加仓须有新增确认与上限",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P051"
+  },
+  {
+    "id": "P052",
+    "topic": "仓位",
+    "point": "每次加仓前重算单票与账户总仓，写清触发、失效与最大损失",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P052"
+  },
+  {
+    "id": "P053",
+    "topic": "风控",
+    "point": "周线：当周单位净值高点回撤5%即触线，暂停常规试错与计划外新开仓",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P053"
+  },
+  {
+    "id": "P054",
+    "topic": "风控",
+    "point": "周线唯一例外：盘前定义的冰点转暖强信号，1—2成，更严优先",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P054"
+  },
+  {
+    "id": "P055",
+    "topic": "风控",
+    "point": "月亏15%为谨慎警戒，不自动停开、不单凭月亏归零预算",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P055"
+  },
+  {
+    "id": "P056",
+    "topic": "风控",
+    "point": "月亏15%停开仓为11/29前的旧口径",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P056"
+  },
+  {
+    "id": "P057",
+    "topic": "风控",
+    "point": "账户/退潮阶段回撤15%为红线，单笔亏损占账户5%（极端8%）",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P057"
+  },
+  {
+    "id": "P058",
+    "topic": "风控",
+    "point": "盘前三问：周净值高点回撤、是否急着回本、天时题材是否支持",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P058"
+  },
+  {
+    "id": "P059",
+    "topic": "风控",
+    "point": "同时触发多条时执行更严的一条，额度不相加",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P059"
+  },
+  {
+    "id": "P060",
+    "topic": "风控",
+    "point": "触线后换票、空仓、净值回升不自动恢复常规开仓",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P060"
+  },
+  {
+    "id": "P061",
+    "topic": "风控",
+    "point": "未知、存储异常或参数缺失一律不放行",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P061"
+  },
+  {
+    "id": "P062",
+    "topic": "风控",
+    "point": "周初权益收益−5%停一周为旧口径，已被单位净值高点回撤取代",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-09_2026-11-13/index.html#priority-rules"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P062"
+  },
+  {
+    "id": "P063",
+    "topic": "错误与教训",
+    "point": "最大错误是没先认阶段就选票套模式，错后再摊成本",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#overview"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P063"
+  },
+  {
+    "id": "P064",
+    "topic": "错误与教训",
+    "point": "先买熟悉的票、后解释阶段，是6—9月反复出现的根因",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P064"
+  },
+  {
+    "id": "P065",
+    "topic": "错误与教训",
+    "point": "错误追加：粤电力、科技ETF、百花、西陇的加仓未必来自新确认",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P065"
+  },
+  {
+    "id": "P066",
+    "topic": "错误与教训",
+    "point": "5月最大错误是放弃市场第一唯一性，转做后排替代",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P066"
+  },
+  {
+    "id": "P067",
+    "topic": "错误与教训",
+    "point": "止损后快速买回、亏损后继续加单，会把错误延长",
+    "status": "current",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P067"
+  },
+  {
+    "id": "P068",
+    "topic": "错误与教训",
+    "point": "把补涨阶段当补涨龙，四板才接",
+    "status": "current",
+    "source_paths": [
+      "2026-11-02_2026-11-06/index.html#weekly-verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P068"
+  },
+  {
+    "id": "P069",
+    "topic": "错误与教训",
+    "point": "把“强”当成“可以重押格局”，是趋势核心回撤的共性",
+    "status": "observation",
+    "source_paths": [
+      "success-failure-trade-review/stock-600487-failure/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P069"
+  },
+  {
+    "id": "P070",
+    "topic": "错误与教训",
+    "point": "计划外随手单亏得少也是错误，赚钱也不能豁免",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P070"
+  },
+  {
+    "id": "P071",
+    "topic": "错误与教训",
+    "point": "回本冲动会放宽买点、仓位与筛选要求",
+    "status": "current",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P071"
+  },
+  {
+    "id": "P072",
+    "topic": "错误与教训",
+    "point": "盈利不证明操作正确，正常止损也不否定模式",
+    "status": "current",
+    "source_paths": [
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P072"
+  },
+  {
+    "id": "P073",
+    "topic": "错误与教训",
+    "point": "运气盈利会强化错误信心（汉森样本）",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P073"
+  },
+  {
+    "id": "P074",
+    "topic": "错误与教训",
+    "point": "选对核心却守不住利润，方向判断可能强于卖点执行",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P074"
+  },
+  {
+    "id": "P075",
+    "topic": "错误与教训",
+    "point": "标的扩散、弱化核心专注，是账户走弱的隐性来源",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P075"
+  },
+  {
+    "id": "P076",
+    "topic": "复盘方法",
+    "point": "盈亏与对错解耦：红赚绿亏只展示结果，不自动判对错",
+    "status": "current",
+    "source_paths": [
+      "mode-audit/index.html#main"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P076"
+  },
+  {
+    "id": "P077",
+    "topic": "复盘方法",
+    "point": "未知分母不剔除，缺证据轮次保留并标待核",
+    "status": "current",
+    "source_paths": [
+      "mode-audit/index.html#main"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P077"
+  },
+  {
+    "id": "P078",
+    "topic": "复盘方法",
+    "point": "用“系统伤害”而非亏损金额审判操作质量",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P078"
+  },
+  {
+    "id": "P079",
+    "topic": "复盘方法",
+    "point": "评分优先级：风控质量＞定龙质量＞执行纪律＞买卖点＞集中度",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P079"
+  },
+  {
+    "id": "P080",
+    "topic": "复盘方法",
+    "point": "实际损失、浮盈回吐、错失利润分栏记录",
+    "status": "current",
+    "source_paths": [
+      "2026-10-19_2026-10-23/index.html#scope"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P080"
+  },
+  {
+    "id": "P081",
+    "topic": "复盘方法",
+    "point": "成功与失败分两本账：周维度看曲线，标的维度看买卖点",
+    "status": "current",
+    "source_paths": [
+      "success-failure-trade-review/index.html#main-content"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P081"
+  },
+  {
+    "id": "P082",
+    "topic": "复盘方法",
+    "point": "盘前五行预案＋两至三个交易日情景推演，记录条件是否先于成交",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P082"
+  },
+  {
+    "id": "P083",
+    "topic": "复盘方法",
+    "point": "三屏联动：龙头、题材梯队、目标核心前排分别看",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#three-screen"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P083"
+  },
+  {
+    "id": "P084",
+    "topic": "复盘方法",
+    "point": "交割、账户表、持仓估值三种口径分开，不互相替代",
+    "status": "current",
+    "source_paths": [
+      "2026-10-08_2026-10-16/index.html#priority-improvement"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P084"
+  },
+  {
+    "id": "P085",
+    "topic": "规则演变",
+    "point": "11/02 补涨与切换上限由一成修订为两成",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/mode-boundaries-2026-11-06.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P085"
+  },
+  {
+    "id": "P086",
+    "topic": "规则演变",
+    "point": "11/06 补涨仅限三板、四板不新开；PK未决不参与",
+    "status": "current",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/mode-boundaries-2026-11-06.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P086"
+  },
+  {
+    "id": "P087",
+    "topic": "规则演变",
+    "point": "11/09 切换默认不做，试错最多半成",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-09_2026-11-13/index.html#priority-rules"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P087"
+  },
+  {
+    "id": "P088",
+    "topic": "规则演变",
+    "point": "11/22 三份清单＋四条禁忌，模式侧重80/12/6/2（非仓位）",
+    "status": "historical",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P088"
+  },
+  {
+    "id": "P089",
+    "topic": "规则演变",
+    "point": "11/28 周线改为当周单位净值高点回撤5%＋冰点例外",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P089"
+  },
+  {
+    "id": "P090",
+    "topic": "规则演变",
+    "point": "11/29 月亏15%由停开仓改为谨慎警戒",
+    "status": "current",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P090"
+  },
+  {
+    "id": "P091",
+    "topic": "规则演变",
+    "point": "主站11/28已明确模式侧重50/30/15/5，取代80/12/6/2；12月周复盘延续此口径，不是12/02才首次改动",
+    "status": "current",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P091"
+  },
+  {
+    "id": "P092",
+    "topic": "规则演变",
+    "point": "12/03 引入龙头节奏定义板块节奏的分化/分歧/回流框架",
+    "status": "observation",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P092"
+  },
+  {
+    "id": "P093",
+    "topic": "未解决",
+    "point": "核心“承接”与个股“走弱”尚无量化标准",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P093"
+  },
+  {
+    "id": "P094",
+    "topic": "未解决",
+    "point": "好票五至六成例外的适用条件未补齐",
+    "status": "open",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P094"
+  },
+  {
+    "id": "P095",
+    "topic": "未解决",
+    "point": "尾盘再接仅列为待验证分支，未回测",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P095"
+  },
+  {
+    "id": "P096",
+    "topic": "未解决",
+    "point": "强强弱强弱路径未在多题材上验证，反例待补",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P096"
+  },
+  {
+    "id": "P097",
+    "topic": "未解决",
+    "point": "盘中完整净值高点缺失，周触线时点仍待补证",
+    "status": "open",
+    "source_paths": [
+      "2026-11-23_2026-11-27/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P097"
+  },
+  {
+    "id": "P098",
+    "topic": "未解决",
+    "point": "二波、抱团在现行版本无独立固定比例，待用户明确",
+    "status": "open",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P098"
+  },
+  {
+    "id": "P099",
+    "topic": "研究边界",
+    "point": "指数弱时的逆势龙头只能作为待验证例外，不能事后盖章为符合纪律",
+    "status": "open",
+    "source_paths": [
+      "research/market-theme-leader-2026/counterexamples.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P099"
+  },
+  {
+    "id": "P100",
+    "topic": "研究边界",
+    "point": "未证明情绪强不等于已证明所有情绪都弱，分类不是二选一",
+    "status": "open",
+    "source_paths": [
+      "research/market-theme-leader-2026/counterexamples.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P100"
+  },
+  {
+    "id": "P101",
+    "topic": "错误与教训",
+    "point": "盈利要归因到最强核心的选择，不把同一票不同轮次的浮亏混算",
+    "status": "observation",
+    "source_paths": [
+      "large-profit-review/annotations.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P101"
+  },
+  {
+    "id": "P102",
+    "topic": "错误与教训",
+    "point": "4月样本已显“定龙正确赚钱、后排替代亏钱”的分化，5月复盘将其提炼为共性",
+    "status": "observation",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P102"
+  },
+  {
+    "id": "P103",
+    "topic": "错误与教训",
+    "point": "高仓位连续回撤周：连续四日亏损，高仓位与中位杂毛拖累明显",
+    "status": "observation",
+    "source_paths": [
+      "2026-05-08_2026-05-16/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review",
+    "book_section": "knowledge.html#P103"
+  },
+  {
+    "id": "wb-risk-001",
+    "topic": "最高优先级风控",
+    "point": "交易总原则：风控是股市存活的生命线；最重要的风控发生在下单之前，先避免置身险境（君子不立危墙之下），不依赖事后解围技巧或止损自信而放行不合格开仓。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L12",
+      "app/workspace/trading-handbook.tsx:L42"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-001"
+  },
+  {
+    "id": "wb-risk-002",
+    "topic": "最高优先级风控",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原每日盘前三问顺序：①本周累计亏损是否达到5%（周初权益无例外停开仓）；②是否急着回本才买得更早更重；③天时和题材是否支持买点及仓位（含弱天时1–2成右侧常规确认）。第一问触线后两问均不能推翻停开仓。对照主站 MESSI-10-Trading-System/index.html:L58-L62,L350-L359,L426-L469，周风险旧口径与弱天时常规试错已被11/29新NAV高点回撤5%门禁及买入前四问取代，以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L12-L16",
+      "app/workspace/trading-handbook.tsx:L40",
+      "app/workspace/trading-handbook.tsx:L45"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-002"
+  },
+  {
+    "id": "wb-risk-003",
+    "topic": "最高优先级风控",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原周亏5%停开仓红线：按周初权益计算整周收益率（含已实现与浮动盈亏，不按周内高点回撤）；无出入金时周收益率=(当前权益/周初权益-1)*100%；任一时点<=-5%即本周剩余时间停止开新仓、新增开仓预算=0，空仓/换票/亏损收窄/更强龙头/小仓试错均无例外。该“周初权益5%/无例外”旧口径已被用户2026-11-29主站新规（MESSI-10-Trading-System/index.html:L58-L62,L350-L359：距当周单位净值NAV高点回撤达5%暂停常规试错与计划外新仓，仅盘前定义冰点转暖强信号允许<=1–2成极小仓验证，且更严五级风控优先）取代，不得当全局现行。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L13",
+      "app/workspace/trading-handbook.tsx:L38",
+      "app/workspace/trading-handbook.tsx:L40"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-003"
+  },
+  {
+    "id": "wb-risk-004",
+    "topic": "执行心态纪律",
+    "point": "回本心态隔离法则：下单前自问“如果这周没有亏损，我还会在这个位置、用这个仓位买它吗？”把选股信号与风险纪律分开，不因回本冲动提前买入、加仓或放宽筛选，不因最终亏损否定所有买前信号，也不因信号成立而越线开仓。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L14",
+      "app/workspace/trading-handbook.tsx:L41"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-004"
+  },
+  {
+    "id": "wb-risk-005",
+    "topic": "环境优先纪律",
+    "point": "先看环境，不拿龙头身份对抗下跌波段：指数与短线情绪须分别核对；二者共振下行时不新开中高位连板接力仓，等待共同企稳或转强后再核对题材持续性、实际回流、个股主动转强与承接。指数反弹不等于短线情绪修复；医药、电力仅作防御候选观察，不因行业名称自动放行。（注：源码同段附带的“弱天时1–2成右侧常规确认”与“周初权益5%”旧条款已按historical_conflict单列，以主站 MESSI-10-Trading-System/index.html:L217,L261,L297,L352-L358 现行为准。）",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L15",
+      "app/workspace/trading-handbook.tsx:L45"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-005"
+  },
+  {
+    "id": "wb-risk-006",
+    "topic": "风险收益不对称",
+    "point": "不抢反弹、不抄底（悬崖边的交易策略）：收益空间有限、风险边界不清或看不懂时宁可空仓；“风险有限”不能仅凭设止损认定（受跳空、跌停与流动性制约）；小仓不能把不合格交易变成合格交易。严格区分「已有持仓借反抽退出」与「新增开仓抢反弹」。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L12",
+      "app/workspace/trading-handbook.tsx:L42"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-006"
+  },
+  {
+    "id": "wb-risk-007",
+    "topic": "三份交易清单",
+    "point": "禁忌清单（2026-11-22更新，新增开仓预算统一为0）：①抢反弹、抄底、切换（切换不再保留旧版“半成仓试错”例外）；②同身位PK；③低身位卡高身位PK。不抢未定龙、不做被动跟风、不在弱天时左侧重仓、不为回本加仓。（与主站 MESSI-10-Trading-System/index.html:L173-L176 核心禁令一致，主站同步明示“高潮次日接力禁买”；工作台旧版切换小仓例外已废止。）",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L18-L23",
+      "app/workspace/trading-handbook.tsx:L47"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-007"
+  },
+  {
+    "id": "wb-risk-008",
+    "topic": "三份交易清单",
+    "point": "少做清单（2026-11-22更新，严格筛选并写清参与条件）：①普通补涨（仅确认地位的补涨三板龙进主做，其余仍少做）；②监管反核（若做仅限首日、最多两成仓，且更严限仓与周风控优先）；③绕异动。（注：主站 MESSI-10-Trading-System/index.html:L178-L198,L433 聚焦四大模式并将监管首日买点纳入买前四问，具体仓位须服从主站五级风控与账户风险预算。）",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L24-L28"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-008"
+  },
+  {
+    "id": "wb-risk-009",
+    "topic": "三份交易清单",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原主做清单（2026-11-22）：①龙头二波（突破平台或反包板）；②抱团龙（反包或突破平台，只做主动核心，单只约一成同时控总仓）；③补涨三板龙（确认地位的三板买点，不延伸为四板盲接、不碰两类PK）；④题材第一波主升二阶段连板龙（竞价超预期缺口 / 回封大单半路 / 板上连续大单进攻）；逐票核对链：标的→清单归类→依据与时点→买点及失效条件→新增预算。其中“抱团单只约一成”属旧仓位参数且与周初权益5%绑定，已被主站 MESSI-10-Trading-System/index.html:L178-L248 现行四大模式侧重(50%/30%/15%/5%)、抱团分仓（单只通常低于账户五成，仅强天时可至五成）及总龙二波三项同日尾盘确认取代，以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L29-L38",
+      "app/workspace/trading-handbook.tsx:L49",
+      "app/workspace/trading-handbook.tsx:L51-L57"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-009"
+  },
+  {
+    "id": "wb-risk-010",
+    "topic": "盘口买点口径",
+    "point": "1/4盘口进攻口径：连续进攻大单金额 >= 上方压单金额 × 1/4，仅作为准备排单信号而非自动买入，仍须同时核对题材、龙头地位、量能、实际承接与失效条件。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L36",
+      "app/workspace/trading-handbook.tsx:L48",
+      "app/leader-plan.ts:L8"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-010"
+  },
+  {
+    "id": "wb-risk-011",
+    "topic": "仓位与买点纪律",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原强/中/弱天时仓位档：强天时条件齐备可讨论满仓且仅强天时允许左侧；中等天时5–8成条件预算且必须右侧；弱天时当前执行档收紧为1–2成（废止旧版3成上限）、必须右侧且空仓优先；周初权益亏5%覆盖所有仓位档。对照主站 MESSI-10-Trading-System/index.html:L215-L217,L233-L234,L261,L352-L358，中等5–8成（主站主升中等参考7–8成）、弱天时1–2成常规档（主站弱天时空仓为主、仅盘前定义冰点转暖强信号允许<=1–2成极小仓验证）及周初权益5%均属被取代的旧口径，以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L40",
+      "app/workspace/trading-handbook.tsx:L42-L43"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-011"
+  },
+  {
+    "id": "wb-risk-012",
+    "topic": "卖出与退出纪律",
+    "point": "【工作台独有待核·不自动替换主站卖点】工作台原龙头二波首板加速卖点规则：若二波第一个涨停就是加速一字板即可开始减仓（首笔比例不固定）；后续交易日盘中相对昨收涨幅超过6%时，按该笔交易最初持仓数量的50%减仓（不是卖剩余仓位的一半），分批减至清仓；余仓不足一份时只卖余仓。经核对主站 MESSI-10-Trading-System/index.html:L240，主站未采用该条，主站现行二波专属为三条卖点（首次收盘跌幅>=5%至少减3/4 / 连续两天走弱退出 / 低开超过4%且不能迅速回昨收之上退出），本条仅留存待核、不自动替换主站三条卖点。",
+    "status": "source_specific_pending",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L54"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-012"
+  },
+  {
+    "id": "wb-risk-013",
+    "topic": "卖出与退出纪律",
+    "point": "【工作台独有待补·不覆盖主站风控】工作台原龙头失败后反抽退出预案：左侧参与后次日深水、跌停开或严重不及预期先按失败交易处理，出现反抽优先减亏退出，不以回本或拉板为目标。“-1%至-2%附近”已确认指相对买入成本的亏损幅度（目标价=买入成本×98%–99%，不含费税），非相对昨收日内跌幅；不得作为放宽止损、无限等待或补仓摊成本理由。因原条文明确标注最长观察时间与继续转弱保护退出条件待补，且不覆盖主站 MESSI-10-Trading-System/index.html:L264（先写退出、单笔5%风险触发线与8%极端上限），标为来源独有待核。",
+    "status": "source_specific_pending",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L43"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-013"
+  },
+  {
+    "id": "wb-risk-014",
+    "topic": "盘面锚定方法",
+    "point": "市场情绪锚观察法：盘前选定代表旧周期的高标作为情绪锚，记录开盘先动时点及其他题材高标回应；锚跌停且他标陆续深水为负反馈扩散，锚转强且他标接力回落有承接为抱团互撑；单票异动不下全市场结论，跨板块分仓高标仍可能共担同一轮高标情绪风险。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L58"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-014"
+  },
+  {
+    "id": "wb-risk-015",
+    "topic": "三件要改的事",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原执行纠偏三要点：①切换入禁忌不小仓试错（废止旧版半成试错，原抱团仓加仓亦须重核环境/买点/总风险）；②没定龙别抢、定龙后回封别慢；③龙二波提前筛，首次突破新高看买点、不再创新高看卖点、错过不补追，抱团单只约一成同时控总仓。其中“抱团单只约一成”及顶部所依附的周初权益5%旧停开仓规则与主站 MESSI-10-Trading-System/index.html:L234,L352-L358 冲突（主站抱团单只通常低于账户五成、仅强天时可至五成），仓位与周风控以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L46-L50"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-015"
+  },
+  {
+    "id": "wb-risk-016",
+    "topic": "大盘与龙头样本研究",
+    "point": "六组大盘与龙头样本及防前视纠偏：保留立新能源(7.20-7.23)、传智教育/百花医药(7.29-8.12)、金健米业/万向德农(8.25-9.1)、龙版传媒(9.2-9.8)、闽东电力(9.16-9.22)、闽发铝业(11.4-11.10,7板)六组观察，明确盘前已知、开盘可见与收盘结果必须分离，全天缩量/最终封板/收盘排名不可倒用于早盘决策；初核已见反例（闽发11.6开盘指数约-2.11%，闽东9.16已六板不可用后续反弹反证），需补失败样本。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L42",
+      "app/workspace/trading-handbook.tsx:L44-L45"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-risk-016"
+  },
+  {
+    "id": "wb-core-001",
+    "topic": "决策总公式",
+    "point": "每日决策总公式与纪律宣言：①天时决定仓位（首次确定性买点给足仓位，越往高位越保护本金利润）；②赚钱效应+亏钱效应+盈亏比决定模式选择（看市场奖励什么，模式内出手、模式外空仓）；③天时+地利+人和共同决定买卖点；④环境越好买点越可前置、卖点越可后置，环境越差买点越需确认、卖点越需提前。",
+    "status": "active_rule",
+    "source_paths": [
+      "app/exam.json:L22-L24",
+      "app/exam.json:L432-L434",
+      "app/exam.json:L1599-L1601",
+      "app/exam.json:L2257-L2259"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-core-001"
+  },
+  {
+    "id": "wb-core-002",
+    "topic": "买卖点弹性规则",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台exam.json原买点弹性规则：天地人全部中等偏上→允许买点前置，核心“爆量→弱转强→当日回封板”可考虑参与（核5项：核心爆量、弱转强、当日回封、回封主动性、龙头地位未破）；天地人有一项明显很差→禁止仅凭当日回封买入，必须后置等待“转强确认”。该“全部中等偏上即可左侧/买点前置”口径与主站 MESSI-10-Trading-System/index.html:L215-L217,L227-L228 冲突（主站明确大盘与情绪均强[强天时]才允许左侧及爆量弱转强先手，中等天时只等右侧转强与承接确认，且二波尾盘确认不能提前），以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/exam.json:L26-L28",
+      "app/exam.json:L1432-L1446",
+      "app/exam.json:L1476-L1478",
+      "app/exam.json:L2257-L2259"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-core-002"
+  },
+  {
+    "id": "wb-core-003",
+    "topic": "买卖点弹性规则",
+    "point": "卖点弹性规则：天地人全部中等偏上→卖点可后置，容忍正常爆量/正常分歧/盘中炸板/核心换手/分歧后回封，重点观察监管红线、尾盘爆量断板、龙头地位失效、题材逻辑根本变化；天地人并非全部中等偏上→卖点必须前置，出现“爆量+分歧+炸板”即考虑减仓/大幅减仓/清仓兑现。（注：须服从主站 MESSI-10-Trading-System/index.html:L239-L241,L264 的单笔5%/8%风控线与各模式专属卖点。）",
+    "status": "active_rule",
+    "source_paths": [
+      "app/exam.json:L26-L28",
+      "app/exam.json:L1617-L1644",
+      "app/exam.json:L1662-L1675",
+      "app/exam.json:L2257-L2259"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-core-003"
+  },
+  {
+    "id": "wb-core-004",
+    "topic": "交易口诀",
+    "point": "二十字真言与五阶段对照：启动头铁（忌观望，第一时间盯前排）、冰点反转（忌割肉，二冰/三冰看反转核心）、高潮砸强（忌接力，二高/三高先砸强票）、主升重仓（忌空仓，确认后集中仓位）、退潮空仓（忌追涨，不接飞刀等下次启动）。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/workspace/trading-rules.tsx:L1-L8"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-core-004"
+  },
+  {
+    "id": "wb-core-005",
+    "topic": "主导风格与赚钱效应",
+    "point": "市场主导风格与赚钱/亏钱效应三维必填核查：每日必填市场风格与盘面定调(f3)、赚钱效应市场最奖励什么(f36)、亏钱效应市场最惩罚什么(f37)；赚钱效应区分11类多选风格与5档强度(f25-f27)，亏钱效应核查昨日涨停大量低开/高标断板杀跌/炸板次日闷杀/追高大幅回撤/后排连续负反馈5项二元信号与4档强度(f28-f35)；单选13种主模式(f38：连板接力、弱转强、分歧低吸、反核、半路、打板、趋势持股、容量核心、抱团核心、20cm、ETF、轻仓、空仓)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/exam.json:L266-L435",
+      "app/required-reviews.ts:L5-L17",
+      "scripts/check-recap.mjs:L17-L26"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-core-005"
+  },
+  {
+    "id": "wb-hb-001",
+    "topic": "固定手册·周期与画像",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原情绪周期图定位：混沌期小仓试错，主升期重仓猛干，退潮期小仓或空仓避险；交易节奏标注版细分埋伏低吸、切换、唯一性龙头、龙头二波与补涨二板、龙头反抽与超跌反核。其中“退潮期小仓/混沌小仓试错”“切换”“补涨二板”与主站 MESSI-10-Trading-System/index.html:L173-L198,L217,L261（禁跨题材切换、补涨限定三板龙、弱天时空仓为主且仅冰点转暖强信号<=1–2成验证）冲突，图示仅作历史演变参考，执行以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/handbook.json:L4-L9",
+      "app/workspace/trading-handbook.tsx:L60-L66"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-hb-001"
+  },
+  {
+    "id": "wb-hb-002",
+    "topic": "固定手册·周期与画像",
+    "point": "【历史旧口径冲突·以主站现行为准】工作台原交易体系优缺点（截至2026-09-23）：优点-舒适区（可重拳出击）为①短线情绪龙头主升2阶段、②趋势主升阶段ETF、③短线情绪一进二；缺点-挑战区（降仓、写条件、刻意训练）为①短线情绪龙头主升3阶段、②趋势主升阶段核心个股辨识度、③短线情绪补涨龙头、④短线情绪题材切换。其中舒适区“趋势ETF/一进二”及挑战区“补涨龙头/题材切换”旧分类已被主站 MESSI-10-Trading-System/index.html:L173-L198 现行四大模式侧重（主升二阶段50%/龙头二波30%/抱团龙15%/补涨三板龙5%）及禁切换纪律取代，以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/handbook.json:L10-L32"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-hb-002"
+  },
+  {
+    "id": "wb-hb-003",
+    "topic": "固定手册·专题研究",
+    "point": "董事长交易模式专题核心摘要：强板块效应下的高标升位作战图——板块效应强、持续性板块、强身位板、爆量弱转强买点前置、转强确认、分歧炸板直接走。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L305-L309"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-hb-003"
+  },
+  {
+    "id": "wb-exp-001",
+    "topic": "隔日预期表",
+    "point": "首板「一字板」次日预期：超预期 > 5%，符合预期 5%~3%，不及预期 <3%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L33-L50"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-001"
+  },
+  {
+    "id": "wb-exp-002",
+    "topic": "隔日预期表",
+    "point": "首板「10:00前」涨停次日预期：超预期 >4%，符合预期 3%~1%，不及预期 <1%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L51-L57"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-002"
+  },
+  {
+    "id": "wb-exp-003",
+    "topic": "隔日预期表",
+    "point": "首板「10:00-11:30」涨停次日预期：超预期 >3%，符合预期 2%~0%，不及预期 <0%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L58-L64"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-003"
+  },
+  {
+    "id": "wb-exp-004",
+    "topic": "隔日预期表",
+    "point": "首板「13:00-14:00」涨停次日预期：超预期 >2%，符合预期 2%~-0.5%，不及预期 <-1%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L65-L71"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-004"
+  },
+  {
+    "id": "wb-exp-005",
+    "topic": "隔日预期表",
+    "point": "首板「14:00-15:00」涨停次日预期：超预期 >2%，符合预期 2%~-1%，不及预期 <-2%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L72-L78"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-005"
+  },
+  {
+    "id": "wb-exp-006",
+    "topic": "隔日预期表",
+    "point": "首板「分歧烂板」次日预期：超预期 >1%，符合预期 0%~-2%，不及预期 <-2%，开盘1分钟需迅速拉高到符合预期区间。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L79-L86"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exp-006"
+  },
+  {
+    "id": "wb-know-001",
+    "topic": "日常知识17条",
+    "point": "1. 弱修复卖点：前排上板，后排没有跟随上板反而冲高回落，这是经典弱修复，也是很经典的卖点。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L92-L96"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-001"
+  },
+  {
+    "id": "wb-know-002",
+    "topic": "日常知识17条",
+    "point": "2. 强回流确认：前排上板，后排跟随上板，说明题材不是单点脉冲，而是强回流。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L97-L101"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-002"
+  },
+  {
+    "id": "wb-know-003",
+    "topic": "日常知识17条",
+    "point": "3. 大中军启动信号：题材大中军（五百亿以上甚至千亿市值）上板，是整体题材开始启动的最经典信号，也是绝对强势点。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L102-L106"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-003"
+  },
+  {
+    "id": "wb-know-004",
+    "topic": "日常知识17条",
+    "point": "4. 退潮期禁忌：题材退潮期不要追高同题材消息发酵，这种最容易冲进去就被套。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L107-L111"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-004"
+  },
+  {
+    "id": "wb-know-005",
+    "topic": "日常知识17条",
+    "point": "5. 对流题材节奏：A板块高潮时，去吸B板块的分歧，这才是正确节奏，不要在高潮里追一致。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L112-L116"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-005"
+  },
+  {
+    "id": "wb-know-006",
+    "topic": "日常知识17条",
+    "point": "6. 吸血题材识别：A板块上冲高潮，B板块原本高潮但回落，要警惕A正在吸血B，别误把B的回落当正常分歧。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L117-L121"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-006"
+  },
+  {
+    "id": "wb-know-007",
+    "topic": "日常知识17条",
+    "point": "7. 高潮次日分歧预期：高潮次日一定先按分化/分歧预期处理；有先手去弱留强、不及预期止盈，无先手规避后排杂毛，只在分歧中切核心和强度票。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L122-L126"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-007"
+  },
+  {
+    "id": "wb-know-008",
+    "topic": "日常知识17条",
+    "point": "8. 一字核心带动回流：高潮次日必须有一字核心才更值得做，说明分化后资金仍在板块内聚焦；若没有一字带动，板块回流预期降级。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L127-L131"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-008"
+  },
+  {
+    "id": "wb-know-009",
+    "topic": "日常知识17条",
+    "point": "9. 盘中三冰反核：指数打到关键下沿，同时盘中三冰、核心板块跌不下去，是退潮末端反核胜率较高的位置；需看指数、板块和核心标的共振企稳。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L132-L136"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-009"
+  },
+  {
+    "id": "wb-know-010",
+    "topic": "日常知识17条",
+    "point": "10. 科创共振锚：科技线反弹时，科创综指比单只票更适合做节奏锚；芯片、半导体、光通信和ETF同步企稳，才说明资金在同一方向回流。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L137-L141"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-010"
+  },
+  {
+    "id": "wb-know-011",
+    "topic": "日常知识17条",
+    "point": "11. 二高潮做T：首高后次日若继续二高潮，先按砸盘预期处理；ETF有先手就高开砸、低开吸，分歧承接再做T，错了按单笔风险离场。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L142-L146"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-011"
+  },
+  {
+    "id": "wb-know-012",
+    "topic": "日常知识17条",
+    "point": "12. 恐惧反弹准备：散户、机构、量化、游资都恐惧时，市场往往接近情绪超冰；这时不追一致，而是准备修复反弹的先手。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L147-L151"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-012"
+  },
+  {
+    "id": "wb-know-013",
+    "topic": "日常知识17条",
+    "point": "13. 极致高潮次日刻度：首日极致高潮后，次日低开-1%到-2%可先吸，高开+1%到+2%先砸；冲高+2%到+3%主动减，回杀-2%到-3%再慢慢接。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L152-L156"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-013"
+  },
+  {
+    "id": "wb-know-014",
+    "topic": "日常知识17条",
+    "point": "14. 龙头分歧看后排一字：龙头分歧时一字后排正常易跟随炸板；若龙头分歧但后排一字不炸，说明小弟强度反推龙头，龙头上板可能是被板块强度推上去而非主动进攻。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L157-L161"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-014"
+  },
+  {
+    "id": "wb-know-015",
+    "topic": "日常知识17条",
+    "point": "15. 监管日后排助攻：龙头临近监管或异动压力的日子，竞价必须有后排一字助攻（至少一个，越多越好），只有后排强度顶住龙头才更易被推上板。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L162-L166"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-015"
+  },
+  {
+    "id": "wb-know-016",
+    "topic": "日常知识17条",
+    "point": "16. ETF适用边界：短线行情不买ETF，趋势容量才买ETF。短线题材做核心龙头、前排和接力确认；只有趋势容量行情、机构大票行情才用ETF承接仓位。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L167-L171"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-016"
+  },
+  {
+    "id": "wb-know-017",
+    "topic": "日常知识17条",
+    "point": "17. 同身位唯一性与量能确认：三四板出现多只同身位票时先比量能，再确认题材内与跨题材高度唯一性；连续一字晋级的票四板必须充分放量回封，最优买点是胜出后的五板转强，唯一性未定前不打板。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L172-L176"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-know-017"
+  },
+  {
+    "id": "wb-rhy-001",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段一·首日启动爆发(1/20) 两个以上一字定方向：至少两个以上一字板把方向钉住，说明资金共识不是单票脉冲。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L186-L190"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-001"
+  },
+  {
+    "id": "wb-rhy-002",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段一·首日启动爆发(2/20) 存在身位领先龙头：题材内部最好有一个身位领先的龙头，用于锚定高度、分歧承接和次日预期。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L191-L195"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-002"
+  },
+  {
+    "id": "wb-rhy-003",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段一·首日启动爆发(3/20) 容量和连板梯队存在：不能只有小票脉冲，须同时看到容量票、中军或趋势票以及连板梯队完整性。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L196-L200"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-003"
+  },
+  {
+    "id": "wb-rhy-004",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段一·首日启动爆发(4/20) 逻辑正宗且越新越好：逻辑正宗，优选新逻辑、新催化、新叙事；旧题材借消息反抽主动降级。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L201-L205"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-004"
+  },
+  {
+    "id": "wb-rhy-005",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段二·次日分化抗跌(5/20) 前排必须超预期：爆发次日前排应开一字或极强高开，否则强度低于预期，需降低接力仓位。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L211-L215"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-005"
+  },
+  {
+    "id": "wb-rhy-006",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段二·次日分化抗跌(6/20) 后排要继续补首板：爆发次日仍要有新首板顶出，维持板块热度和扩散强度。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L216-L220"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-006"
+  },
+  {
+    "id": "wb-rhy-007",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段二·次日分化抗跌(7/20) 分化日看前排封单与后排扩散：看前排是否一字锁死、换手前排是否回封、后排是否仍有首板补涨。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L221-L225"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-007"
+  },
+  {
+    "id": "wb-rhy-008",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段二·次日分化抗跌(8/20) 不及预期时快速降级：前排不一字、后排无新增、核心承接弱，立刻从主攻降级为轮动套利。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L226-L230"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-008"
+  },
+  {
+    "id": "wb-rhy-009",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(9/20) 前排不断抗跌领涨：前排核心要不断抗跌、领涨、主动修复，不能只靠后排乱冲维持热度。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L236-L240"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-009"
+  },
+  {
+    "id": "wb-rhy-010",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(10/20) 后排不断首板助攻：后排持续有新首板补涨，说明资金仍愿在板块内挖掘。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L241-L245"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-010"
+  },
+  {
+    "id": "wb-rhy-011",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(11/20) 前后排脱节不严重：前排强后排全崩只剩抱团；后排强前排不强则没有核心。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L246-L250"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-011"
+  },
+  {
+    "id": "wb-rhy-012",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(12/20) 断板仍趋势向上：前排即使断板也应承接健康、趋势向上，无大负反馈仍可轮动延续。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L251-L255"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-012"
+  },
+  {
+    "id": "wb-rhy-013",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(13/20) 高位中位低位跟上梯队：高位连板继续，中位有1–2只顶住强度，低位有数只首板助攻；中低位任一断掉、负反馈严重或冲高回落皆为龙头可能断板的吹哨信号。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L256-L260"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-013"
+  },
+  {
+    "id": "wb-rhy-014",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段三·后续轮动节奏(14/20) 题材证伪情况判断：先看前排辨识度再看后排负反馈；仅部分前排回落而龙头仍主动向上时题材未完全证伪；龙头、前排、后排同分时回落则整体分歧确认，龙头亦按证伪处理。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L261-L265"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-014"
+  },
+  {
+    "id": "wb-rhy-015",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(15/20) 后排跌停吹哨：题材主升阶段后排不应直接跌停；后排跌停就是持续性见顶的吹哨信号。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L271-L275"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-015"
+  },
+  {
+    "id": "wb-rhy-016",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(16/20) 辨识度标的深水：辨识度标的可以断板，但不应冲高回落后直接跳至深水。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L276-L280"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-016"
+  },
+  {
+    "id": "wb-rhy-017",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(17/20) 前排负反馈不能大：前排应持续趋势正反馈，可分歧但不能大跳水、大阴线、深水负反馈。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L281-L285"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-017"
+  },
+  {
+    "id": "wb-rhy-018",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(18/20) 后排负反馈不能极端：后排可以弱但不能跌停扩散；跌停扩散说明资金开始从题材内部撤退。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L286-L290"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-018"
+  },
+  {
+    "id": "wb-rhy-019",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(19/20) 历史对照看吹哨：强分化不一定结束，关键看有无跌停和辨识度深水；后排跌停出现后龙头高度易接近尾声。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L291-L295"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-019"
+  },
+  {
+    "id": "wb-rhy-020",
+    "topic": "题材节奏4阶段20判断",
+    "point": "阶段四·龙头见顶结束(20/20) 执行上快速降级：前排辨识度走弱叠加后排跌停，主升预期立刻降级为退潮预警，只做减仓、止盈或离场。",
+    "status": "reference_handbook",
+    "source_paths": [
+      "app/handbook.json:L296-L300"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-rhy-020"
+  },
+  {
+    "id": "wb-calc-001",
+    "topic": "连板风控计算器",
+    "point": "【模型定义·非账户买卖指令】开盘条件计算器13档基准表与插值/钳位公式（适用三板及以上连板龙头，爆量极大分歧日须标例外日）：基准行[open, minLow, openToLow, amp]为[10,5,5,5]、[9,4.2,4.8,5.8]、[8,3.6,4.4,6.4]、[7,3.2,3.8,6.8]、[6,2.6,3.4,7.4]、[5,1.6,3.4,8.4]、[4,0.8,3.2,9.2]、[3,0,3,10]、[2,-0.4,2.4,10.4]、[1,-1.2,2.2,11.2]、[0,-1.6,1.6,11.6]、[-1,-2,1,12]、[-2,-2.6,0.6,12.6]。查表前对open钳位至[-2,10]，档间线性插值；protectivePrice=prevClose*(1+minLow/100)。仅作盘中风控阈值辅助参考，不是自动账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "app/limit-up-model.ts:L1-L17",
+      "app/workspace/limit-up-calculator.tsx:L13",
+      "app/workspace/limit-up-calculator.tsx:L15"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-calc-001"
+  },
+  {
+    "id": "wb-calc-002",
+    "topic": "连板风控计算器",
+    "point": "【模型定义·非账户买卖指令】第一次冲高回落止盈模型公式：impulse=high-open（使用原始未钳位open，要求high>open）；alphaSafe=clamp(0.45-0.015*max(open,0),0.28,0.45)；alphaHard=clamp(0.62-0.012*max(open,0),0.45,0.62)；buffer=clamp(0.15*impulse,0.3,1.2)；安全回落线 safe=high-alphaSafe*impulse；不能接受线 hard=max(high-alphaHard*impulse, open-buffer, opening.minLow)（仅opening.minLow受[-2,10]钳位）。价格换算：prevClose*(1+line/100)。承接分类：pullback>=safe为强承接，hard<=pullback<safe为偏弱观察，pullback<hard为不能接受。仅作止盈辅助阈值定义，不是自动账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "app/limit-up-model.ts:L18-L25",
+      "app/workspace/limit-up-calculator.tsx:L14",
+      "scripts/check-recap.mjs:L122-L125"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-calc-002"
+  },
+  {
+    "id": "wb-calc-003",
+    "topic": "连板风控计算器",
+    "point": "【模型定义·非账户买卖指令】计算器空值与异常边界：空字符串/空白解析为undefined而非0（'0'解析为0）；未提供prevClose时不计算保护价/安全价/硬线价（返undefined）；prevClose<=0或非有限数报错；未提供pullback时不判断承接状态（status=undefined）；pullback>high报错；high<=open报错。属计算器输入校验定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "app/limit-up-model.ts:L9-L12",
+      "app/limit-up-model.ts:L20-L24",
+      "scripts/check-recap.mjs:L125-L126"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-calc-003"
+  },
+  {
+    "id": "wb-metric-001",
+    "topic": "13项市场核心指标",
+    "point": "【模型定义·非账户买卖指令】13项市场核心指标体系分为三组：①主要指数4项（沪指、深指、创业/创业板、科创/科创50）；②量能与市场广度3项（复盘原文称沪指量能/极端腾落数涨停-跌停/腾落数上涨-下跌；客观基线称沪深成交额/涨跌停家数/上涨-下跌）；③连板梯队6项（一板、二板、三板、高度板、封板率、断板[客观基线定义为昨日>=2板今日未连板家数]）。最高连板名称仅从同日原文“标的/身位”表精确匹配，排除失败/断板/昨日与历史多日板及次日预案，并列全显。属客观指标定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "app/desk-model.ts:L55-L62",
+      "app/workspace/workspace.tsx:L56-L60",
+      "app/market-leaders.ts:L2-L17",
+      "scripts/daily-baseline.mjs:L206-L216"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-metric-001"
+  },
+  {
+    "id": "wb-model-001",
+    "topic": "龙头题材因子模型",
+    "point": "【模型定义·非账户买卖指令】龙头题材因子10日滚动模型：以最近10个真实交易日为窗口，短线侠题材排名<=4为高强度（前三优先），须当日快照完整含1–4名且无重复代码；“弱”仅指排名在前四外，缺测为null（待核）不作弱且不跨缺测桥接信号。十日首次高强度(firstHigh)须当日高强度、前9日均非高强度且10日无缺测。三大持续性信号：续强后回流[强,强,弱,强]、分歧后回流[强,弱,强]、一直不弱(streak>=3，streak=2标续强观察)；前3交易日曾进前三者保留跟踪。观察样本取窗口内当日最高连板且>=2板的股票（非确认龙头），量比仅同域名来源计算。排名结构仅为研究观察定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/theme-factor.mjs:L6-L80",
+      "app/workspace/theme-factor.tsx:L12-L46",
+      "scripts/theme-factor.test.mjs:L8-L12"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-001"
+  },
+  {
+    "id": "wb-model-002",
+    "topic": "连板晋级与失败负反馈",
+    "point": "【模型定义·非账户买卖指令】连板晋级率与失败负反馈模型：必须相邻真实交易日同数据源同宇宙（scopeKey一致，沪深0/3/6开头A股）按同股票代码匹配boards->boards+1，绝不拿无关联梯队总数相除；分1进2（负反馈单列）、2进3、3进4、4进5、5板以上（昨日>=5板继续晋级），零分母返null。失败负反馈整体均值仅统计昨日二板及以上所有失败股的等权收盘涨跌幅（非各梯队均值再平均），缺失不补0；板上收盘回撤=(1-close/limitPrice)*100（正值表跌幅），仅采信同日15:00-23:59实际涨停价且|high-limitPrice|<0.005判触板；仅开盘即触板(|open-limitPrice|<0.005)才算触板后最大回撤(1-low/limitPrice)*100，其余因缺分时严禁用全天低点代替。属客观统计模型定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/promotions.mjs:L3-L45",
+      "scripts/promotion-feedback.mjs:L7-L55",
+      "public/promotion-feedback.js:L14-L20",
+      "app/promotion-fill.ts:L7-L29"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-002"
+  },
+  {
+    "id": "wb-model-003",
+    "topic": "抱团龙拥挤观察模型",
+    "point": "【模型定义·非账户买卖指令】抱团龙（拥挤度）观察池规则：首次可核>=4连板即入池（3板及以下不入），附带入池前5交易日leadIn；D0后至少观察4个有效交易日（满4日继续跟踪不过期）；连续3个有效交易日收盘涨幅严格小于-6%（pct < -6 - 1e-9，恰好-6%不触发）即退出并留档（可提前于4日触发）；停牌、volume=0或行情缺失既不计有效日亦重置连续负反馈计数为0。MA5/MA10及5日低点仅用同次前复权序列，市值仅用15:00后同日收盘证据，同时跟踪较前日量比与较前5日均量倍数。入池/出池阈值仅为观察池模型定义，不自动确认抱团龙，也不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/crowding-watch.mjs:L32-L134",
+      "scripts/crowding-watch.test.mjs:L11-L37"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-003"
+  },
+  {
+    "id": "wb-model-004",
+    "topic": "龙头二波观察池模型",
+    "point": "【模型定义·非账户买卖指令】龙头二波每日观察池（起点2026-11-09）：相邻完整同范围涨停池中，昨日>=3连板今日未涨停且有真实成交（close>0且volume>0）即认定断板入池，记录首波高度与前板收盘价。路径一（平台突破）：连续3日K线有价格交集（max(low)<=min(high)）形成参考平台[min(low),max(high)]，收盘跌破下沿移出，突破上沿待核核心地位与主动性；非复权涨跌偏差超max(0.012, prevClose*0.00015)则清空重建平台。路径二（断板次日反包）：断板下一交易日收盘封板即记录反包事件，独立核对是否收复前板收盘价。形态入池与移出仅为观察池模型定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/second-wave.mjs:L4-L108",
+      "app/workspace/second-wave-pool.tsx:L15",
+      "scripts/second-wave.test.mjs:L11-L57"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-004"
+  },
+  {
+    "id": "wb-model-005",
+    "topic": "龙头二波观察池模型",
+    "point": "【模型定义·非账户买卖指令】二波辨识度硬门槛与首波题材冻结：须同花顺同日15:00后日榜(dq.10jqka.com.cn)进入前100（含第100）才达标(in)；仅当完整覆盖1..100名无缺无重时未上榜才判out（降级观察），部分榜（如前50）未出现须判pending（待核不放行）；反包+人气前100达标列“反包重点”。首波题材倒查断板前height日短线侠分组（排除其他概念）并冻结，大消费按异动原因细分参考零售/食品饮料/旅游；涨停家数短线侠优先、同花顺补缺但不跨口径算变化量；单题材且非细分参考时判定“家数与强度同步回升”。人气与题材阈值仅为观察池筛选模型定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/second-wave-popularity.mjs:L1-L26",
+      "scripts/second-wave-themes.mjs:L9-L72",
+      "scripts/second-wave-popularity.test.mjs:L9-L27"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-005"
+  },
+  {
+    "id": "wb-model-006",
+    "topic": "盘面风险与竞价新股外围口径",
+    "point": "【模型定义·非账户买卖指令】盘面微观统计边界：①一字板严格口径：fbt=92500且lbt=92500且zbc=0（09:25封板且全天未开板）；②炸板率=brokenCount/(limitUpCount+brokenCount)；③炸板/连板断板后续跟踪冻结事件日样本，仅看事件日后真实交易日D1/D2/D3等权涨幅，不把事件日当D1、不以9.5%判反包、两类事件不相加；④集合竞价仅在交易日09:26–09:30现场捕获（时间戳09:25–09:30且成交价与开盘价差<=0.005），严禁用日线开盘冒充，竞价与收盘均值必须同一配对子集；⑤新股上市首5日单独观察不混连板溢价；⑥短线侠概念涨停与同花顺全板块成交额分列，复合分类不拆不加、未单列不补零。属客观统计模型定义，不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/sync-market-context.mjs:L57-L58",
+      "scripts/daily-baseline.mjs:L71-L80",
+      "scripts/daily-baseline.mjs:L232-L269",
+      "scripts/capture-auction.mjs:L3-L33",
+      "app/theme-limitup-fill.ts:L16-L28"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-006"
+  },
+  {
+    "id": "wb-model-007",
+    "topic": "外围市场观察口径",
+    "point": "【模型定义·非账户买卖指令】外围26只固定观察样本与时区防未完K线规则：美股10（标普/纳指/道指+NVDA/AVGO/AMD/MU/MSFT/META/TSLA）、韩股5（KOSPI+三星/SK海力士/韩美半导体/HPSP）、港股10（恒指/恒科+腾讯/阿里/美团/小米/中芯/华虹/信达/药明）、日股1（日经225）。美股按纽约时间（自动含夏令时）匹配复盘日当晚收盘作次日盘前参考，港韩日取当日或此前最近收盘；所有市场收盘后30分钟（美港16:30/韩日16:00）才收录当日K线。分组涨跌家数仅为样本表现，非板块全量指数，也不是账户买卖指令。",
+    "status": "model_definition",
+    "source_paths": [
+      "scripts/market-data.mjs:L2-L15",
+      "app/workspace/market-context.tsx:L15-L22"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-model-007"
+  },
+  {
+    "id": "wb-exam-001",
+    "topic": "复盘推演与报告框架",
+    "point": "复盘三层结构：①六项速览（大盘R1、情绪R2+晋级负反馈、题材梯队、关注标的含R级风险、四种场景[主线加强/分歧回流/退潮切换/全面退潮，均含确认/动作/撤退]、交易预案R4[进场/退出/最大亏损]）；②个人龙头预案三步法（定地位→3阶段[完整预案/竞价/开盘与量能]×3预期[符合/超/不及]9格矩阵→6项盘口验证）；③13章汇总报告与新版八步法（天时→地利→题材→阶段→个股与地位→模式仓位买卖点→预案推演→持仓与交易计划）及KISS情绪操作复盘。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/recap-digest.ts:L4-L46",
+      "app/leader-plan.ts:L1-L15",
+      "app/report-model.ts:L21-L35",
+      "scripts/check-recap-source.mjs:L6"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-001"
+  },
+  {
+    "id": "wb-exam-002",
+    "topic": "22核心题",
+    "point": "日常精简22核心题集合（README提及、voice-fill.ts精确字段映射）：天时3题(f143收盘周期、f3一句话判断、f24最大市场风险)+地利5题(f60主线、f62主线依据、f47当前分歧、f48分歧后回流、f49持续性)+人和4题(f170第一核心、f70最主动、f71最抗跌、f76竞争是否结束)+交易4题(f38主模式、f116仓位上限、f110转强确认、f127卖出计划，另配review.next明日预案)+执行反思6题(f133今日交易、f135实际执行、f139模式外交易、f164最大错误、f165最主要问题、f171明天只改一件事)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "README.md:L13",
+      "app/voice-fill.ts:L4-L10"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-002"
+  },
+  {
+    "id": "wb-exam-003",
+    "topic": "现行四部分每日必填",
+    "point": "现行工作台四部分每日必填框架（交卷门禁，拒占位词）：①天时21项固定（周期盘面/空间晋级回流/高标负反馈/赚亏钱效应/天时等级）；②地利5项固定+每活跃研究题材7项（逻辑催化/板块效应/运行节奏/梯队结构/分歧承接回流/持续性/次日预期失效，无题材填f194）；③人和9项固定（无候选跳横向4项）+每候选票12项（七维核验[抗跌/主动/领涨/第一/价值/市场/唯一]+五维结论/100%异动监管距离/题材梯队完整性/题材持续性+筹码量能备注，无候选填f189）；④交易18项固定（选空仓豁免11项entryOnly入场题但保留仓位上限/最大允许损失f191/不参与与重评条件f192）+每候选票5项明日预期细化（量能/开盘/形态/转强确认/板块预期，无候选填f190）；另附3项同日原文自动摘录(f135/f165/f171)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/desk-model.ts:L7-L15",
+      "app/required-reviews.ts:L10-L60",
+      "app/required-candidates.ts:L7-L44",
+      "app/theme-review.ts:L4-L20"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-003"
+  },
+  {
+    "id": "wb-exam-004",
+    "topic": "全考卷独立问题·情绪与空间",
+    "point": "全考卷第1–2题（今日总览与大情绪周期判断）：含仓位(f1)、盈亏(f2)、核心判断(f3)；9阶段情绪周期单选(f5：混沌/发酵/主升/高潮/高位震荡/退潮/反弹/冰点/再次混沌)；空间高度5项（最高板f6、近期主要高度f7、旧高度突破f8、突破反馈f9、证据f10）；晋级4梯队表(f11)与整体强弱(f12)；高标反馈4项(f13-f16)；昨日涨停5档反馈(f17)；分歧后4档回流(f18)；周期结论、3条证据、4档仓位倾向、最大风险(f19-f24)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/exam.json:L3-L264"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-004"
+  },
+  {
+    "id": "wb-exam-005",
+    "topic": "全考卷独立问题·题材与龙头",
+    "point": "全考卷第6–10题（地利题材与人和龙头竞争）：题材A–C完整逻辑/7类题材性质(政策/业绩/涨价/技术/消息刺激/估值/其他)/逻辑硬度(硬/软/暂难判)/涨停数/5档板块效应/10档板块节奏/5档分歧/回流/持续性(f40-f59)；主线支线3依据及6档主线节奏验证(f60-f65)；逐题材结构表(f193)与无题材说明(f194)；龙头候选池A–D(f66)、七维横向比较(f67)、低位卡高位(f68)/同身位互卡(f69)/最主动抗跌回流带动(f70-f73)/一二核心与竞争结束(f74-f76)；A–D逐板(1板–7板+)成交额/换手/5档量能状态[缩量/起量/半放量/全放量/爆量]/封板结构/承接表及横向7项量价结论(f77-f99)；明日预期细化(f187)与补充核验(f188)及无候选说明(f189-f190)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/exam.json:L438-L1334"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-005"
+  },
+  {
+    "id": "wb-exam-006",
+    "topic": "全考卷独立问题·买卖点与风控",
+    "point": "全考卷第11–18题（预期差、买卖点、仓位与高位危险结构）：预期差4项（昨预期/今表现/超符合低于预期/真预期差，f100-f103）；天地人5档评级与证据表(f104)；买点前置5项检查与后置转强确认计划(f105-f111)；盈亏比4项（买入价/上涨%/失效%/盈亏比:1）及评价理由(f112-f114)；仓位5档天时、总仓上限、首笔仓、首买点是否给足、是否越涨越加冲动与处理(f115-f120)；卖点前置/后置、5类容忍结构、4类卖出观察点、3档动作与计划(f121-f127)；持仓中天地人动态演变表与4档应对(f128-f130)；9类高位危险结构多选（高位爆量/强分歧/炸板/后排大面积死亡/回流无力/同身位卡位/主动性消失/尾盘无法回封/尾盘爆量断板）与处理(f131-f132)；最大允许损失处理(f191)与不参与重评条件(f192)。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/exam.json:L1336-L1788"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-006"
+  },
+  {
+    "id": "wb-exam-007",
+    "topic": "全考卷独立问题·执行交卷与15红线",
+    "point": "全考卷盘中执行、第19–23题、终极六问、最终结论与15条每日红线：盘中执行核计划变更及11类原因（含FOMO/贪婪/恐惧/不甘心/想回本/随手交易）与模式外交易(f133-f141)；第19–22题核早收盘周期一致度、市场真实奖惩与核心、买卖点类型与体系合规度(f142-f163)；第23题14类单选错误归因(f164)与主问题(f165)；每日终极六问(f166-f171)与最终结论9项(f172-f180)；15条每日红线(f181-f185)：天时差重仓、逆市场奖励强做、天地人短板提前买、未等转强买、错过追高、未定龙认龙、不看逐板量价、正确买点仓位不足、越涨越加仓、天地人一般过度格局、爆量分歧炸板不处理、天地人好被洗出、正常分歧误判失效、真失效仍幻想、模式外交易。",
+    "status": "exam_framework",
+    "source_paths": [
+      "app/exam.json:L1790-L2260"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-exam-007"
+  },
+  {
+    "id": "wb-audit-001",
+    "topic": "冲突与待核·C1",
+    "point": "【历史旧口径冲突·以主站现行为准】切换小仓与非龙头机会规则冲突：leader-plan.tsx:L10-L11表单仍残留“非龙头机会：切换/补涨最多一成”旧文案，早年亦曾有“切换半成仓试错”例外；trading-handbook.tsx(2026-11-22)与主站 MESSI-10-Trading-System/index.html:L173-L176 均已明令“不做跨题材切换，不做被动跟风”，以主站现行核心禁令为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L19-L26",
+      "app/workspace/trading-handbook.tsx:L47",
+      "app/workspace/leader-plan.tsx:L10-L11"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-001"
+  },
+  {
+    "id": "wb-audit-002",
+    "topic": "冲突与待核·C2",
+    "point": "【冲突C2】断板后续D1–D3统计新旧口径冲突：sync-market-context.mjs:L63-L64旧逻辑用r.date>=record.date把事件日当D1并用pct>=9.5判反包；daily-baseline.mjs:L77-L80,L232-L247与market-risk.tsx:L15已纠正为仅看事件日后真实交易日D1/D2/D3且不以9.5%判反包。入书须采新口径。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "scripts/sync-market-context.mjs:L63-L64",
+      "scripts/daily-baseline.mjs:L77-L80",
+      "scripts/daily-baseline.mjs:L232-L247",
+      "app/workspace/market-risk.tsx:L15"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-002"
+  },
+  {
+    "id": "wb-audit-003",
+    "topic": "冲突与待核·C3",
+    "point": "【冲突C3】22核心题文档滞后：README.md:L13仍写“默认22核心题+完整考卷切换”，现行代码(desk-model.ts/required-reviews.ts)已改为四部分必填(53固定+动态逐题材/逐候选+3自动摘录=基础57项)，旧22题仅留于voice-fill.ts别名表。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "README.md:L13-L14",
+      "app/desk-model.ts:L7-L15",
+      "app/required-reviews.ts:L10-L60",
+      "app/voice-fill.ts:L4-L10"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-003"
+  },
+  {
+    "id": "wb-audit-004",
+    "topic": "冲突与待核·C4",
+    "point": "【冲突C4】量能标签口径混称：desk-model.ts:L59复盘原文路径称“沪指量能”（如2026-09-22实值21356亿元，实为沪深两市口径），workspace.tsx:L58与daily-baseline.mjs:L207-L209客观基线则称“沪深成交额”。入书需统一命名并注来源口径。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "app/desk-model.ts:L59",
+      "app/workspace/workspace.tsx:L58",
+      "scripts/daily-baseline.mjs:L207-L209",
+      "scripts/check-recap.mjs:L103"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-004"
+  },
+  {
+    "id": "wb-audit-005",
+    "topic": "冲突与待核·C5",
+    "point": "【历史旧口径冲突·以主站现行为准】规则层级演进冲突：工作台exam.json旧总公式允许“天地人全中等偏上即买点前置/左侧”，工作台11/16–22纪律采用“周初权益5%无例外停开仓+中等5–8成+弱天时1–2成常规+抱团约1成”；上述旧条款均已被主站 MESSI-10-Trading-System/index.html(2026-11-29)现行层级取代——距当周NAV高点回撤5%门禁（触线仅冰点转暖强信号<=1–2成验证）与五级风控 > 仅强天时左侧/中等只做右侧（主升中等参考7–8成、抱团单只低于五成/强天时至五成、弱天时空仓为主），全局执行须以主站现行为准。",
+    "status": "historical_conflict",
+    "source_paths": [
+      "app/exam.json:L22-L28",
+      "app/workspace/trading-handbook.tsx:L13",
+      "app/workspace/trading-handbook.tsx:L40",
+      "app/workspace/trading-handbook.tsx:L42-L43"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-005"
+  },
+  {
+    "id": "wb-audit-006",
+    "topic": "冲突与待核·C6",
+    "point": "【待跨仓核验C6】handbook.json(截至2026-09-23,67篇)与history.json(截至2026-09-22,66篇)落后于daily-trading-review(截至2026-12-03)与MESSI-10-Trading-System(截至2026-11-30)，9月23日后是否新增第18+条日常知识或修订隔日预期表/20条节奏判断需跨仓比对。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "app/handbook.json:L3",
+      "app/handbook.json:L310-L331",
+      "public/data/history.json"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-006"
+  },
+  {
+    "id": "wb-audit-007",
+    "topic": "冲突与待核·C7",
+    "point": "【待补规则与数据缺口C7】①龙头失败反抽退出的最长观察时间与继续转弱保护退出条件原文本身标待补；②六组大盘龙头样本缺失败样本与分时/实时题材证据；③auction-snapshots.json在快照中尚不存在（38日竞价模块均partial）；④11月下旬–12月初短线侠抓取报错597条导致leader-theme-factor 33日全partial。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "app/workspace/trading-handbook.tsx:L42-L45",
+      "scripts/capture-auction.mjs:L30",
+      "public/data/daily-baseline.json"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-007"
+  },
+  {
+    "id": "wb-audit-008",
+    "topic": "冲突与待核·C8-C10",
+    "point": "【术语与口径统一C8-C10】①情绪周期存在3大期(handbook)、5阶段(trading-rules)、9阶段(exam.json)及44种自由标签(history.json)，需全书统一词表映射；②涨跌停与封板率存在短线侠与东财池双口径并行，不可混算；③舒适区/挑战区(9月)到三份交易清单(11月)存在“切换升禁忌、补涨三板龙拆入主做”的体系演进。",
+    "status": "conflict_or_pending",
+    "source_paths": [
+      "app/handbook.json:L6",
+      "app/handbook.json:L15-L30",
+      "app/workspace/trading-rules.tsx:L1-L7",
+      "app/exam.json:L47-L57",
+      "scripts/restore-dated-evidence.mjs:L13-L18"
+    ],
+    "repo": "daily-trading-workbench",
+    "book_section": "knowledge.html#wb-audit-008"
+  },
+  {
+    "id": "DTR-001",
+    "topic": "决策架构",
+    "point": "四层交易主干为“天时 → 地利 → 人和 → 交易”：天时先看赚钱效应（最重要）再看情绪周期（次重要）；地利看题材与阵眼；人和看量能、共振、七维与双唯一性；交易落实时机与风控，顺序不可倒置。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "templates/operation-plan-module-template.html",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-001"
+  },
+  {
+    "id": "DTR-002",
+    "topic": "决策架构",
+    "point": "十步完整决策链（2026-10-05确立，贯穿11-12月现行模板）：天时 → 地利 → 题材 → 阶段 → 个股 → 地位 → 模式 → 仓位（强/弱天时） → 买点（择日+分时） → 卖点（择日+分时）。仓位先于买点；每笔开仓必标“模式、唯一性、触发、仓位、最大亏损、失效动作”六要素，缺项不执行（注：09-29/30页中为后期回填，源版本为2026-10-05）。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-002"
+  },
+  {
+    "id": "DTR-003",
+    "topic": "计划闭环",
+    "point": "盘前三问前置检查（2026-11-29 nav-hwm-v2 现行门禁）：1)当周单位净值高点回撤是否达5%；2)是否急着回本才买更早更重；3)天时（大盘与情绪：下跌/企稳/转强）和题材（持续性与实际回流）是否支持买点与仓位。指数与情绪共振下行时不新开中高位连板接力仓，不能因看好龙头忽略天时。",
+    "status": "active_core",
+    "source_paths": [
+      "scripts/daily_preflight.py",
+      "assets/daily-preflight.js",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-003"
+  },
+  {
+    "id": "DTR-004",
+    "topic": "计划闭环",
+    "point": "买前四问与五行交易预案（2026-11-30定型）：买前必问监管窗口是否仍在首日最后买点、补涨地位确认且仍在三板吗、市场是否已选出唯一龙头、条件成立时回封能否及时执行；每日书面预案固化为“01环境/02主导风格与赚钱效应/03锚与候选/04条件动作/05失效与预算”五行结构。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-004"
+  },
+  {
+    "id": "DTR-005",
+    "topic": "三份清单与模式侧重",
+    "point": "三份交易清单与现行 50/30/15/5 模式侧重（2026-11-22固化清单，2026-11-28更新侧重，优先于日站首页旧版舒适区/旧比例）：禁忌清单（新增预算0）为抢反弹、抄底、切换（正式取消旧版半成仓试错例外）、同身位PK、低卡高PK、高潮次日接力及四不准；少做清单为普通补涨、监管反核（仅首日且≤2成）、绕异动；主做清单为题材第一波主升二阶段连板龙50%、龙头二波30%、抱团龙15%、补涨三板龙5%（明确仅为模式侧重与重要程度，非单笔仓位或账户配额，补涨三板不延伸四板盲接）。",
+    "status": "active_core",
+    "source_paths": [
+      "scripts/daily_preflight.py",
+      "scripts/test-discipline-weights.py",
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-005"
+  },
+  {
+    "id": "DTR-006",
+    "topic": "现行风控-周度门禁",
+    "point": "新风控 nav-hwm-v2（2026-11-29生效）：当周单位净值（须按份额法剔除出入金、已扣费用的台账，周初净值计入高点，禁用账户余额或周初权益替代）自周内高点回撤达5%，暂停常规试错与计划外新开仓，周内回升不自动解锁；仅盘前明确定义强信号、冻结名单与额度、当日实际确认且通过更严风控的冰点转暖强信号允许1-2成极小仓验证，全账户全部例外合计≤20%（非每票20%）。旧v1记录须另核NAV台账，不直接沿用旧触发日期。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "scripts/daily_preflight.py",
+      "assets/daily-preflight.js",
+      "scripts/migrate_nav_preflight.py",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-006"
+  },
+  {
+    "id": "DTR-007",
+    "topic": "现行风控-多层红线",
+    "point": "多层风控红线矩阵（2026-11-29并入门禁）：单笔占账户亏损5%触发退出（极端8%不可主动放宽）；退潮回撤8%-10%黄牌减速（停新开或总仓≤1成，冷静2-3日）；月度双指标拆分——月亏15%仅为谨慎警戒不单独归零，月内回撤10%则当月余下交易日仓位上限折半；账户总回撤或退潮回撤达15%为独立红线，可成交退出并停手，新增预算强制归0且绝不可被周内冰点例外豁免；多规则冲突取最严。",
+    "status": "active_core",
+    "source_paths": [
+      "scripts/daily_preflight.py",
+      "assets/daily-preflight.js",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-007"
+  },
+  {
+    "id": "DTR-008",
+    "topic": "现行风控-共享上限",
+    "point": "共享总上限与更严风控优先（2026-11-28/11-30至12-02收严）：全部候选方案共享账户总上限（如11/30单≤40%/总≤80%共享，12/01弱市收严至总<20%/单≤10%共享），上限不是目标或首笔比例；未写清明确百分比、退出价、最大亏损及前置核验前不放行（12/02驳回模糊“八成/推满”）。",
+    "status": "active_core",
+    "source_paths": [
+      "assets/daily-preflight.js",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.20 周五）+ 11.23个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-008"
+  },
+  {
+    "id": "DTR-009",
+    "topic": "现行风控-监管核验",
+    "point": "监管与异动去规则化（2026-09-29首纠、11-30重申）：弱情绪下60开头沪市高标近5板须主动提高监管预期，但5板/7板、“沪市不做深市可做”、“炒小不炒差”仅为个人风险检查点或筛选偏好，不是交易所固定阈值；严重异动须按沪A基准000002、深A基准399107滚动核验1-10日全部窗口（区间累计涨幅差，非日偏离相加），普通异动不重置严重异动，未达100%亦不等于安全，交易前必核公告。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.9.23 周三）+ 9.24个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.24 周四）+ 9.28个股板块预案 - AI文档.html",
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-009"
+  },
+  {
+    "id": "DTR-010",
+    "topic": "现行风控-处置口径",
+    "point": "个人80%/20%持仓处置口径澄清（2026-10-05确立）：仅指个人持仓分批处置比例，须事前写清比例含义、触发条件与剩余退出方案，不是交易所监管阈值，也不是账户仓位配额。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+      "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-010"
+  },
+  {
+    "id": "DTR-011",
+    "topic": "龙头核验流程",
+    "point": "龙头七维核验与双唯一性流程（5月五维→11/30与12/03固化七维）：从第一性、领涨性、主动性、抗跌性、价值性、市场性、唯一性七维核验总龙；主动性以“谁先动、谁跟上、能否留下来”三问验证，防把普涨被动捞回当主动；区分题材内唯一与跨题材高度唯一、区分“可能唯一”与“确认唯一”，唯一性未定前不打板。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.10 周二）+ 11.11个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.13 周五）+ 11.16个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-011"
+  },
+  {
+    "id": "DTR-012",
+    "topic": "龙头核验流程",
+    "point": "人气榜前100必要门槛（2026-11-30新增）：二波与抱团候选须进入同花顺同日盘后完整人气前100，作为必要非充分条件（“人气只能确认关注度，不能直接等同可做性”，未入即降级观察，缺榜标待核）。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.28 周四）+5.29个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-012"
+  },
+  {
+    "id": "DTR-013",
+    "topic": "竞价与盘口",
+    "point": "1/4进攻大单口径（2026-11月确立）：连续进攻大单金额 ≥ 上方压单金额 × 1/4，仅作为准备排单的个人观察信号，仍须同时核对题材、龙头地位、量能与失效条件，绝非自动买入指令。",
+    "status": "active_core",
+    "source_paths": [
+      "scripts/daily_preflight.py",
+      "pages/A股超短全景复盘（2026.11.9 周一）+ 11.10个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-013"
+  },
+  {
+    "id": "DTR-014",
+    "topic": "老龙与二波",
+    "point": "老龙观察三轨分离（2026-11月固化）：1)总龙二波须同日满足“突破前波最高价 + 相对昨收涨幅≥5% + 尾盘确认”且原龙地位与题材共振，一次反弹≠二波，错过不补追；2)龙头反抽须先定兑现窗口与失效位，不升级主升；3)监管战法须逐只核验交易所/公司公告及公告后真实量价，绝不按固定天数认定监管解除。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.9 周一）+ 11.10个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-014"
+  },
+  {
+    "id": "DTR-015",
+    "topic": "卖点与交易规则",
+    "point": "反抽退出成本口径与T+1做T独立性（2026-10-21、11-20、12-03明确）：反抽退出“-2%至-1%”指相对买入成本亏损（成本×98%~99%），非相对前收且不预设必反抽；依据上/深交所第3.1.4-3.1.5条，普通A股滚动做T须先核验可卖底仓、新买当日不可卖，冲高卖出后尾盘接回属独立新交易，禁止以“卖过/跌多/摊成本”为由接回。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.20 周五）+ 11.23个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-015"
+  },
+  {
+    "id": "DTR-016",
+    "topic": "条件单工程",
+    "point": "条件单全挂、当天有效与双核清理铁律（5/28、6/10–12、9/15沉淀）：退潮期无论仓位大小全持仓必挂动态止损/跌停保护条件单；所有条件单只设当天有效（杜绝默认5天有效单误触发），每日盘前盘后双核检查清理残留条件单；止损不下移，且下单前须反推一字跌停/跳空无法按预设价成交的极端冲击。",
+    "status": "active_core",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.28 周四）+5.29个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.6.10 周三）+ 6.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.12 周五）+ 6.15 个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.15 周二）+ 9.16个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-016"
+  },
+  {
+    "id": "DTR-017",
+    "topic": "复盘方法论",
+    "point": "过程导向复盘与信号溯源（6/2确立，沿用至现行模板）：复盘不是用结果倒推舒服解释，而是复盘“进场→持仓→离场”决策过程；每个信号须标明来源（系统预设 vs 盘中临场），防止把临场冲动包装成系统交易；持仓复盘拆分为“交易执行是否合规”与“题材轮动敏感度是否有更优解”两层。",
+    "status": "active_core",
+    "source_paths": [
+      "templates/operation-plan-module-template.html",
+      "pages/章盟主式超短全景复盘（2026.5.29 周五｜6.1 个股板块预案）.html",
+      "pages/章盟主式超短全景复盘（2026.6.2 周二）+ 6.3个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.3 周三）+ 6.4个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-017"
+  },
+  {
+    "id": "DTR-018",
+    "topic": "行为防线",
+    "point": "五类再犯开仓前硬核对（2026-10-05确立，全站沿用）：1)阶段错配（不把熟悉图形当阶段证据）；2)弱承接摊成本（仅为降成本加仓次数=0）；3)科技套连板（ETF亦不豁免）；4)弱天时未兑现（先兑现再解释）；5)确认与先手混用（错过不借另一模式补救）。旧盈利不能成为放宽纪律的理由。",
+    "status": "active_core",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-018"
+  },
+  {
+    "id": "DTR-019",
+    "topic": "行为防线",
+    "point": "四不准与交易心态边界：坚持“不抢未定龙、不做被动跟风、不在弱天时左侧重仓、不为回本放宽纪律”；亏损后禁加单赌回流；持有核心时禁同板块冗余开仓跟风；身心高压内耗时主动空仓休整，杜绝生活情绪与交易负反馈共振。",
+    "status": "active_core",
+    "source_paths": [
+      "operation-emotion-data.js",
+      "operation-emotion.html",
+      "scripts/daily_preflight.py",
+      "pages/章盟主｜4月23日超短全景复盘.html",
+      "pages/章盟主式超短全景复盘（2026.5.28 周四）+5.29个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-019"
+  },
+  {
+    "id": "DTR-020",
+    "topic": "数据治理边界",
+    "point": "源版本优先与防回溯注入错乱原则：2026-11-29脚本（migrate_nav_preflight.py）向历史页与site-data.json全部97条统一注入了nav-hwm-v2横幅/版本号，2026-10-05经验补充亦被回填至09-29/30页，且首页及新提交页面可能复制保留早期段落；判定规则现行与否一律以源版本与用户最新明确规则为准，不因文件日期新或复制留存就视作active。",
+    "status": "active_core",
+    "source_paths": [
+      "scripts/migrate_nav_preflight.py",
+      "site-audit.json",
+      "site-data.json",
+      "scripts/README-cycle.md"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-020"
+  },
+  {
+    "id": "DTR-021",
+    "topic": "量化参考工具",
+    "point": "连板开盘风控与首次冲高回落止盈计算器（5/22创立并嵌入站点，适用三板及以上连板龙参考）：按开盘涨幅x∈[-2%,10%]线性插值给出最低下杀线minLow（如+10%→+5.0%，+5%→+1.6%，+3%→0.0%，0%→-1.6%，-2%→-2.6%）与振幅阈值；首次冲高h（Δ=h-x>0）后给安全线L_safe与硬线L_hard。注：属个人经验插值参考工具，非绝对市场定律，须服从现行nav-hwm-v2与流动性边界。",
+    "status": "active_conditional",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.5.22 周五）+5.25个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-021"
+  },
+  {
+    "id": "DTR-022",
+    "topic": "现行风控-条件上限",
+    "point": "2026-10-05经验补充中的强弱天时理论上限：本人条件性上限为弱环境总仓70%-80%/单票30%-40%（慢进快出）、强环境总仓100%/单票60%-80%（不追高补仓）。注：该段落虽在11-12月新页中被模板复制保留，但仅为未触退潮红线时的理论天花板，绝非目标或默认许可，实战中始终服从11/20、12/01等更严弱市上限（<20%/单≤10%）及nav-hwm-v2门禁。",
+    "status": "active_conditional",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html",
+      "pages/A股每日复盘（2026.11.24 周二）.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-022"
+  },
+  {
+    "id": "DTR-023",
+    "topic": "分化回封纪律",
+    "point": "分化/分歧日二封回封筛选（10/21→10/27收紧）：先看是否有前排一字作为情绪与强度信号，但不抢一字缩量板、不打首封，只观察经“首封-开板-换手-再封”的辨识度前排二封回封；一字与回封均非无条件买点，结果回封成功不替违规首封开脱。",
+    "status": "active_conditional",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.23 周五）+ 10.26个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.27 周二）+ 10.28个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-023"
+  },
+  {
+    "id": "DTR-024",
+    "topic": "抱团观察规则",
+    "point": "抱团低吸四步顺序与客观观察池规则（10/27–11/11更新）：低吸须严格按“认准抱团核心→看急杀下探→等急拉收回→看回拉后横住或沿分时均价线/零轴震荡”四步（只有下落无收回不把便宜当确认）；客观观察池4连板及以上入池，D0后至少跟踪4交易日，连续3个实际交易日收盘严格低于-6%触发退池。",
+    "status": "active_conditional",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.10.27 周二）+ 10.28个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.11 周三）+ 11.12个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-024"
+  },
+  {
+    "id": "DTR-025",
+    "topic": "量能观察框架",
+    "point": "三板以上逐板量能跟踪与盘中实时口径（11/10–11/30）：连续一字晋级票四板须充分放量回封；11/13归纳理想节奏为“首板起量→二板全放量→三板缩量转强→四板近三板量级→五板放量/半放量换手”，10/26修正“高板放量必坏”机械观；成交额门槛只看盘中实时已成交额，禁用事后全天量。注：“量够/半放量”无统一量化倍比，属条件观察而非硬阈值。",
+    "status": "active_conditional",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.9.9 周三）+ 9.10个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.10 周二）+ 11.11个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.13 周五）+ 11.16个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-025"
+  },
+  {
+    "id": "DTR-026",
+    "topic": "模式隔离边界",
+    "point": "模式隔离与买点不混用：严格区分连板接力、趋势、断板反包与独立逻辑票；断板反包票不做连板，趋势票上板多属加速而非连板追板买点，科技线除领涨龙+节点共振外不套连板预期，禁止早盘按龙头预期重仓买、盘后拿趋势逻辑自我安慰。",
+    "status": "active_conditional",
+    "source_paths": [
+      "operation-emotion-data.js",
+      "pages/章盟主式超短复盘（2026.4.21 完整版·含异动+龙虎榜+全细节）.html",
+      "pages/章盟主式超短全景复盘（2026.6.18 周四）+ 6.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.13 周四）+ 8.14个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.14 周五）+ 8.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-026"
+  },
+  {
+    "id": "DTR-027",
+    "topic": "经验假设-分化分歧",
+    "point": "[个人经验假设，非必然市场定律] 2026-12-03题材分化/分歧实战总结：提出“永远以龙头的节奏定义板块的节奏”，将龙头与非龙头核心切割——龙头顶一字/稳强度时按分化观察核心低吸，龙头首次开板放量升级为大分歧时非龙头核心随龙头回封的上冲视作减仓窗口，新增研究仅缩回龙头自身弱转强确认。注：系基于11/27-12/03华为算力样本并校准外部课程后的个人经验假设，非必然成立的市场定律。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.10.30 周五）+ 11.2个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-027"
+  },
+  {
+    "id": "DTR-028",
+    "topic": "经验假设-分化分歧",
+    "point": "[个人经验假设，非必然市场定律] 2026-12-03归纳的四个混淆提醒：1)龙头回封≠所有核心都涨；2)分化下跌≠都能低吸；3)龙头开板≠直接切过去；4)第3/4天≠机械按模板走。属反教条的经验校准清单，实战仍须以盘面承接与风控门禁为准。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-028"
+  },
+  {
+    "id": "DTR-029",
+    "topic": "经验假设-情绪口诀",
+    "point": "[个人经验口诀，非无条件规则] 首页二十字真言（启动头铁、冰点反转、高潮砸强、主升重仓、退潮空仓）、情绪周期仓位定位（混沌试错/主升重仓/退潮空仓）及7月初“双冰以上可做修复预期、双高潮以上可做砸盘预期”。注：属盘前方向提醒与经验假设，绝不可绕过现行nav-hwm-v2周回撤锁与盘前三问直接开仓。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.7.1 周三）+ 7.2个股板块预案 - AI全量文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.2 周四）+ 7.3个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-029"
+  },
+  {
+    "id": "DTR-030",
+    "topic": "经验假设-预期对照",
+    "point": "[个人经验对照表，非必然规律] 首页首板涨停时间隔日预期表：一字板(超>5%/符5%~3%/不及<3%)、10:00前(>4%/3%~1%/<1%)、10:00-11:30(>3%/2%~0%/<0%)、13:00-14:00(>2%/2%~-0.5%/<-1%)、14:00-15:00(>2%/2%~-1%/<-2%)、分歧烂板(>1%/0%~-2%/<-2%)，开盘1分钟看是否拉至符合区间。属强弱初筛锚点，非必然走势保证。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-030"
+  },
+  {
+    "id": "DTR-031",
+    "topic": "经验假设-题材周期",
+    "point": "[个人观察框架，非必然市场定律] 题材四阶段运行法与证伪/退潮分级：首日看≥2一字+身位龙+容量中军与新逻辑；次日看前排一字/回封+后排补首板；中段看高中低梯队同步（龙头+前排+后排同分时回落视为证伪）；见顶看后排跌停吹哨与辨识度跳深水（8/13细分边缘辨识度跌停为吹哨、主升核心总龙跌停为正式退潮）。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.7.16 周四）+ 7.17 个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.13 周四）+ 8.14个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.15 周二）+ 9.16个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.9 周一）+ 11.10个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-031"
+  },
+  {
+    "id": "DTR-032",
+    "topic": "经验假设-板块联动",
+    "point": "[个人观察假设] 强回流、弱修复与大中军信号：前排上板后排不跟反冲高回落常表现为弱修复卖点；前排上板后排跟随上板为强回流；500亿至千亿市值大中军上板常作为题材启动强势信号。须结合当日大盘与量能验证。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-032"
+  },
+  {
+    "id": "DTR-033",
+    "topic": "经验假设-板块联动",
+    "point": "[个人观察假设] 板块对流、吸血、攻守互斥与不双押：A板块高潮时观察B板块分歧而非追一致；A高潮同时原高潮的B回落警惕吸血效应；防守板块集体高潮时收缩进攻仓位；两条主线竞争流动性时基石仓聚焦最强不双押。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.7.1 周三）+ 7.2个股板块预案 - AI全量文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.10 周一）+ 8.11个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-033"
+  },
+  {
+    "id": "DTR-034",
+    "topic": "经验假设-高潮与大主线",
+    "point": "[个人经验假设] 高潮次日默认按分化/分歧预期处理，有一字核心更值得观察，买不到前排不接后排；10/29提出“绝对大主线通常必经一次大分歧”，不凭单次分歧即判死，也不把核心抗跌等同必修复，须联看回流广度与梯队延续。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.10.28 周三）+ 10.29个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.29 周四）+ 10.30个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-034"
+  },
+  {
+    "id": "DTR-035",
+    "topic": "经验假设-PK与助攻",
+    "point": "[个人观察假设] 同身位PK、被动反推与监管助攻：炸板补量主动回封反卡才算胜出，胜负分出后败方若封死跌停会拖累胜方预期；龙头分歧但后排一字不炸可能为小弟被动推板，高身位无主动性封板后仍按退出处理；龙头临近监管/异动压力日，竞价最好有至少一个后排一字助攻；9/22提出高位持有“监管/前排封单/自身量价”三层至少两层强。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.9.9 周三）+ 9.10个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.22 周二）+ 9.23个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.30 周三）+ 10.8个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-035"
+  },
+  {
+    "id": "DTR-036",
+    "topic": "经验假设-退潮与反核",
+    "point": "[个人观察假设] 退潮期人气榜首先是风险监控清单；前龙头企稳出连续小阳更利于情绪回暖；指数下沿叠加盘中三冰与核心跌不动时反核胜率相对提升（正常缩量修复易坑人，三冰缩量低开待跌停收敛再观察）；9月末经验观察新周期发酵常伴跌停缩至约3-4家、涨停扩至70-80家（未做统计回测，仅观察参考）。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "operation-emotion-data.js",
+      "pages/A股超短全复盘（2026年4月1日）——章盟主视角·无遗漏完整版.html",
+      "pages/章盟主式超短全景复盘（2026.7.17 周五 + 2026.7.20 周一）+ 7.21个股板块预案 - AI文档（正式版）.html",
+      "pages/章盟主式超短全景复盘（2026.9.23 周三）+ 9.24个股板块预案 - AI文档.html",
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+      "pages/章盟主式超短全景复盘（2026.9.30 周三）+ 10.8个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-036"
+  },
+  {
+    "id": "DTR-037",
+    "topic": "经验假设-题材分层",
+    "point": "[个人观察假设] 大小题材分层、去题材偏见与高切高边界：小题材只看龙头不看补涨，大题材（9/8观察理想标准：高潮10-20+板、分化3-5板顶住）才看补涨；区分独立大题材与主线小分支；去除“高级感”偏见统一按资金/辨识度/承接评估；退潮期不追同题材消息；弱市偏高低切，大盘放量反包与大容量主线共振时允许高切高。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/A股超短全复盘（2026年4月15日）——章盟主视角·完整版.html",
+      "pages/章盟主式超短全景复盘（2026.6.1 周一｜6.2 个股板块预案）.html",
+      "pages/章盟主式超短全景复盘（2026.6.2 周二）+ 6.3个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.18 周四）+ 6.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-037"
+  },
+  {
+    "id": "DTR-038",
+    "topic": "经验假设-弱市抱团",
+    "point": "[个人观察假设] 弱市场、弱天时缺少明确新主线时容易出现少数高人气核心抱团（仍需验证轮动与承接，容易出现不等于必然持续）；9/16记录“9:20后跌停封单撤单抢筹拉红→回踩均线不破→放量回封”高位抱团形态样本。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-038"
+  },
+  {
+    "id": "DTR-039",
+    "topic": "经验假设-事件窗口",
+    "point": "[个人观察假设] 强会议催化前持股、利好落地日偏兑现；财报截止前2-3周（如4/30一季报尾声）资金分散、业绩优先、连板难做，须将“题材情绪炒作”与“业绩趋势炒作”分开处理。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "operation-emotion-data.js",
+      "pages/A股超短全复盘（2026年4月10日）——章盟主视角·完整版.html",
+      "pages/A股超短全复盘（2026年4月14日）——章盟主视角·完整版.html",
+      "pages/章盟主式超短复盘（2026.4.20 完整版·含异动+龙虎榜+全细节）.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-039"
+  },
+  {
+    "id": "DTR-040",
+    "topic": "经验假设-卖点节奏",
+    "point": "[个人经验做法] 5/29“弱票处理三步法”（将弱票判断与卖出时机拆开：先看板块、再看均线、最后看主动性，板块强且在线上勿早盘最低点情绪急卖）与5/22强修复错杀龙头“给3-5分钟拉回观察窗+废单稳心态”。属实盘心态与节奏技巧，须以最大亏损与条件单为底线。",
+    "status": "observational_hypothesis",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.22 周五）+5.25个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.5.29 周五｜6.1 个股板块预案）.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-040"
+  },
+  {
+    "id": "DTR-041",
+    "topic": "历史经验-ETF体系与数值",
+    "point": "[dated_historical · 2026-06至07月及首页复制留存，非全局现行主做] 趋势ETF适用边界（短线行情不买ETF、趋势容量才买ETF）、四指数选ETF法、科创综指作科技反弹锚、极致高潮次日ETF做T具体数值刻度（低开-1%~-2%轻吸、高开+1%~+2%先砸、冲高+2%~+3%减、回杀-2%~-3%慢接）、7/10预案失效线（跌破-3%且遭虹吸即失效、金字塔只顺势不摊平）以及12/01三日持股法（破五日线或参照阳线下沿退出，约-5%~-6%估算）。注：虽仍在index.html日常知识总结或12/01局部预案中留存，但现行50/30/15/5主做清单不含ETF，上述数值均为特定阶段历史经验刻度，不作全局现行硬规。",
+    "status": "dated_historical",
+    "source_paths": [
+      "index.html",
+      "pages/章盟主式超短全景复盘（2026.6.29 周一）+ 6.30个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.30 周二）+ 7.1个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.1 周三）+ 7.2个股板块预案 - AI全量文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.3 周五）+ 7.6个股板块预案 - AI文档（全量版）.html",
+      "pages/章盟主式超短全景复盘（2026.7.6 周一）+ 7.7个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.9 周四）+ 7.10 个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.10 周五）+ 7.13个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.22 周二）+ 9.23个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-041"
+  },
+  {
+    "id": "DTR-042",
+    "topic": "历史经验-早盘0~-1退出",
+    "point": "[dated_historical · 2026-04-01早期退潮复盘，非全局现行] 4月1日提出“涨停次日个股不及预期（平开/水下开）直接在0轴~-1%挂单跑路、竞价爆量+不及预期则竞价即卖点、无板块强度独苗直接跑”，另9/9曾设“差题材弱走-3%防守”。注：系特定日期针对早期一进二/差题材复盘沉淀的经验值，不作为跨所有模式的全局现行固定百分比卖点。",
+    "status": "dated_historical",
+    "source_paths": [
+      "operation-emotion-data.js",
+      "pages/A股超短全复盘（2026年4月1日）——章盟主视角·无遗漏完整版.html",
+      "pages/章盟主式超短全景复盘（2026.9.9 周三）+ 9.10个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-042"
+  },
+  {
+    "id": "DTR-043",
+    "topic": "历史经验-六七板固定卖与鱼身减半",
+    "point": "[dated_historical · 2026-06至08月连板实盘阶段，非全局现行] 6/8“危险高标防守在竞价开盘点或前V低点、不为做T丢先手权”；6/9–6/10“三板建5成、躺两板/三板后减半、近6–7板高度压制吃鱼身不吃鱼尾、龙头跌停出逃日勿开盘盲砸”；7/17+20“高位炸板金字塔条件减仓（8%/7%减20%、4%/3%减30%）”；8/12“7板监管放量节点板上逐步兑现”及8/14“奔跌停非核心小仓挂跌停价成交优先”。注：均为6-8月特定生态与仓位下的阶段性实盘经验，后期9/29与11/30已明确5板/7板非固定阈值，不作全局现行固定板数卖点。",
+    "status": "dated_historical",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.8 周一）+ 6.9个股板块预案 - AI全量版.html",
+      "pages/章盟主式超短全景复盘（2026.6.9 周二）+ 6.10个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.10 周三）+ 6.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.17 周五 + 2026.7.20 周一）+ 7.21个股板块预案 - AI文档（正式版）.html",
+      "pages/章盟主式超短全景复盘（2026.8.12 周三）+ 8.13个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.14 周五）+ 8.17个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.23 周三）+ 9.24个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-043"
+  },
+  {
+    "id": "DTR-044",
+    "topic": "历史经验-双冰越冰越加",
+    "point": "[dated_historical · 2026-07-09激进旧法，次日即遇大亏且与现行风控冲突] 7/9提出“二冰建2-3成、三冰加至5-6成、越冰越加”及启动日逐级加至8成+。次日（7/10）午后逆势摊平半导体ETF至8-9成遭遇大亏并被迫引入预案失效线；且与现行nav-hwm-v2“周回撤触线后冰点例外合计≤20%”直接冲突，仅作历史反面教训留档。",
+    "status": "dated_historical",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.7.9 周四）+ 7.10 个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.10 周五）+ 7.13个股板块预案-AI文档.html",
+      "scripts/daily_preflight.py"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-044"
+  },
+  {
+    "id": "DTR-045",
+    "topic": "历史经验-早期一进二与时间窗",
+    "point": "[dated_historical · 2026-03至05月早期操作规则，非全局现行] 早期实盘细则：只打9:45前/10:00前（后放宽10:30前）早盘板、不做半路点火、回流板块一进二优于高潮板块、分化日隔夜排单聚焦最强前二、早盘连板+盘中不伸手+尾盘低吸、每日2笔操作限额与预留机动仓。注：其中部分思路仍具参考价值，但一进二已不在2026-11-28主做清单50/30/15/5核心首位，仅作早期演进记录。",
+    "status": "dated_historical",
+    "source_paths": [
+      "index.html",
+      "operation-emotion-data.js",
+      "pages/A股超短全复盘（2026年3月23日）——板块+标的+情绪+操作全梳理.html",
+      "pages/A股超短全复盘（2026年3月24日）——板块+标的+情绪+操作全梳理.html",
+      "pages/A股超短全复盘（2026年4月1日）——章盟主视角·无遗漏完整版.html",
+      "pages/A股超短全复盘（2026年4月3日）——章盟主视角·完整版（无遗漏）.html",
+      "pages/章盟主｜4月23日超短全景复盘.html",
+      "pages/章盟主式超短全景复盘（2026.5.8 周五）.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-045"
+  },
+  {
+    "id": "DTR-046",
+    "topic": "已取代旧口径-首页舒适区",
+    "point": "[superseded_legacy · 已被主站2026-11-28 50/30/15/5 体系取代] 日站首页（index.html）《交易体系优缺点》固定卡片中列示的“优点-舒适区：短线情绪龙头主升2阶段 / 趋势主升阶段ETF / 短线情绪一进二；缺点-挑战区：主升3阶段 / 趋势核心个股辨识度 / 补涨龙头 / 题材切换”。注：该日站首页静态区块未随主站最新模式重整同步删改，其中ETF与一进二舒适区定位已被2026-11-28主做清单50/30/15/5（主升二连板龙50%/龙头二波30%/抱团龙15%/补涨三板龙5%）正式取代，不因仍在index.html展示而视作现行主做口径。",
+    "status": "superseded_legacy",
+    "source_paths": [
+      "index.html",
+      "scripts/daily_preflight.py",
+      "scripts/test-discipline-weights.py"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-046"
+  },
+  {
+    "id": "DTR-047",
+    "topic": "已取代旧口径-周亏v1",
+    "point": "[superseded_legacy · 已被2026-11-29 nav-hwm-v2取代] 周亏5%一刀切停手口径（v1，截至2026-11-28）：按账户余额/周初权益算整周亏损达5%即本周停开新仓、新增预算归0，无冰点转暖受控例外；2026-11-17曾实盘触发，11/29升级时在site-data.json（11/20、11/23 _legacy_v1）与11/19页面legacyV1中留档对照（另11/23与11/27页面正文残留旧句）。",
+    "status": "superseded_legacy",
+    "source_paths": [
+      "site-data.json",
+      "scripts/daily_preflight.py",
+      "pages/A股超短全景复盘（2026.11.19 周四）+ 11.20个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.20 周五）+ 11.23个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.27 周五）+11.30龙头预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-047"
+  },
+  {
+    "id": "DTR-048",
+    "topic": "已取代旧口径-切换例外",
+    "point": "[superseded_legacy · 已被2026-11-22禁忌清单废止] 切换战法“半成仓试错”（或10%/20%试错）例外及监管反核半仓口径：2026-11-22三份交易清单正式封禁切换并彻底取消所有试错例外（新增预算0），监管反核降级少做且仅限首日≤2成。",
+    "status": "superseded_legacy",
+    "source_paths": [
+      "scripts/daily_preflight.py",
+      "pages/A股超短全景复盘（2026.11.12 周四）+ 11.13个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-048"
+  },
+  {
+    "id": "DTR-049",
+    "topic": "已取代旧口径-模式占比与首笔档位",
+    "point": "[superseded_legacy · 已被2026-11-28 50/30/15/5及共享上限取代] 历史模式占比与固定仓位旧规：包括2026-05-18实操配比70%一进二/20%二进三/10%高位弱转强、09/29至11/27主次8:2与6:3:1展开的80%/12%/6%/2%口径，以及3-5月冰点3成/震荡5-6成/主升7-8成、持仓2-5只与11/02撤回的旧首笔固定档位。",
+    "status": "superseded_legacy",
+    "source_paths": [
+      "scripts/test-discipline-weights.py",
+      "pages/A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理.html",
+      "pages/章盟主式超短全景复盘（2026.5.8 周五）.html",
+      "pages/章盟主式超短全景复盘（2026.5.18 周一）+ 5.19个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.25 周三）+11.26龙头预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.26 周四）+11.27龙头预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-049"
+  },
+  {
+    "id": "DTR-050",
+    "topic": "外部观点-风格标签",
+    "point": "[unverified_external] “章盟主视角 / 章盟主式超短全景复盘”：3-4月早期标题曾写“章盟主视角/一句话定调”，10/26至12/03已明文声明“本文不是章盟主本人观点，仅为分析结构与写作风格标签，不代表相关人物背书”。",
+    "status": "unverified_external",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月1日）——章盟主视角·无遗漏完整版.html",
+      "pages/章盟主｜4月23日超短全景复盘.html",
+      "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-050"
+  },
+  {
+    "id": "DTR-051",
+    "topic": "外部观点-游资模式",
+    "point": "[unverified_external] “董事长”龙头接力模式作战图：归纳其环境→强板块(涨停≥6)→最高最强身位→爆量弱转强前置/确认→分歧炸板直接走五道门，以及“全仓与空仓极致切换、隔夜竞价抢加速、板上扫进去、模式少而精”思路与顽主杯331万→1646万案例。属外部二手研究，交割单未审计；9/16实盘跟踪其做对闽东却错选中新赛克，证明高手参与≠确定性；10/26口述其买大业亦标未核。",
+    "status": "unverified_external",
+    "source_paths": [
+      "pages/董事长交易模式研究-龙头接力作战图.html",
+      "pages/章盟主式超短全景复盘（2026.9.4 周五）+ 9.7个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-051"
+  },
+  {
+    "id": "DTR-052",
+    "topic": "外部观点-第三方课程",
+    "point": "[unverified_external] 署名“来去由心”（口述称“游新”）的题材五阶段框架（启动→高潮→分化→分歧→退潮/二波）及10张匿名代称截图（常某/华某/润某/神某）：原文明确警示匿名代称不强行匹配实股，“分化必有回流”“后排怎么掉队都属于分化”等绝对化教学口号必须经实际承接与反馈校准，不可机械照搬。",
+    "status": "unverified_external",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-052"
+  },
+  {
+    "id": "DTR-053",
+    "topic": "外部观点-社区与名人",
+    "point": "[unverified_external] 社区博主与名人理念转述：包括淘股吧“湖南人”板块容量与强弱口径（6/10、6/18、9/16，未双源核验）、“笔神/比神”流动性竞争不双押及外部计划与“彭总”思维（8/10、11/30，原文明示未取得原文不替扩写）、凯利公式与利弗摩尔金字塔加仓/认错类比（5/8、7/9、7/10，无数学参数与回测），以及4/2未定义术语“断门刀”、9/24外部3864点技术位、10月“十穿九死/12天周期”经验比喻。",
+    "status": "unverified_external",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月2日）——章盟主视角·无遗漏完整版.html",
+      "pages/章盟主式超短全景复盘（2026.5.8 周五）.html",
+      "pages/章盟主式超短全景复盘（2026.6.10 周三）+ 6.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.18 周四）+ 6.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.9 周四）+ 7.10 个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.10 周五）+ 7.13个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.10 周一）+ 8.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.24 周四）+ 9.28个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-053"
+  },
+  {
+    "id": "DTR-054",
+    "topic": "外部观点-工具与数据源",
+    "point": "[unverified_external] 韭研公社（多处ASR误转九源/九元公社）产业库与传闻、短线侠（7/3疑误转张艳霞）、开盘啦、同花顺热榜、财联社、第三方异动测算（11/12）等外部平台均存在统计截面、涨停家数、人气排序与异动估算口径差异（如12/02财联社85涨停 vs 三表83涨停、同花顺21:16快照非15:00收盘榜），不可混拼，亦不替代交易所官方公告。",
+    "status": "unverified_external",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月14日）——章盟主视角·完整版.html",
+      "pages/章盟主式超短全景复盘（2026.7.3 周五）+ 7.6个股板块预案 - AI文档（全量版）.html",
+      "pages/章盟主式超短全景复盘（2026.9.22 周二）+ 9.23个股板块预案 - AI文档.html",
+      "pages/A股超短全景复盘（2026.11.12 周四）+ 11.13个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html"
+    ],
+    "repo": "daily-trading-review",
+    "book_section": "knowledge.html#DTR-054"
+  }
+]

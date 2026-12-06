@@ -1,0 +1,78 @@
+.edition-links,.volume-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.volume-links{padding:20px;font-size:14px;border-top:1px solid #d8dfdc}
+.point-status{font-size:14px;color:#17634f;font-weight:600}
+.source-unverified{color:#9e2a38}
+.node-index>li,.exam-index>li{padding:8px 0;border-bottom:1px solid #e3e7e5}
+.node-index .caption-note{font-size:13px;line-height:1.55}
+.source-links{overflow-wrap:anywhere;word-break:break-word}
+.print-page-number{float:right;margin-left:12px;font-variant-numeric:tabular-nums}
+.guiding-toc{font-weight:700;color:#1f5c47!important}
+#guiding-principles{padding-top:8px;border-top:0}
+#guiding-principles>h2{font-size:32px;line-height:1.35;margin-bottom:12px}
+#guiding-principles .guiding-thesis{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:22px;line-height:1.65;color:#1d2220;margin:12px 0}
+#guiding-principles .guiding-intro{font-size:14.5px;color:#57645f;margin-bottom:28px}
+#guiding-principles .principle-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px 16px;margin:0 0 26px}
+#guiding-principles .principle-nav a{font-size:13px;color:#49675a;text-decoration:none}
+#guiding-principles .principle-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+#guiding-principles .principle-nav a:focus-visible{outline:2px solid #1c57a5;outline-offset:3px}
+#guiding-principles .guiding-continuation{display:none}
+#guiding-principles .principle-group{display:grid;grid-template-columns:100px minmax(0,1fr);gap:22px;margin:0;padding:24px 0;border-top:1px solid #ccd8d2}
+#guiding-principles .principle-group>h3{font-family:inherit;font-size:16px;line-height:1.5;color:#1f5c47;margin:0;padding:0;border:0}
+#guiding-principles .principle-group>h3>span{display:block;font-size:12px;font-weight:400;color:#66746d;margin-bottom:6px}
+#guiding-principles .principle-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#guiding-principles .principle-item{min-width:0}
+#guiding-principles h4{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:21px;line-height:1.4;letter-spacing:0;margin:0 0 10px;font-weight:700}
+#guiding-principles h4 a{color:#202925;text-decoration:none;border-bottom:1px solid transparent}
+#guiding-principles h4 a:hover{color:#1f5c47;border-bottom-color:currentColor}
+#guiding-principles h4 a:focus-visible{outline:2px solid #1c57a5;outline-offset:5px}
+#guiding-principles .principle-core h4 a{color:#17634f;border-bottom:1px solid #8da99b;padding-bottom:3px}
+#guiding-principles .principle-item>p{font-size:14.5px;line-height:1.75;color:#4e5c55;margin:0}
+#principles-survival h4 a{color:#a6323d}
+#principles-execution h4 a{color:#1c57a5}
+#guiding-principles .guiding-bottom-line{border-top:1px solid #1f5c47;padding-top:18px;font-size:15px;line-height:1.7;margin:0 0 12px}
+#guiding-principles .guiding-boundary{font-size:12px;line-height:1.7;color:#69756e;margin:0}
+@media screen and (max-width:1160px) and (min-width:961px){
+  #guiding-principles .principle-group{grid-template-columns:1fr;gap:16px}
+  #guiding-principles .principle-group>h3>span{display:inline;margin-right:12px}
+}
+@media screen and (max-width:700px){
+  #guiding-principles>h2{font-size:26px}
+  #guiding-principles .guiding-thesis{font-size:20px}
+  #guiding-principles .principle-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 8px}
+  #guiding-principles .principle-group{grid-template-columns:1fr;gap:18px;padding:22px 0}
+  #guiding-principles .principle-group>h3>span{display:inline;margin-right:12px}
+  #guiding-principles .principle-list{grid-template-columns:1fr;gap:20px}
+  #guiding-principles .principle-item{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px}
+  #guiding-principles h4{font-size:20px;margin:0}
+  #guiding-principles .principle-item>p{font-size:14px;line-height:1.7}
+}
+@media print{.volume-links,.edition-links{display:none}.node-index>li{break-inside:avoid}.source-links{font-size:8pt!important}.chapter-summary{font-size:11pt!important}main#book h1{font-size:30pt!important}main#book h2{font-size:20pt!important}main#book h3{font-size:13pt!important}}
+@media print{
+  ol.contents-list{gap:0!important;margin:8pt 0!important}
+  ol.contents-list>li{padding:4pt 0!important;margin:0!important;line-height:1.3!important}
+  ol.contents-list a{display:flex!important;justify-content:space-between;align-items:baseline;width:100%;font-size:10.5pt!important;line-height:1.3!important}
+  .print-page-number{float:none;flex:none}
+  section.chapter{break-before:auto!important;page-break-before:auto!important;padding-top:18pt!important;margin-top:8pt!important}
+  section#ch01,section#ch04,section#ch07,section#ch13,section#ch16,section#ch19,
+  section[id^="points-"],section#cases,section#historical-reference,section#framework,section#exam{break-before:page!important;page-break-before:always!important;padding-top:0!important;margin-top:0!important}
+  .point-status,.chapter-summary{break-after:avoid!important;page-break-after:avoid!important}
+  .source-links{break-before:avoid!important;page-break-before:avoid!important;break-inside:avoid!important;margin-top:8pt!important;padding-top:6pt!important}
+  section#guiding-principles{padding:0!important;margin:0!important;break-before:auto!important}
+  #guiding-principles>h2{font-size:24pt!important;margin:5pt 0 8pt!important}
+  #guiding-principles .chapter-kicker{font-size:8pt!important;margin:0!important}
+  #guiding-principles .guiding-thesis{font-size:14pt!important;line-height:1.6!important;margin:6pt 0!important}
+  #guiding-principles .guiding-intro{font-size:9pt!important;margin:0 0 12pt!important}
+  #guiding-principles .principle-nav{display:none}
+  #guiding-principles .guiding-continuation{display:block;break-before:page;page-break-before:always;font-size:14pt!important;line-height:1.5!important;font-weight:700;margin:0 0 12pt!important}
+  #guiding-principles .principle-group{grid-template-columns:60pt minmax(0,1fr);gap:12pt;padding:11pt 0!important;margin:0!important;break-inside:avoid}
+  #guiding-principles .principle-group>h3{font-size:10pt!important;line-height:1.5!important;margin:0!important}
+  #guiding-principles .principle-group>h3>span{font-size:8pt!important;margin-bottom:4pt}
+  #guiding-principles .principle-list{gap:14pt}
+  #guiding-principles h4{font-size:13pt!important;line-height:1.4!important;margin:0 0 6pt!important}
+  #guiding-principles h4,#guiding-principles .guiding-thesis{font-family:"Microsoft YaHei",sans-serif!important}
+  #guiding-principles .principle-item>p{font-size:9pt!important;line-height:1.65!important;margin:0!important}
+  #guiding-principles a::after{content:none!important}
+  #guiding-principles .guiding-bottom-line{font-size:9pt!important;padding-top:10pt!important;margin:0 0 8pt!important}
+  #guiding-principles .guiding-boundary{font-size:8pt!important;line-height:1.6!important;margin:0!important}
+  #guiding-principles + #frontmatter{break-before:page!important;page-break-before:always!important}
+}

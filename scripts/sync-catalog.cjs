@@ -5,7 +5,7 @@ const catalog = JSON.parse(fs.readFileSync(path.join(root, 'catalog.json'), 'utf
 const escape = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const groups = new Map();
 for (const item of catalog) {
-  if (!item.url.startsWith('handbook/') || item.url.includes('..')) throw new Error('Unexpected catalog path');
+  if (!/^(handbook|book)\//.test(item.url) || item.url.includes('..') || item.url.includes('\\')) throw new Error('Unexpected catalog path');
   if (!groups.has(item.category)) groups.set(item.category, []);
   groups.get(item.category).push(item);
 }

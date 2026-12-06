@@ -1,0 +1,899 @@
+[
+  {
+    "case": "神剑股份首轮盈利",
+    "period": "2026-04",
+    "lesson": "利润集中在最强核心的选择上；4/24回补属后一轮浮亏，分开看",
+    "evidence_boundary": "既有复盘归因，非独立盘口核验",
+    "source_paths": [
+      "large-profit-review/annotations.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "华电辽能止损后快速买回",
+    "period": "2026-05",
+    "lesson": "止损没有切断风险，回补把错误延长",
+    "evidence_boundary": "月度复盘口径，成交见交割",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "华能蒙电亏损后加单",
+    "period": "2026-05",
+    "lesson": "亏损加单是执行红线，不是新确认",
+    "evidence_boundary": "月度复盘口径",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-05/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "大有能源第一段利润与鱼尾回吐",
+    "period": "2026-06-03至06-12",
+    "lesson": "第一唯一性核心有效；龙票两板要保护，第四天只验证，鱼尾只用保护仓",
+    "evidence_boundary": "账户曲线与交割闭环分开，周二回撤为账户口径",
+    "source_paths": [
+      "2026-06-08_2026-06-12/index.html#top",
+      "monthly-quarterly-trading-review/2026-q3/index.html#sample-dayou"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "诺德股份旧核心失效",
+    "period": "2026-06-18至06-26",
+    "lesson": "上一周持仓未及时降级，旧核心预期变大额止损",
+    "evidence_boundary": "交割成本与持仓口径见原文",
+    "source_paths": [
+      "success-failure-trade-review/stock-600110-failure/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "中化国际期末持仓",
+    "period": "2026-06-12",
+    "lesson": "期末浮亏票不能拖成下一周情绪包袱；先处理持仓再谈新增",
+    "evidence_boundary": "持仓截图已确认，卖点待下周",
+    "source_paths": [
+      "2026-06-08_2026-06-12/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "天娱数科条件单止损",
+    "period": "2026-06",
+    "lesson": "−5%条件止损执行成功，小亏但纪律被验证",
+    "evidence_boundary": "闭环约−209元，按交割计",
+    "source_paths": [
+      "2026-06-08_2026-06-12/index.html#top"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "传智教育错过8板龙头",
+    "period": "2026-07至08",
+    "lesson": "唯一高标＋题材支撑＋量能到位＋低点不破时，要提前板上打单",
+    "evidence_boundary": "事后回看，部分盘口证据缺失",
+    "source_paths": [
+      "success-failure-trade-review/stock-003032-missed/index.html",
+      "success-failure-trade-review/index.html#target-dimension"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "立新能源主升2大利润",
+    "period": "2026-07-28前后",
+    "lesson": "弱修复试错退出后回到龙头，次日高位分批兑现",
+    "evidence_boundary": "利润含费口径见原文；非普适仓位建议",
+    "source_paths": [
+      "success-failure-trade-review/stock-001258-profit/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "三冰反核ETF主仓",
+    "period": "2026-07-06至07-10",
+    "lesson": "冰点后反核确认日可进攻；ETF试错仓必须小，破位不摊平",
+    "evidence_boundary": "ETF止损约2%为当时预案，不是通用阈值",
+    "source_paths": [
+      "2026-07-06_2026-07-10/index.html#ticket-analysis"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "半导体设备ETF摊平",
+    "period": "2026-07",
+    "lesson": "错误不在第一次低吸，而在−3%后承接失效仍继续加仓",
+    "evidence_boundary": "ETF价格口径，账户影响未单独核算",
+    "source_paths": [
+      "2026-07-06_2026-07-10/index.html#ticket-analysis"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "百花医药最高标唯一性",
+    "period": "2026-08-11",
+    "lesson": "最高标PK只做胜出者；唯一性确认后竞价强度是仓位依据",
+    "evidence_boundary": "成交流水可确认，是否建仓/加仓待计划核",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-08/index.html#trade-reflections"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "百花医药二波走弱后加仓",
+    "period": "2026-08后半月",
+    "lesson": "违反“二波不续强就撤”，是月度最需修正处",
+    "evidence_boundary": "手册口述案例，截图未包含该段",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-08/index.html#position"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "风范股份无题材旧高标抱团",
+    "period": "2026-08-06",
+    "lesson": "仓位过大、题材同步走弱时未及时降级",
+    "evidence_boundary": "成交见交割，归因为本人复盘",
+    "source_paths": [
+      "success-failure-trade-review/stock-601700-failure/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "亨通光电趋势核心回撤",
+    "period": "2026-08",
+    "lesson": "把“强”等同“可重押格局”；趋势核心须用次日承接与量能过滤",
+    "evidence_boundary": "方向判断与仓位错误分开评价",
+    "source_paths": [
+      "success-failure-trade-review/stock-600487-failure/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "亨通股份同题材不同地位",
+    "period": "2026-08",
+    "lesson": "同题材不同地位的仓位与去留规则必须分开",
+    "evidence_boundary": "弹性票与容量核心不可混同",
+    "source_paths": [
+      "success-failure-trade-review/stock-600226-failure/index.html"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "西陇科学摊成本追加",
+    "period": "2026-09-18",
+    "lesson": "明确为降低成本而追加，属错误追加",
+    "evidence_boundary": "本人确认动机；金额见月度",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "爱仕达补涨期弱切换",
+    "period": "2026-09",
+    "lesson": "补涨期做弱切换，阶段与模式双错配",
+    "evidence_boundary": "月度归因，非独立盘口",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#overview"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "闽东电力高度压力兑现不足",
+    "period": "2026-09-30",
+    "lesson": "唯一性不能覆盖高度与监管风险，利润要保护",
+    "evidence_boundary": "9/30仅剩100股，浮盈未计入",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#reflection-cases"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "国芳集团尾段入场",
+    "period": "2026-09",
+    "lesson": "龙头认对但风险预算沿用强环境，尾段入场易受伤",
+    "evidence_boundary": "月度复盘口径",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-09/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "内蒙新华三组条件单退出",
+    "period": "2026-09-21至09-23",
+    "lesson": "条件单退出值得保留；首笔预算仍需前置，不在更高位补遗憾",
+    "evidence_boundary": "样本为本人复盘，非统计结论",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#sample-neimeng"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "时代万恒金字塔建仓六板退出",
+    "period": "2026-10-08至10-12",
+    "lesson": "四板建仓、五板补仓、六板退出，完整闭环+720.45元",
+    "evidence_boundary": "板位为本人回顾口径，成交见交割",
+    "source_paths": [
+      "2026-10-08_2026-10-16/index.html#profit-loss"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "九阳股份抱团判断",
+    "period": "2026-10-19至10-23",
+    "lesson": "抱团判断失误后延长持有，是最需改进处",
+    "evidence_boundary": "本人归因，未独立核盘口",
+    "source_paths": [
+      "2026-10-19_2026-10-23/index.html#scope"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "万丰奥威弱切换",
+    "period": "2026-10-19至10-21",
+    "lesson": "切换前要写清催化、持续性与失效条件，低位不替代失效判断",
+    "evidence_boundary": "部分为口述，误操作未确认",
+    "source_paths": [
+      "2026-10-19_2026-10-23/index.html#ticket-review"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "吉大正元龙头溢价≠题材完整",
+    "period": "2026-10-20至10-21",
+    "lesson": "唯一性与前排强度提供退出窗口，不足以支撑继续格局",
+    "evidence_boundary": "本人复盘，非模式统计",
+    "source_paths": [
+      "2026-10-19_2026-10-23/index.html#ticket-review"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "闽发铝业五板回封排单未成交",
+    "period": "2026-11-02",
+    "lesson": "看对日子却等回封才排；大单回封即是执行点，不等封死",
+    "evidence_boundary": "排单未成交，非补记买入",
+    "source_paths": [
+      "2026-11-02_2026-11-06/index.html#leader-four"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "上海沪工补涨阶段≠补涨龙",
+    "period": "2026-11-02",
+    "lesson": "补涨龙只做三板地位确认，四板才接是错位",
+    "evidence_boundary": "仓位轻限制风险但不等同做对",
+    "source_paths": [
+      "2026-11-02_2026-11-06/index.html#weekly-verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "文投控股同身位PK提前押注",
+    "period": "2026-11-04",
+    "lesson": "PK未决不抢先手；低位能否卡高位要等板上确认",
+    "evidence_boundary": "轻仓不改变错误定性",
+    "source_paths": [
+      "2026-11-02_2026-11-06/index.html#weekly-verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "大业股份监管反核反复做",
+    "period": "2026-10至11",
+    "lesson": "监管反核只做首日首次上板，次日退出，不反复博反弹",
+    "evidence_boundary": "函件类型与日期未逐项核",
+    "source_paths": [
+      "2026-11-02_2026-11-06/index.html#weekly-verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "津药药业板上换手",
+    "period": "2026-04-01（历史对照）",
+    "lesson": "下方抛压≤封单1/10可暂不退出，属持仓观察不是买点",
+    "evidence_boundary": "历史盘口对照，非本周成交",
+    "source_paths": [
+      "2026-11-02_2026-11-06/data/jinyao-board-turnover.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "华东重机弱天时左侧重仓",
+    "period": "2026-11-16至11-17",
+    "lesson": "弱天时左侧近满仓，买前龙头信号不抵消环境与仓位问题",
+    "evidence_boundary": "本人确认，账户结果见周报",
+    "source_paths": [
+      "2026-11-16_2026-11-20/index.html#preflight",
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "华东重机反包参与",
+    "period": "2026-11-24",
+    "lesson": "反包次日竞价与承接参与，与上周左侧重仓是不同节点",
+    "evidence_boundary": "三笔买价相对昨收约+3.56%/+5.41%/+3.32%，非水下",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json",
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "克来机电单票93.66%",
+    "period": "2026-11-26至11-27",
+    "lesson": "分几笔加仓掩盖最终单票过度集中；浮盈不反证合理",
+    "evidence_boundary": "首笔22.66%到期末93.66%，口径为市值占权益",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "长华集团计划外随手单",
+    "period": "2026-11-26",
+    "lesson": "亏得少也是错，计划外交易不因盈利豁免",
+    "evidence_boundary": "本人确认",
+    "source_paths": [
+      "2026-11-23_2026-11-27/data/core-lessons.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "证通电子单票97.56%与6进7失败",
+    "period": "2026-12-02至12-03",
+    "lesson": "龙头身份不能替代买点；单票近满仓后6进7失败",
+    "evidence_boundary": "逐笔未补齐；仓位为净增后口径",
+    "source_paths": [
+      "2026-11-30_2026-12-04/index.html#preflight"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "中嘉博创计划外与次日退出",
+    "period": "2026-12-02至12-03",
+    "lesson": "计划外买入次日冲高退出较好，但不抵销买入缺乏计划",
+    "evidence_boundary": "代码与成交待账户确认",
+    "source_paths": [
+      "2026-11-30_2026-12-04/data/reflection-intake-2026-12-03.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "常山北明首次开板放量",
+    "period": "2026-12-03",
+    "lesson": "龙头首次放量开板定义板块大分歧；非龙头核心冲高优先减",
+    "evidence_boundary": "日K与口述，分时细节待核",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "顺灏股份次日反包",
+    "period": "2026-12-02",
+    "lesson": "断板后次日反包是观察样本，延续性须当日重核",
+    "evidence_boundary": "人气门槛不等于买点",
+    "source_paths": [
+      "2026-11-30_2026-12-04/theme-rhythm.html#core-lessons"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "北纬科技反包",
+    "period": "2026-11-18",
+    "lesson": "强天时反包与弱天时重仓是两件事，结果相反不否定止损",
+    "evidence_boundary": "本人确认买前有龙头判断，风险在环境与仓位",
+    "source_paths": [
+      "mode-audit/conclusions.json"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "汉森制药运气盈利",
+    "period": "2026-08至09",
+    "lesson": "盈利未证明理解补涨与唯一性，不能强化错误信心",
+    "evidence_boundary": "本人复盘定性",
+    "source_paths": [
+      "monthly-quarterly-trading-review/2026-q3/index.html#verdict"
+    ],
+    "repo": "weekly-monthly-quarterly-yearly-trading-review"
+  },
+  {
+    "case": "水发燃气未及时割肉跌停 + 汉缆股份草率割肉卖飞",
+    "period": "2026-03-05",
+    "lesson": "天然气强分歧走弱时有回流逃生窗未割肉致跌停扩大亏损；同时对电网最强主线封板超预期的汉缆股份草率止损踏空。体现“按板块强度去弱留强、弱票果断止损、强主线核心不乱割”的早期反思。",
+    "evidence_boundary": "[真实交易 / real_trade] 来自 operation-emotion-data.js 2026-03-05 个人复盘记录，含具体操作定性，未披露成交价与仓位。",
+    "source_paths": [
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "鼎信通讯/节能风电未设止盈条件单利润回吐 + 兆新股份硬扛",
+    "period": "2026-03-19",
+    "lesson": "电网错选跟风鼎信通讯（被华电能源卡位），冲高5%-9%不封板未设条件单导致日内收益从3%-4%缩水至1%；化工光伏走弱硬扛且忽视下午大盘联动下杀。催生条件单必设、买龙不买跟风与紧盯大盘原则。",
+    "evidence_boundary": "[真实交易 / real_trade] 原文“三、今日操作复盘”与 operation-emotion-data.js 交叉证实，记录当日盈亏幅度，无逐笔交割单。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "断板反包旧战法单周累亏10%（当日暴亏2000元）被迫模式切换",
+    "period": "2026-03-20",
+    "lesson": "弱势环境中沿用断板反包旧法叠加卖飞强势股、硬扛弱势股造成显著回撤，倒逼暂停旧法转向早盘30分钟高审美一进二打板（属早期阶段性模式探索）。",
+    "evidence_boundary": "[真实交易 / real_trade] 原文明确记录当日亏损2000元与当周该战法累亏10%，未具名卖飞与硬扛个股代码。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年3月20日）——板块+标的+情绪+操作全梳理.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "东方新能卖飞大肉 + 银新能源/十大盛华模式外半路吃面",
+    "period": "2026-03-23",
+    "lesson": "一进二次日高开符合预期却因小幅下杀慌卖东方新能（未给观察窗）；违背当时纪律半路点火且10点前未封板导致日亏-1%。促成3-4月“早盘板上确认、给强票观察窗、冲高减半留半”的阶段性纪律。",
+    "evidence_boundary": "[真实交易 / real_trade] 原文第四章实盘记录（当日-1%）；“银新能源/十大盛华”系语音转写错字，疑似立新能源/石大胜华，待核。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年3月23日）——板块+标的+情绪+操作全梳理.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "首开股份竞价露怯未撤单 + 华电辽能总龙三剧本预案",
+    "period": "2026-03-23 ~ 2026-03-24",
+    "lesson": "3/23盘前排单首开股份，3/24在9:19-9:20竞价撤单露怯时未及时撤单炸板吃面，叠加模式外杂毛分散精力错失拓日新能/奥瑞德；同时3/24围绕总龙华电辽能推演“小红K/反包/跌停清仓”三套锚定预案。",
+    "evidence_boundary": "[真实交易 / real_trade + 当日预案 / daily_plan] 首开股份为3/23预案→3/24实盘吃面闭环；华电辽能三剧本属3/24针对3/25的纯盘前预案。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年3月23日）——板块+标的+情绪+操作全梳理.html",
+      "pages/A股超短全复盘（2026年3月24日）——板块+标的+情绪+操作全梳理.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "顺发恒能退潮一进二吃天地板 + 光电股份午后板炸板",
+    "period": "2026-04-01",
+    "lesson": "在刚退潮的电力板块硬做顺发恒能一进二惨吃天地板，10点后打光电股份炸板，且不及预期票未及时撤离导致暴亏。当时由此悟出“退潮期打板胜率低、等前龙头企稳出连续小阳”“一进二做回流不做高潮/退潮”并写下早期0%~-1%跑路经验（属dated historical，非全局现行固定数值）。",
+    "evidence_boundary": "[真实交易 / real_trade] 4/1 原文第六章与 operation-emotion-data.js 双重证实为真实亏损反思，未披露具体亏损金额。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月1日）——章盟主视角·无遗漏完整版.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "两面针退而求其次被北大医药卡位 + 美诺华/神宇/国晟盘中追高大亏",
+    "period": "2026-04-02 ~ 2026-04-03",
+    "lesson": "4/2弱市未等最强确认买次强两面针被北大医药卡位；4/3早盘止盈做对后盘中违规半路接力调整期龙头大亏。促成早期“早盘连板+盘中不伸手+尾盘低吸核心”的节奏约束。",
+    "evidence_boundary": "[真实交易 / real_trade] 4/2与4/3第六章实盘记录（注：4/2第十四节提及3/27布局美诺华/双鹭获利15%+位于AI扩写段，存疑未采信）。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月2日）——章盟主视角·无遗漏完整版.html",
+      "pages/A股超短全复盘（2026年4月3日）——章盟主视角·完整版（无遗漏）.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "普涨日7板重仓加仓津药药业大面 + 看懂粤传媒/通鼎未执行",
+    "period": "2026-04-08",
+    "lesson": "放量普涨日违背“逆势避险抱团只卖不买”原则，在7板高位重仓加仓津药药业吃大面，万邦德亦未及时兑现；同时看懂主线前排粤传媒/通鼎互联却知行不一未出手。苏利股份跌停果断止损为正向对照。",
+    "evidence_boundary": "[真实交易 / real_trade + 事后机会 / post_hoc_opportunity] 补读4/8原HTML第355行确认：津药/万邦德/苏利为实盘，粤传媒/通鼎互联为看懂未做的踏空反思。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月8日）——章盟主视角·完整版.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "华电辽能/豫能控股监管到期失效后“龙回头”观察",
+    "period": "2026-04-14",
+    "lesson": "重点监控期严禁高位追接，但监管到期失效后老龙出现“龙回头”观察窗口；当日因未提前规划监管解禁节点而错失（注：后期11月已纠偏“绝不按固定天数自动认定监管解除”，须逐公告核验）。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 4/14 盘面观察与反思，未构成实盘成交。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月14日）——章盟主视角·完整版.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "维科技术未挂条件单利润回吐 + 北辰实业/海特高新踩中竞价骗炮",
+    "period": "2026-04-15 ~ 2026-04-16",
+    "lesson": "4/15强板维科技术未挂条件单回吐利润，迷信竞价图形左侧买入北辰实业等小题材跟风吃亏；4/16延续处理跟风瑞康医药/北辰实业离场偏慢，而重仓独立逻辑大晟达做对。促成区分“独立逻辑票”与“板块情绪票”、不单凭竞价图形买票。",
+    "evidence_boundary": "[真实交易 / real_trade · 含双版冲突警示] 4/15与4/16顶卡、operation-emotion-data.js完全连续；但4/16原HTML正文第四章却写美利云/金海通/神剑股份等另一套标的，疑似错拼，须以顶卡与4/15连续链为准并待作者终核。",
+    "source_paths": [
+      "pages/A股超短全复盘（2026年4月15日）——章盟主视角·完整版.html",
+      "pages/A股超短全复盘（2026年4月16日）——章盟主视角·完整版.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "沃格光电模式错配半路低吸 + 武汉凡谷/顺灏股份冗余开仓压缩收益",
+    "period": "2026-04-21 ~ 2026-04-23",
+    "lesson": "4/21把趋势断板反包票沃格光电当连板股半路低吸亏损，神剑下杀察觉砸盘未做T，满仓无机动仓致中衡设计排单滞后；4/23持有核心神剑/金螳螂情况下冗余开仓次强武汉凡谷/顺灏吃面5%，将当日收益从2%压至0.83%。确立模式隔离与禁冗余开仓。",
+    "evidence_boundary": "[真实交易 / real_trade] 4/21与4/23原页及 operation-emotion-data.js 交叉证实，含明确回撤5%与净收益0.83%数据（注：4/21顶卡“圣龙股份”疑似“圣阳股份”笔误）。",
+    "source_paths": [
+      "pages/章盟主式超短复盘（2026.4.21 完整版·含异动+龙虎榜+全细节）.html",
+      "pages/章盟主｜4月23日超短全景复盘.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "总龙负反馈传导期逆势低吸 + 生活压力共振心态崩盘",
+    "period": "2026-04-24 ~ 2026-04-28",
+    "lesson": "4/24明知总龙核按钮杀跌仍逆势介入同概念且无视竞昨比超50%信号；4/28生活/家庭/交易多重压力叠加一季报尾声，心态失衡出现重仓踩坑。促成最高标极端负反馈当日规避同概念、身心高压时强制空仓休整。",
+    "evidence_boundary": "[真实交易 / real_trade] 仅存于 operation-emotion-data.js（4/24与4/28无对应pages单日HTML），无具体单票亏损明细。",
+    "source_paths": [
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "宝光股份早盘逃顶与中国长城合规上板 vs 华电能源尾盘乱吸与万邦德硬扛",
+    "period": "2026-05-08",
+    "lesson": "同一交易日正反对比鲜明：遵守纪律早盘止盈宝光、板上确认中国长城均顺畅；但情绪化尾盘低吸高位杂毛华电能源吃大面、高位破位万邦德幻想走妖硬扛扩大亏损。",
+    "evidence_boundary": "[真实交易 / real_trade] 5/8 原文第四章与 operation-emotion-data.js 双重证实，未披露单票精确盈亏。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.8 周五）.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "5/12盘后大唐电信卖出与太极实业/花王股份/众合科技次日买入预案",
+    "period": "2026-05-12 ~ 2026-05-13",
+    "lesson": "持有跟风大唐电信次日完全锚定真龙大唐发电决策去留；针对无连板行情制定“重仓核心太极实业+轻仓试错花王+趋势ETF替代”的阶段性分层预案。",
+    "evidence_boundary": "[真实交易 / real_trade（大唐电信持仓）+ 当日预案 / daily_plan（5/13三票买计划）] 大唐电信明示必处理持仓，三票买计划无5/13成交记录；另 operation-emotion-data.js 5/12与5/13文本完全重复。",
+    "source_paths": [
+      "pages/明日（5.13）个股实战预案及全景复盘.html",
+      "operation-emotion-data.js"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "华电辽能弃龙买跟风止损 + 大唐发电真龙卖飞 + 达实智能T字板下低吸",
+    "period": "2026-05-18 ~ 2026-05-20",
+    "lesson": "5/18弃真龙大唐发电买跟风华电辽能亏-5%（但盘中主动止损未等跌停）；5/19未区分“三天小题材滨化股份”与“真龙大唐发电”导致滨化走晚、大唐卖飞；5/20用龙头五维定龙达实智能，T字分歧板下低吸重仓成功（川润股份委托慢转被动板上接）。",
+    "evidence_boundary": "[真实交易 / real_trade · 5/20含双版差异] 5/18页面未入site-data.json；5/20无空格完整版定性满分，带空格简版客观记录川润委托失误，编书采两版合核。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.18 周一）+ 5.19个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.05.19 周二）+ 5.20 个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.5.20 周三）+ 5.21个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.5.20 周三）+ 5.21 个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "5/21冰点主观接飞刀大亏7%+ 催生量化计算器 → 5/22达实智能废单+模型拿板",
+    "period": "2026-05-21 ~ 2026-05-22",
+    "lesson": "5/21无量化止盈止损且零轴卖出后反手接飞刀单日暴亏7%+，直接催生“开盘下杀止损模型”与“首次冲高回落止盈模型”；5/22实战检验——达实智能-2%低开杀至-5%时用废单稳住情绪执行3-5分钟观察，冲9%后按4%-5%保护位完整拿至涨停。",
+    "evidence_boundary": "[真实交易 / real_trade] 载于5/22页面第五章（5/21无独立页，未披露5/21大亏标的名；5/22明确为达实智能实盘）。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.22 周五）+5.25个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "默认5天旧条件单误触发 + 错买电力后排 + 亏损加单 → 次日弱票急卖但克制空仓",
+    "period": "2026-05-28 ~ 2026-05-29",
+    "lesson": "5/28旧条件单在惯性下杀时误触发、买电力第五六强后排、亏损后加单赌回流三重连错，直接确立“条件单当天有效+盘前盘后双清理”与“亏损停手”；5/29虽仍早盘情绪急卖弱票，但提炼“弱票三步法”并做到卖后无性价比坚决空仓。",
+    "evidence_boundary": "[真实交易 / real_trade] 5/28与5/29原文第四章实盘反思，未具名具体电力后排/弱票名称。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.5.28 周四）+5.29个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.5.29 周五｜6.1 个股板块预案）.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "粤电力A无条件单-8%深水割肉 + 中京电子幻想次强穿越",
+    "period": "2026-06-01 ~ 2026-06-04",
+    "lesson": "粤电力A四板2成试错并尾盘再吸，低开-1.53%未设条件单拖至-8%割肉；中京电子非板块第一却下杀补仓、反抽未设移动止盈反亏。强化第一名原则与模型位机械止损。",
+    "evidence_boundary": "[真实交易 / real_trade] 6/1-6/4各页明确记录仓位（2成/10%）与亏损幅度（-8%/-6%）。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.1 周一｜6.2 个股板块预案）.html",
+      "pages/章盟主式超短全景复盘（2026.6.2 周二）+ 6.3个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.3 周三）+ 6.4个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.4 周四）+ 6.5个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "大有能源全程战役（60%→100%顶烂板吃肉 → 未减半+撤单慢回吐）",
+    "period": "2026-06-03 ~ 2026-06-09",
+    "lesson": "6月核心全流程实盘样本：见6000万资金加单重仓确认、6/5止损后回封买回验证“确定性>左侧聪明”、6/8满仓顶烂板赚8%-9%形成当时的“前V低点防守+不为做T丢先手权”；6/9高位未减半且撤单慢致利润回吐，衍生出6月阶段的“躺两板减半/吃鱼身”经验（注：具体板数减半属dated historical，非全局固定板数铁律）。",
+    "evidence_boundary": "[真实交易 / real_trade] 6/3-6/9连续五日原文详述仓位（60%→100%）与盈亏过程；注意6/10-6/12第十五章串稿污染不可混用。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.3 周三）+ 6.4个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.4 周四）+ 6.5个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.5 周五）+ 6.8个股板块预案 - AI文档全量版.html",
+      "pages/章盟主式超短全景复盘（2026.6.8 周一）+ 6.9个股板块预案 - AI全量版.html",
+      "pages/章盟主式超短全景复盘（2026.6.9 周二）+ 6.10个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "天娱数科与中化国际未撤残留条件单被动重仓（65%遇炸板）",
+    "period": "2026-06-10 ~ 2026-06-15",
+    "lesson": "6/10忘撤条件单意外买入天娱数科（次日用-5%条件单成功躲跌停）；6/12再犯未撤条件单致65%仓位被动重仓中化国际遇尾盘炸板，6/15借大盘普反纠错止损。以两次事故彻底锁死“开盘前必核清理条件单”与“连板弱生态禁非计划重仓”。",
+    "evidence_boundary": "[真实交易 / real_trade] 原文第四章实盘记录（含65%仓位与-5%止损事实）；须忽略6/10-12第十五章误沿用6/9的串稿。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.10 周三）+ 6.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.11 周四）+ 6.12 个股板块预案 - AI全量版.html",
+      "pages/章盟主式超短全景复盘（2026.6.12 周五）+ 6.15 个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.15 周一）+ 6.16个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "诺德股份85%重仓未确认反包并卖飞均线强承接三票",
+    "period": "2026-06-17 ~ 2026-06-18",
+    "lesson": "早盘卖飞金安国纪/康强/光华等均线上强承接持仓，85%重仓切换未上板确认的反包十字星诺德股份，日内仅微赚约100元。促使确立“龙头接力与断板强趋势彻底隔离，严禁早盘龙头买、盘后趋势安慰”。",
+    "evidence_boundary": "[真实交易 / real_trade] 6/17-6/18原文明示满仓三票、85%切诺德及微利约100元。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.17 周三）+ 6.18个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.6.18 周四）+ 6.22个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "科创半导体/芯片设计ETF三高日未砸无条件单由赚转亏7%+",
+    "period": "2026-06-30 ~ 2026-07-02",
+    "lesson": "6/30 67%仓位布局趋势ETF赚1.5%；7/1遇三高日冲高5%且防守板块高潮却未砸盘、未挂条件单，利润回吐转亏；7/2跑慢亏7%+。成为6-7月趋势ETF阶段的血泪反例，催生“三高注意兑现、防守高潮减进攻、持仓必设条件单”的教训（注：相关ETF具体做T刻度属dated historical，现行50/30/15/5主做清单不含ETF）。",
+    "evidence_boundary": "[真实交易 / real_trade] 6/30-7/2原文第四章明示67%仓位、冲5%未走与亏7%+；须剔除7/2第十五章与site-data.json中误沿用7/1的串稿。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.6.30 周二）+ 7.1个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.1 周三）+ 7.2个股板块预案 - AI全量文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.2 周四）+ 7.3个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "广发机器人ETF阴跌摊平亏2% + 159516/588170午后逆势摊平至8-9成大反例",
+    "period": "2026-07-06 ~ 2026-07-10",
+    "lesson": "7/6机器人ETF在无板块回流时阴跌补仓至61.08%亏2%（7/7凭拐点条件单清仓避大跌）；7/8-7/9半导体ETF由2成反核推至80%赚4%+并一度提出“越冰越加”旧法，但7/10早盘高抛后午后遭商业航天虹吸跌穿-3%，反用金字塔逆势摊平至8-9成吃大亏。直接废止越冰越加，沉淀“弱承接绝不摊成本（五类再犯第2条）”硬纪律。",
+    "evidence_boundary": "[真实交易 / real_trade] 7/6-7/10各页第四章详细实盘仓位与动作记录（61.08%、2成→80%→8-9成）；须剔除7/6-7/9 site-data.json跨日串稿。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.7.6 周一）+ 7.7个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.7 周二）+ 7.8个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.8 周三）+ 7.9个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.9 周四）+ 7.10 个股板块预案-AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.10 周五）+ 7.13个股板块预案-AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "哈药股份先手排慢错失加仓 → 5板重仓 → 炸板低位一次全砍利润回吐至0.59%",
+    "period": "2026-07-15 ~ 2026-07-17",
+    "lesson": "7/15板块多一字且烂板高开未及时拿够仓致2成先手未加上；7/16 5板才上重仓；7/17高位炸板在低位一口气全砍仅剩0.59%浮盈。催生7月阶段“高位炸板金字塔分批减仓、禁低位一次砍”的操作反思（注：8%/7%、4%/3%属阶段性经验刻度）。",
+    "evidence_boundary": "[真实交易 / real_trade] 7/15、7/16、7/17+20合并页第四章明示2成先手、排慢与0.59%浮盈；注意7/17+20合并页缺7/17三表且第十五章串稿沿用7/16。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.7.15 周三）+ 7.16个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.16 周四）+ 7.17 个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.7.17 周五 + 2026.7.20 周一）+ 7.21个股板块预案 - AI文档（正式版）.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "德明利开板反核漏看 + 一鸣食品/恒尚节能能力圈外对照",
+    "period": "2026-07-03 ~ 2026-08-13",
+    "lesson": "7/22复盘追悔盯盘不专注漏掉7/21空头龙德明利开板反核信号；同时将恒尚节能、一鸣食品（13天9板）、京投发展界定为小市值控盘或无题材独立抱团，明确“只观察不纳入主模式”，守住能力圈边界。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 明确非实盘，属盘面观察与能力圈划界样本（注：7/21无独立复盘页）。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.7.3 周五）+ 7.6个股板块预案 - AI文档（全量版）.html",
+      "pages/章盟主式超短全景复盘（2026.7.22 周三）+ 7.23个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.12 周三）+ 8.13个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.13 周四）+ 8.14个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "风范股份缩量跌停未盲割反包 + 百花医药7板监管放量板上兑现 + 科技弱修复追高失误",
+    "period": "2026-08-10 ~ 2026-08-14",
+    "lesson": "8/10风范跌停量小未出货且电网未证伪不急割，次日反包并动态挂炸板单；8/12百花医药7板放天量板上逐步兑现（属当时监管与放量结合的阶段性正向操作，非固定7板必卖铁律）；反面为8/13轻仓追高CPO弱修复通鼎互联、8/14非核心小仓奔跌停挂高价未成交。",
+    "evidence_boundary": "[真实交易 / real_trade] 8/10-8/14各页第四章实盘记录；8/14“泰安/太阳股份”系语音待核名称。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.8.10 周一）+ 8.11个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.11 周二）+ 8.12个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.12 周三）+ 8.13个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.13 周四）+ 8.14个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.8.14 周五）+ 8.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "欢瑞世纪退潮前置亏损 + 罗牛山误判小分支 + 爱仕达未守-3%亏5% + 百大集团PK胜出",
+    "period": "2026-09-04 ~ 2026-09-09",
+    "lesson": "9/4退潮前置买欢瑞且撤单慢亏损；9/7 1成试罗牛山次日平出，反思猪肉仅属农业小分支挤占百大精力；9/8打板爱仕达次日差题材弱走未守-3%线亏约5%；9/9五板PK择优百大（炸板补足量反卡亚盛）。沉淀“大主线 vs 小分支”“合格爆量回封反卡”与“PK败方不可跌停”经验。",
+    "evidence_boundary": "[真实交易 / real_trade] 9/4-9/9各页第四章与口述实盘记录，含1成仓、平出、亏约5%等口述数据，无逐笔交割明细。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.4 周五）+ 9.7个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.7 周一）+ 9.8个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.9 周三）+ 9.10个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "龙版传媒5板错失反思 + 金健米业受补涨反推趋势反包",
+    "period": "2026-09-07 ~ 2026-09-08",
+    "lesson": "因早期形态不舒服错过龙版传媒5板转强至7板，反思须将“不舒服”拆解为题材/筹码/竞价/监管四项而非凭感觉否决超预期；同时观察到亚盛一字补涨反推趋势龙金健米业反包，认识龙头不止连板一种表达。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 原文明示未参与，属踏空与盘面结构反思。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.7 周一）+ 9.8个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "国芳集团未挂条件单跌停被动割肉 + 闽东电力跌停撤单抢筹获利4.83%",
+    "period": "2026-09-14 ~ 2026-09-16",
+    "lesson": "9/14低吸国芳成功但9/15消费总龙跌停出清因未挂跌停条件单被动割肉（当日整体亏近2%），直接固化“退潮期全持仓必挂动态/跌停条件单”；同日介入5板闽东电力，9/16经历跌停7000万撤单抢筹拉红炸板回封，凭动态条件单与克制不加仓吃下6板（约+4.83%），形成高位抱团抢筹观察样本。",
+    "evidence_boundary": "[真实交易 / real_trade · 仓位口述冲突] 实盘操作确凿，但闽东仓位口述前后出现“半成/5成/8.5成”冲突且4.83%为口述估值；严禁采信9/15-16第十五章误粘的“哈药股份”串稿。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.14 周一）+ 9.15个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.15 周二）+ 9.16个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "588170/159516科技ETF盘中放量共振回踩+4%左侧买点错失",
+    "period": "2026-09-16",
+    "lesson": "上午科技产业链放量共振、ETF回踩+4%不破给出左侧先手观察点，因上班仅盯短线持仓未切换全局视角而错失（属9月阶段对趋势ETF替代观察的案例反思）。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 原文明示未买入，属事后机会复盘。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "内蒙新华监管函下三组条件单保本退出 + 南华生物走弱停买 + 哈药反核反例 + 9/29全日空仓",
+    "period": "2026-09-22 ~ 2026-09-29",
+    "lesson": "9/22半路打满内蒙新华未充分定价监管，但9/23面对监管函未恐慌割在最低点，而是等自救反抽用三组条件单分批保本离场；9/23南华生物走弱即停买不摊成本、9/24哈药退潮期无回流硬博反核（错后未加码）；9/29压制隔夜排新华传媒冲动全日空仓规避节前缩量套利。",
+    "evidence_boundary": "[真实交易 / real_trade] 9月未脱敏实盘尾声（9/29明示无持仓无盈亏）；严禁采信9/22与9/24第十五章误粘的旧版“哈药股份”串稿，且9/23南华口述换手50%+已被原页纠错为31.79%。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.22 周二）+ 9.23个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.23 周三）+ 9.24个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.9.24 周四）+ 9.28个股板块预案 - AI文档.html",
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "时代万恒与新华传媒节前/节后开板换手条件链",
+    "period": "2026-09-29 ~ 2026-10-09",
+    "lesson": "首日爆发不提前确认主线，须等第一次分化“强-弱-强”回流且摆脱无量一字完成充分换手回封（≤1成）；新华传媒明确界定为空间锚≠趋势总龙，压制无脑隔夜梭哈冲动。",
+    "evidence_boundary": "[当日预案 / daily_plan] 9/29空仓次日预案，9/30起公开页全面脱敏无实盘成交记录；且9/30口述时代万恒前两板放量与实际一字手数存在冲突。",
+    "source_paths": [
+      "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+      "pages/章盟主式超短全景复盘（2026.9.30 周三）+ 10.8个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "大业股份全放量回封坚守 + 机器人梯队分情景预案 + 上海沪工/青岛食品地利分离",
+    "period": "2026-10-21 ~ 2026-10-30",
+    "lesson": "10/21大业股份坚守“全放量回封、半放量不做”，不因口头讨论首封例外擅改预案；10/23-28对机器人二/三板按筹码释放分情景并收紧为“分化不打首封只看二封回封”；10/30剖析青岛食品单票极强但食品后排深水削弱地利，不把个股强外推为强板块。",
+    "evidence_boundary": "[当日预案 / daily_plan] 10月全部公开页已脱敏，个人成交与损益仅存本地未公开；10/26大业口述70+换手实为38%，10/27襄阳轴承4板价格口述算术有误。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.23 周五）+ 10.26个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.27 周二）+ 10.28个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.28 周三）+ 10.29个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.30 周五）+ 11.2个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "吉大正元单票顶一字脱节失败 + 百洋→海洋王→上海九百错位补涨链与低吸边界",
+    "period": "2026-10-21 ~ 2026-10-27",
+    "lesson": "10/21吉大正元证明仅靠单只中位顶一字、前后排脱节不是真回流；10/27厘清错位补涨时间链，并警示海洋王历史低吸路径仅作规律研究，单日高低价差不可冒充可实现收益。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 公开盘面反馈与历史规律研究，明确声明非实盘成交。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+      "pages/章盟主式超短全景复盘（2026.10.27 周二）+ 10.28个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "闽发铝业6板A/B/C预案 + 龙江交通/北纬科技三进四条件链",
+    "period": "2026-11-09 ~ 2026-11-20",
+    "lesson": "11/9切割光伏退潮与“东方”名字线强，设计三情景预案且次日11/10严守“不以午后七板结果倒推盘中判断”；11/10-20龙江交通与北纬科技预案落实竞价分档、二进三PK共用≤5%（注：11/22起切换半成仓试错已彻底废止）、领涨主动性三问、无板块跟随即空仓及弱市收紧至≤1成（手数不得绕过限仓）。",
+    "evidence_boundary": "[当日预案 / daily_plan] 全部明示为条件推演，不代表触发或持仓，且逐票止损价与初始比例多标待核。",
+    "source_paths": [
+      "pages/A股超短全景复盘（2026.11.9 周一）+ 11.10个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.10 周二）+ 11.11个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.12 周四）+ 11.13个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.13 周五）+ 11.16个股板块预案.html",
+      "pages/A股超短全景复盘（2026.11.20 周五）+ 11.23个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "11.16–11.20 周亏超5%触线（11/17）后仍于11/19弱天时违规新开仓",
+    "period": "2026-11-17 ~ 2026-11-19",
+    "lesson": "极端弱天时（11/19仅638涨/4532跌、68跌停）且11/17已触及旧v1整周亏损5%红线后，仍因看好个股/龙头新增仓位。直接钉死“不能以看好龙头解除周风控”“违规新增不改写已触线事实”，并成为11/29全面升级nav-hwm-v2硬门禁的直接动因。",
+    "evidence_boundary": "[真实交易 / real_trade · 门禁旧档实锤但标的脱敏] 源自11/19 HTML中data-daily-preflight-defaults的legacyV1 JSON（周交割已确认），但11/17当日无公开复盘页，具体标的与逐笔亏损已裁剪不可推测。",
+    "source_paths": [
+      "pages/A股超短全景复盘（2026.11.19 周四）+ 11.20个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "克来机电3进4→6进7全程条件预案推演与高开分档降级",
+    "period": "2026-11-23 ~ 2026-12-02",
+    "lesson": "完整呈现主升龙全周期条件约束：3进4与长华同身位PK胜负未分新增0、买不到不买落败票；4进5要求指数企稳+机器人回流+实时成交7-8亿有效回封；5进6两步确认将口述“或”纠偏为“回零轴并且站上均价线”且深水不做；6进7失败断板后12/2降级为10%水下右侧抱团候选。",
+    "evidence_boundary": "[当日预案 / daily_plan] 全程公开版明示仅为条件预案，非持仓披露；11/26原稿重仓意向与中等天时上限存在未协调缺口。",
+    "source_paths": [
+      "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+      "pages/A股每日复盘（2026.11.24 周二）.html",
+      "pages/章盟主式超短全景复盘（2026.11.25 周三）+11.26龙头预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.26 周四）+11.27龙头预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.27 周五）+11.30龙头预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "证通电子4板→6板→6进7失败降级退出与12/04不新开（新增0）",
+    "period": "2026-11-27 ~ 2026-12-03",
+    "lesson": "11/30明确最新口述“不追高、不板上接”覆盖早段设想；12/1退潮第一天放弃高位回封改等断板低吸；12/3证通6进7失败收-5.81%且公告澄清无昇腾/欧拉合作，果断从唯一龙头降级为非龙头核心，12/4预案转为若持有则反抽/走弱退出、完成后新增预算0，不激活历史备选覆盖主案。",
+    "evidence_boundary": "[当日预案 / daily_plan + 脱敏流程自省] 公开版明示不推定本人持有证通电子（12/2-12/3另有脱敏反思“计划外随手跟风”与“大分歧误用分化低吸”未具名标的），且8%-9%冲高参照基准未明。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.11.27 周五）+11.30龙头预案.html",
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.2 周三）+12.3个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "全筑股份+95.73%未达100%却停牌 + 华为/算力五日“强强弱强弱”分化分歧同轴回放",
+    "period": "2026-11-27 ~ 2026-12-03",
+    "lesson": "11/30全筑10日偏离+95.73%未触100%软件线即停牌、九阳/真视通被重点监控并引爆旧周期退潮，实证“未触100%≠安全”；11/27-12/03华为算力经强→强→分化（12/1常山/证通一字）→回流（12/2）→大分歧（12/3常山T字开板放量回封、证通/拓维断板），作为12/03“以龙头节奏观察分化/分歧切换”经验假设的原型盘面样本。",
+    "evidence_boundary": "[事后机会 / post_hoc_opportunity] 公开盘面与监管公告事实回放（含12/03 manifest.json 标注全筑停牌不记断板），非个人实盘成交；由此归纳的分化/分歧法则属经验假设，非必然市场定律。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.1 周二）+12.2个股板块预案.html",
+      "pages/章盟主式超短全景复盘（2026.12.3 周四）+12.4个股板块预案.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "董事长专题反例：亿利达/康盛与中关村/汉森制药（龙头买不到退而求其次）",
+    "period": "历史专题案例（无具体年份日期）",
+    "lesson": "液冷本该做更强康盛却买低一位亿利达致炸板小亏；创新药龙头汉森制药未排上退而求其次买中关村，后排低开杀跌造成大回撤。说明错误往往不是看错题材，而是降低了标的标准。",
+    "evidence_boundary": "[外部未审计案例 / external_unverified] 载于董事长模式研究专页及外部截图整理，未经一手交割单审计，亦非作者本人实盘。",
+    "source_paths": [
+      "pages/董事长交易模式研究-龙头接力作战图.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "董事长专题风控例：金健米业四板晋级龙头高开跳水-1%果断止损",
+    "period": "历史专题案例（无具体年份日期）",
+    "lesson": "即便是四板晋级龙头，遇高标一字闷杀和板块低开回调拖累时，卖点优先级高于观点预期，水下约-1%即果断认错离场。",
+    "evidence_boundary": "[外部未审计案例 / external_unverified] 载于董事长模式研究专页，属外部案例整理，未经一手交割单审计。",
+    "source_paths": [
+      "pages/董事长交易模式研究-龙头接力作战图.html"
+    ],
+    "repo": "daily-trading-review"
+  },
+  {
+    "case": "董事长9/16跟踪反向校验：做对闽东电力却错选中新赛克（AI安全4板跌停证伪）",
+    "period": "2026-09-16",
+    "lesson": "AI安全题材容量小、昨日涨停少、买点前置未等梯队与量能确认，4板直接跌停证伪；连实盘高手亦会在此大回撤，证伪“盲从高手”，确认一切外部信号必须经自身系统过滤。",
+    "evidence_boundary": "[外部未审计案例 / external_unverified + 事后机会 / post_hoc_opportunity] 作者本人未参与中新赛克；原文已明确标注董事长具体持仓与盈亏“未核验”。",
+    "source_paths": [
+      "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html"
+    ],
+    "repo": "daily-trading-review"
+  }
+]

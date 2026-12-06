@@ -1,0 +1,95 @@
+{
+  "edition": "2026-12-06",
+  "title": "从认知到执行：龙头交易体系",
+  "guiding_groups": 12,
+  "guiding_principles": 36,
+  "chapters": 20,
+  "base_url": "https://travelstocks.github.io/MESSI-10-Trading-Library/book/",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 105019,
+      "sha256": "54755cb9bad7b5479ea4b59d3f3fc83c181a2a90a679a6f59290d4b3b4281060"
+    },
+    {
+      "path": "complete.html",
+      "bytes": 604117,
+      "sha256": "365cc4404e7cf93dc4ad1202d969f43bdb101ba158d2f8575cbfbf21ae8d56db"
+    },
+    {
+      "path": "knowledge.html",
+      "bytes": 501730,
+      "sha256": "70dc0ab6596e63c95e9630e416d056a99d42d042e45577af4b81b3350e69a0ee"
+    },
+    {
+      "path": "sources.html",
+      "bytes": 484608,
+      "sha256": "fc664bbb7a3bc760c27c222d81624880d165f46c23bcd51dcb24212176400a4f"
+    },
+    {
+      "path": "book.css",
+      "bytes": 17575,
+      "sha256": "65da5f5921d824f915287014e322501b67b047e832d08e09fb61af5457ec582c"
+    },
+    {
+      "path": "book-extra.css",
+      "bytes": 6976,
+      "sha256": "aa3630c524822eb01cf409cda139e7fdded11983a924f824d307daa33bf2aa97"
+    },
+    {
+      "path": "book.js",
+      "bytes": 17086,
+      "sha256": "de5692d1a6856f5cd5ca401dce49431f1ca2543d22b5f4e0dbf316499b3742dc"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 283735,
+      "sha256": "c61239784fb0ae93ca26d2efd0076e5141cb7341844176ea50791f4c5d63dc42"
+    },
+    {
+      "path": "knowledge-points.json",
+      "bytes": 157042,
+      "sha256": "edb29f46e979273444c64c8a1eb4bb4c77c5da4b6bc989123dfe8ba2167e108c"
+    },
+    {
+      "path": "case-index.json",
+      "bytes": 56688,
+      "sha256": "2a8e84f522ebca5a7abfa9e7d3e426920a2b0d2bd7268453911753f2748ffb7d"
+    },
+    {
+      "path": "framework-nodes.json",
+      "bytes": 59221,
+      "sha256": "649c4c725b3e69f1c3f9bf668fa480fb8b44b4077584a5fc7dfed03cc6ec371b"
+    },
+    {
+      "path": "trading-system-book-online.pdf",
+      "bytes": 2168256,
+      "sha256": "5c4ce62e8f94422107efdd1ab13bfaf532a1bbd4d46ba6313f522868b3331dfd"
+    },
+    {
+      "path": "complete-book-online.pdf",
+      "bytes": 5626697,
+      "sha256": "7d2c5fbf17a27088962223c145b67499da59b78effa90b6e60673460142bba57"
+    },
+    {
+      "path": "knowledge-appendix-online.pdf",
+      "bytes": 4690582,
+      "sha256": "5bb2321f0fd44a7e3ff74abe9788031b4d9cb50ab1dcf133ede113d5a9919922"
+    },
+    {
+      "path": "assets/case-jinjian.png",
+      "bytes": 33398,
+      "sha256": "60a9527c51a0fb3ab01e496d68ac67e22e78a3e7da32ba77cf9938b6410660f5"
+    },
+    {
+      "path": "assets/case-jiuyang.png",
+      "bytes": 33533,
+      "sha256": "4fd9b15b07fe1dc204ec229db0433d8ccf19ab9e16b37db98563e4a579e58e3b"
+    },
+    {
+      "path": "source-versions.json",
+      "bytes": 2168,
+      "sha256": "99b3163c0c8a717ec2003caf9f6a7cfdebd3d96c7b46a34ec4a1d8291570799b"
+    }
+  ]
+}
