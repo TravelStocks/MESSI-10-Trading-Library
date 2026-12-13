@@ -28,7 +28,12 @@ test('all three full chapters are visible before the leader strategy, with one s
   assert.equal((inline.match(/<details\b/g)||[]).length, 0, 'all requested chapter content is expanded');
   assert.match(inline, /<div class="calc-details">/);
   for (const heading of ['一、战略总纲与设定参数', '二、从27岁到30岁的行动路线、反脆弱底盘与资金节点', '五、从验证仓到10万元的准入标准与七项核验清单']) assert.ok(inline.includes(heading));
-  for (const text of ['2.1', '2.2', '2.3', '5.1', '5.2', '5.3', '500万元', '50万元', '300万元', '250万', '抽本', '四项准入指标', '满一个月', '盈利最多', '盘前预案', '待填']) assert.ok(inline.includes(text), text);
+  for (const text of ['2.1', '2.2', '2.3', '5.1', '5.2', '5.3', '500万元', '50万元', '300万元', '250万', '抽本', '四项准入指标', '满一个月', '盈利最多', '盘前预案', '近 12 周收益与回撤']) assert.ok(inline.includes(text), text);
+  for (const html of [home, page]) {
+    assert.match(html, /weekly-returns\.js/);
+    assert.match(html, /id="weekly-rows"/);
+    assert.doesNotMatch(html, /W01（待填）|2, 0, -4.5, 18/);
+  }
   assert.equal((inline.match(/class="gate-item"/g)||[]).length, 7);
   assert.equal((home.match(/id="gate-pass-count"/g)||[]).length, 1);
   assert.equal((home.match(/src="\.\/life-strategy\/app.js/g)||[]).length, 1);

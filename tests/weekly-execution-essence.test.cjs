@@ -10,7 +10,11 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
  const rhythm=html.match(/<section class="weekly-rules" id="mainline-rhythm"[\s\S]*?<\/section>\n/)[0];
  const link='<a class="toc-link toc-sub" href="#mainline-rhythm">大主线的标准节奏</a>';
  assert.equal(html.split(link).length-1,2,'desktop and mobile both link to the new rhythm');
- assert.equal(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,''),baseline,'old rules, examples and history remain unchanged');
+ // The final table and calculator in admission now sync independently from the strategy page.
+ const withoutReturns=page=>page.replace(/^.*(?:href|src)="\.\/life-strategy\/weekly-returns\.(?:css|js)".*\n/gm,'')
+   .replace('app.js?v=20261213-weekly','app.js?v=20261128-inline')
+   .replace(/(<div class="step2-result"[^\n]+\n<\/div>\n)[\s\S]*?(?=<\/section>\n<!-- life-strategy-inline:end -->)/,'$1');
+ assert.equal(withoutReturns(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),withoutReturns(baseline),'old rules, examples and history remain unchanged');
  assert.equal((rhythm.match(/<li>/g)||[]).length,4);
  for(const text of ['首次放量开板','回封失败不接','不等尾盘','没有二阶段补涨龙','退潮就停止接回','龙头抱团为主，题材轮动为辅','没有参与这次启动','2026-12-07_2026-12-11/#theme-cycle']) assert.ok(rhythm.includes(text),text);
  const source=fs.readFileSync(path.join(root,'handbook/docs/2026-12-06-weekly-execution-essence.md'),'utf8');

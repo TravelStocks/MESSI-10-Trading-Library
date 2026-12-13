@@ -260,6 +260,63 @@
     syncPosition();
   }
 
+  function percent(value, signed) {
+    if (!Number.isFinite(value)) return "—";
+    return (signed && value > 0 ? "+" : "") + value.toFixed(2) + "%";
+  }
+
+  function renderWeeks(rows) {
+    const section = document.getElementById("weekly-returns");
+    const last = rows.at(-1);
+    const labels = Array.from(section.querySelectorAll("thead th"), th => th.textContent);
+    const fragment = document.createDocumentFragment();
+    for (const row of rows.slice().reverse()) {
+      const tr = document.createElement("tr");
+      const date = document.createElement("th");
+      date.scope = "row";
+      date.textContent = row.start.slice(5).replace("-", ".") + " – " + row.end.slice(5).replace("-", ".");
+      const basis = document.createElement("small");
+      basis.textContent = row.basis;
+      date.append(basis);
+      tr.append(date);
+      const values = [
+        percent(row.rate, true), row.nav?.toFixed(4) ?? "—", percent(row.mean, true),
+        percent(row.compound, true), percent(row.drawdown), row.w?.cycleStatus || "未标注"
+      ];
+      values.forEach((value, i) => {
+        const cell = tr.insertCell();
+        cell.dataset.label = labels[i + 1];
+        cell.textContent = value;
+        if (i < 5) cell.className = "num";
+      });
+      const check = tr.insertCell();
+      check.dataset.label = labels.at(-1);
+      if (row.url) {
+        const link = document.createElement("a");
+        link.href = row.url;
+        link.textContent = row.w.discipline || "核对周报";
+        link.setAttribute("aria-label", row.start + " " + link.textContent);
+        check.append(link);
+      } else {
+        check.textContent = "缺报";
+      }
+      fragment.append(tr);
+    }
+    document.getElementById("weekly-rows").replaceChildren(fragment);
+    document.getElementById("weekly-last").textContent = percent(last.rate, true);
+    document.getElementById("weekly-mean").textContent = percent(last.mean, true);
+    document.getElementById("weekly-compound").textContent = percent(last.compound, true);
+    document.getElementById("weekly-drawdown").textContent = percent(last.drawdown);
+    section.querySelector(".weekly-stats").hidden = false;
+    section.querySelector(".table-wrap").hidden = false;
+    const notes = [rows[0].start + " 至 " + last.end];
+    if (rows.some(r => /估/.test(r.basis))) notes.push("含估算数据");
+    if (rows.some(r => /费用前/.test(r.basis))) notes.push("部分周未扣费");
+    if (last.mean == null) notes.push("连续有效数据不足 12 周");
+    if (last.nav == null) notes.push("历史数据不全，净值与回撤待核");
+    return notes.join(" · ");
+  }
+
   function initDualTrackCalculator() {
     var input = document.getElementById("calc-returns-input");
     var btn = document.getElementById("calc-run-btn");
@@ -269,6 +326,14 @@
     var countEl = document.getElementById("calc-count-out");
 
     if (!input || !btn) return;
+
+    const refresh = document.getElementById("weekly-refresh");
+    const status = document.getElementById("weekly-status");
+    const restore = document.getElementById("calc-restore");
+    const source = document.getElementById("calc-source");
+    let savedRates = null;
+    let manual = false;
+    let lastStatus = "";
 
     function clearOutput(errMsg) {
       if (countEl) countEl.textContent = "—";
@@ -319,6 +384,10 @@
         nums.push(num);
       });
 
+      if (!tokens.length) {
+        clearOutput("请输入周收益率。");
+        return;
+      }
       if (invalidTokens.length > 0) {
         clearOutput("输入包含非法数值（" + invalidTokens.join("、") + "），已中止计算并清空结果，请仅填写合法百分比数字。");
         return;
@@ -334,24 +403,57 @@
         errEl.hidden = true;
       }
 
-      var sum = 0;
-      var prod = 1;
-      nums.forEach(function (pct) {
-        sum += pct;
-        prod *= (1 + pct / 100);
-      });
-      var mean = sum / nums.length;
-      var comp = (prod - 1) * 100;
+      showResult(!manual && savedRates ? savedRates : nums);
+    }
+
+    function showResult(nums) {
+      const mean = WeeklyReturns.mean(nums);
+      const comp = WeeklyReturns.compound(nums);
       if (!Number.isFinite(mean) || !Number.isFinite(comp)) {
         clearOutput("数值超出可计算范围，请核对周收益率。");
         return;
       }
 
       if (countEl) countEl.textContent = nums.length + " 周";
-      if (meanEl) meanEl.textContent = (mean >= 0 ? "+" : "") + mean.toFixed(2) + "%";
-      if (compEl) compEl.textContent = (comp >= 0 ? "+" : "") + comp.toFixed(2) + "%";
+      if (meanEl) meanEl.textContent = percent(mean, true);
+      if (compEl) compEl.textContent = percent(comp, true);
     }
 
+    function useArchive() {
+      manual = false;
+      clearOutput();
+      restore.disabled = true;
+      input.value = savedRates ? savedRates.map(n => Number(n.toFixed(6))).join(", ") : "";
+      source.textContent = savedRates ? "周报同步 · 从早到晚（%），按原始精度计算" : "周报数据不足，可手动试算";
+      if (savedRates) showResult(savedRates);
+    }
+
+    async function sync() {
+      refresh.disabled = true;
+      status.textContent = "正在读取周交割复盘…";
+      try {
+        const rows = await WeeklyReturns.load();
+        lastStatus = renderWeeks(rows);
+        status.textContent = lastStatus;
+        savedRates = rows.at(-1).mean == null ? null : rows.map(row => row.rate);
+        if (!manual) useArchive();
+        else restore.disabled = !savedRates;
+      } catch {
+        status.textContent = lastStatus ? "刷新失败，保留上次结果：" + lastStatus : "暂时无法读取周报，请刷新重试或查看周交割复盘。";
+        if (!lastStatus && !manual) source.textContent = "周报未载入，可手动试算";
+      } finally {
+        refresh.disabled = false;
+      }
+    }
+
+    refresh.addEventListener("click", sync);
+    restore.addEventListener("click", useArchive);
+    input.addEventListener("input", function () {
+      manual = true;
+      restore.disabled = !savedRates;
+      source.textContent = "手动试算 · 不影响上方周报";
+      clearOutput();
+    });
     btn.addEventListener("click", runCalc);
     input.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
@@ -359,7 +461,7 @@
         runCalc();
       }
     });
-    runCalc();
+    sync();
   }
 
   document.addEventListener("DOMContentLoaded", function () {

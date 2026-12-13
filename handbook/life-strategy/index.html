@@ -6,6 +6,7 @@
   <title>30岁人生交易战略与执行手册 ｜ MESSI-10 交易系统</title>
   <meta name="description" content="2026年11月修订完整版：10万元5+5分步零杠杆本金封顶、证据驱动准入核验、15%账户与退潮回撤红线及四年全周期路线。">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./weekly-returns.css">
 <script defer src="../../archive-context.js"></script></head>
 <body>
   <a class="skip-link" href="#main-content">跳到正文</a>
@@ -582,78 +583,54 @@
           <div class="step2-result" id="step2-result">第二笔复核进度：0 / 3；未齐前保持首笔 5 万元规模，绝不强行补仓。</div>
         </div>
 
-        <p>
-          <strong>12周算术均值与真实复利双轨记录方式：</strong>每周填入真实账户周收益率，一方面算近 12周算术均值，另一方面另算
-          <code>12周累计复利收益 ＝ 各周 (1 ＋ 周收益率) 的连乘积 － 1</code>。两项放在一起对照，辨别高均值是否真正转化为账户净值增长（防止大起大落造成的波动率损耗）。
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>周次/日期</th>
-                <th>周期状态</th>
-                <th>周末单位净值</th>
-                <th>当周收益率</th>
-                <th>近12周算术均值</th>
-                <th>12周累计复利</th>
-                <th>距历史高点回撤</th>
-                <th>纪律核查</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th>W01（待填）</th>
-                <td>待填（主升/混沌/退潮）</td>
-                <td class="num">待填（如 1.0000）</td>
-                <td class="num">待填（r₁%）</td>
-                <td class="num">满12周起算</td>
-                <td class="num">满12周起算</td>
-                <td class="num">1 − 当前 ÷ 历史最高</td>
-                <td>对应盘前预案</td>
-              </tr>
-              <tr>
-                <th>W02（待填）</th>
-                <td>待填（空仓周填退潮空仓）</td>
-                <td class="num">待填</td>
-                <td class="num">空仓填 0.00%</td>
-                <td class="num">满12周起算</td>
-                <td class="num">满12周起算</td>
-                <td class="num">跨月连续追踪</td>
-                <td>记录模式外笔数</td>
-              </tr>
-              <tr>
-                <th>W03—W12（待填）</th>
-                <td>逐周连续登记</td>
-                <td class="num">扣费/剔出入金</td>
-                <td class="num">r₃% … r₁₂%</td>
-                <td class="num">参考目标 ≥ 6.0%</td>
-                <td class="num">连乘积 − 1</td>
-                <td class="num">红线 ≤ 15%</td>
-                <td>核查触线动作</td>
-              </tr>
-            </tbody>
-          </table>
+        <div id="weekly-returns">
+          <div class="weekly-heading">
+            <h3>近 12 周收益与回撤</h3>
+            <a id="weekly-source" href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/weekly-trading-review/">周交割复盘</a>
+            <button type="button" class="btn-quiet" id="weekly-refresh" disabled>刷新数据</button>
+          </div>
+          <p class="caption-note" id="weekly-status" role="status">正在读取周交割复盘…</p>
+          <div class="weekly-stats" hidden>
+            <div>最新周收益<strong id="weekly-last">—</strong></div>
+            <div>12 周算术均值<strong id="weekly-mean">—</strong></div>
+            <div>12 周累计复利<strong id="weekly-compound">—</strong></div>
+            <div>距周末高点回撤<strong id="weekly-drawdown">—</strong></div>
+          </div>
+          <div class="table-wrap" hidden>
+            <table aria-label="周交割收益与滚动指标">
+              <thead>
+                <tr>
+                  <th scope="col">交易周</th>
+                  <th scope="col">当周收益率</th>
+                  <th scope="col">周末单位净值</th>
+                  <th scope="col">12周算术均值</th>
+                  <th scope="col">12周累计复利</th>
+                  <th scope="col">周末回撤</th>
+                  <th scope="col">周期状态</th>
+                  <th scope="col">纪律核查</th>
+                </tr>
+              </thead>
+              <tbody id="weekly-rows"></tbody>
+            </table>
+          </div>
+          <p class="caption-note" id="weekly-method">取周报账户收益率，合并周报按交易周拆分，日收益按连乘积换算。连续满 12 周才计算均值和复利，缺报不按 0% 处理。</p>
+          <p class="caption-note">净值从 2026-05-18 起以 1.0000 为基准，按周收益连乘。回撤按该序列周末高点跨月连续追踪，含初始基准，不代表盘中回撤。周期与纪律以原周报为准。<a href="./source.html">手册原文</a></p>
         </div>
-        <p class="caption-note">
-          <strong>模板口径：</strong>上表为空白待填格式模板，并非真实交割记录；历史高点跨月连续追踪，净值未变时距历史高点回撤不得凭空归零。如需查阅原手册字面样表示例（其中两行系独立字段示意，不构成连续净值序列），请参阅只读原文页 <a href="./source.html">source.html</a>。
-        </p>
 
         <details class="calc-details">
-          <summary>展开：12周算术均值 vs 真实复利连乘积速算核对器（演示 / 自查工具）</summary>
+          <summary>12周收益核对</summary>
           <div class="calc-body">
-            <p class="caption-note" style="margin:0 0 8px;">
-              输入各周收益率百分比（空格或逗号分隔，空仓周填 0，且每项须 ≥ −100；例如演示输入：<code>2, 0, -4.5, 18, 12, -3, 0, 0, 15, 22, -4, 16</code>，非真实交割）：
-            </p>
+            <p class="caption-note" id="calc-source">等待周报数据</p>
             <div class="calc-input-row">
-              <input type="text" id="calc-returns-input" aria-label="输入各周收益率百分比" value="2, 0, -4.5, 18, 12, -3, 0, 0, 15, 22, -4, 16">
+              <input type="text" id="calc-returns-input" aria-label="按时间从早到晚输入各周收益率百分比" placeholder="各周收益率（%），用逗号分隔">
               <button type="button" class="btn-quiet" id="calc-run-btn">计算对照</button>
+              <button type="button" class="btn-quiet" id="calc-restore" disabled>恢复周报</button>
             </div>
             <p class="calc-error" id="calc-error" role="alert" hidden></p>
-            <div class="calc-output">
+            <div class="calc-output" aria-live="polite">
               <div>已录入周数<strong id="calc-count-out">—</strong></div>
               <div>周收益算术均值<strong id="calc-mean-out">—</strong></div>
-              <div>连乘真实累计复利<strong id="calc-comp-out">—</strong></div>
+              <div>累计复利<strong id="calc-comp-out">—</strong></div>
             </div>
           </div>
         </details>
@@ -789,6 +766,7 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=20261128-inline" defer></script>
+  <script src="./weekly-returns.js" defer></script>
+  <script src="./app.js?v=20261213-weekly" defer></script>
 </body>
 </html>
