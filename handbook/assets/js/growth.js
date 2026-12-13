@@ -7,6 +7,75 @@
   const stages = ['入门', '绝望之谷', '成长期', '谦逊平原'];
   const boundaries = [0, 16, 49, 76, 100];
 
+  // One entry per Monday, including gaps. A report can cover more than one week.
+  const firstMonday = Date.UTC(2026, 3, 20);
+  const day = 86400000;
+  const phases = [
+    { from: 1, label: '入门收尾', tone: 'entry', note: '最早一份周报里已有龙头框架，能复盘偏差。更早的起点无从确认。' },
+    { from: 2, tone: 'pending' },
+    { from: 3, label: '绝望之谷前段', tone: 'early', note: '能把经验写成规则，盘中仍会放弃核心、抢在确认前买入。' },
+    { from: 18, tone: 'pending' },
+    { from: 23, label: '绝望之谷中段', tone: 'middle', note: '按天时、地利、人和、交易排出顺序。能停手，切换时仍会反复。' },
+    { from: 31, label: '绝望之谷后段', tone: 'late', note: '有了盘前三问和交易清单，开始提前写条件，盘中仍会抢早或犹豫。' }
+  ];
+  const history = [
+    ['2026-04-20_2026-04-24/#reflection-section', '已有龙头框架，能指出明知负反馈仍逆势操作。'],
+    ['', '未找到这周的独立或合并周报，不作判断。', '缺报'],
+    ['2026-05-08_2026-05-16/#daily', '这周仅见 5 月 8 日的记录，能核对一次早盘退出。', '单日'],
+    ['2026-05-08_2026-05-16/#kiss', '能辨认主线，却也会放弃核心、转去后排。'],
+    ['2026-05-15_2026-05-22/#reflection2', '开始逐日区分哪些交易符合体系，哪些偏离主线。'],
+    ['2026-05-25_2026-05-29/#rules', '把条件单检查、题材内排序列进待改清单。'],
+    ['2026-06-01_2026-06-05/#weekly-reflection', '从看一只票强不强，转向比较它在题材里的地位。'],
+    ['2026-06-08_2026-06-12/#weekly-reflection', '收窄交易范围，开始区分有龙头和没有龙头的情况。'],
+    ['2026-06-15_2026-06-20/#rules', '复盘提出前一晚标出低吸位，尚不能确认盘中执行。'],
+    ['2026-06-22_2026-06-26/#second-review', '从亲身经历中分出两类熟悉机会，补上启动条件。'],
+    ['2026-06-29_2026-07-04/#weekly-reflection', '看懂趋势方向，却没在退潮时及时退出。'],
+    ['2026-07-06_2026-07-10/#weekly-reflection', '能指出买卖节奏的差别：买入时没有等到企稳。'],
+    ['2026-07-10_2026-07-18/#daily', '能看到分批加仓，还不能核实加仓时的确认信号。', '待核'],
+    ['2026-07-20_2026-07-24/#daily', '弱市选择空仓，错过反弹后又在复盘中质疑选择。'],
+    ['2026-07-24_2026-08-01/#rules', '成交显示重新参与熟悉标的，当时是否重新确认仍待核。', '待核'],
+    ['2026-07-31_2026-08-08/#rules', '能核对试错后退出，缺少当时的理由。', '待核'],
+    ['2026-08-10_2026-08-15/#rules', '能辨别高标抱团的唯一性，但在另一方向仍有追高。'],
+    ['2026-08-16_2026-08-23/#daily', '有成交记录，缺少当时的决策依据。', '待核'],
+    ['2026-08-23_2026-08-30/#daily', '有成交记录，缺少当时的决策依据。', '待核'],
+    ['2026-08-30_2026-09-06/#daily', '能确认期末没有持仓，不能倒推出清仓理由。', '待核'],
+    ['2026-09-07_2026-09-11/#rules', '日记已区分主线与分支，也承认条件单和卖点没有落实。'],
+    ['2026-09-13_2026-09-20/#daily', '有成交记录，缺少当时的决策依据。', '待核'],
+    ['2026-09-21_2026-09-30/#second-review', '合并复盘提出：仓位和持有耐心都要跟随市场环境。'],
+    ['2026-09-21_2026-09-30/#second-review', '退出后能停下来，9 月 29 日全天没有成交。'],
+    ['2026-10-08_2026-10-16/#second-review', '能回看分次参与的过程，并与下一周的退出对照。'],
+    ['2026-10-08_2026-10-16/#priority-improvement', '复盘发现补涨机会看到了，但没有提前做好次日准备。'],
+    ['2026-10-19_2026-10-23/#reflection', '把抱团误判和退出偏慢分开复盘，开始核对全局条件。'],
+    ['2026-10-26_2026-10-30/#reflection', '主动收缩不熟悉的模式，把事后机会和实际交割分开。'],
+    ['2026-11-02_2026-11-06/#weekly-verdict', '把三个错误和一次错过改写成下周盘前四问。'],
+    ['2026-11-09_2026-11-13/#second-review', '周五清仓后没再买，回头追问前一天为什么切换。'],
+    ['2026-11-16_2026-11-20/#preflight', '把风控、心态、买点与仓位列为盘前三问，配上三份交易清单。'],
+    ['2026-11-23_2026-11-27/#core-lessons', '明确认出计划外跟风，把执行质量和交易结果分开。'],
+    ['2026-11-30_2026-12-04/#execution-review', '能把同一笔偏差拆成入场太早和仓位偏重。'],
+    [initial + '/#day-8', '前一晚已写出不同条件，次日却在买和卖上两次等反。', '首次定位']
+  ];
+
+  function weekOf(date) {
+    return 1 + Math.floor((Date.parse(date) - firstMonday) / (7 * day));
+  }
+
+  function dateOf(week, offset = 0) {
+    return new Date(firstMonday + ((week - 1) * 7 + offset) * day).toISOString().slice(0, 10);
+  }
+
+  function weekRange(start, end) {
+    return '第 ' + start + (end === start ? '' : '–' + end) + ' 周';
+  }
+
+  function dateRange(start, end) {
+    const a = start === 3 ? '2026-05-08' : dateOf(start);
+    const b = dateOf(end, 4);
+    if (a === b) return '05.08';
+    const year = a.slice(0, 4) !== b.slice(0, 4);
+    const format = d => d.slice(year ? 0 : 5).replaceAll('-', '.');
+    return format(a) + ' – ' + format(b);
+  }
+
   // Keep the first assessment available even if a weekly report is reorganized.
   section.innerHTML = '<div class="growth-meta"><span>交易成长 · <span data-period>首次定位 · 近四周复盘研判</span></span>' +
     '<a data-report></a></div>' +
@@ -19,6 +88,14 @@
     '<path d="M0 6 C85 85 180 92 350 92 Q400 92 430 91 C610 85 825 55 1000 14" fill="none" stroke="#304e73" stroke-width="3" vector-effect="non-scaling-stroke"></path>' +
     '</svg><b>本周位置</b></div><ol aria-label="个人学习的四个阶段"></ol>' +
     '<figcaption>曲线示意学习反馈的变化。位置按决策记录估计，不代表账户收益或累计练习时长。</figcaption></figure>' +
+    '<div class="growth-history" aria-labelledby="growth-history-title">' +
+    '<div class="history-heading"><h3 id="growth-history-title">交割复盘 · 阶段回看</h3><strong data-asof></strong></div>' +
+    '<div class="week-strip" aria-hidden="true"></div><div class="growth-phases"></div>' +
+    '<div id="growth-weeks" hidden></div>' +
+    '<details class="growth-gaps"><summary>第 2 周缺报 · 第 18–22 周依据不足，暂不分段</summary>' +
+    '<div class="gap-weeks"></div></details>' +
+    '<p class="history-key">从 2026.04.20 起按自然周编号，一格一周。空格为缺报，斜纹为依据有限。' +
+    '第 34 周首次正式定位，此前各段由周报回看估计。</p></div>' +
     '<div class="growth-evidence"><div><h3>进步：判断开始写在交易前</h3>' +
     '<p><a href="' + archive + '2026-11-30_2026-12-04/index.html#execution-review">上周复盘</a>指出证通入场太早、仓位偏重。' +
     '<a href="' + archive + initial + '/#day-8">12 月 8 日晚</a>已写明：拓维冲高偏卖，长虹要等板块弱分歧且个股有承接。周五你判断主线退潮，' +
@@ -66,6 +143,80 @@
   }
   position(initial, 1, 43, true);
 
+  const strip = find('.week-strip');
+  const cards = find('.growth-phases');
+  const details = find('#growth-weeks');
+
+  function element(tag, text) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function addWeeks(target, start, end) {
+    for (let n = start; n <= end; n++) {
+      const [path, note, status] = history[n - 1];
+      const row = element('div');
+      const source = element(path ? 'a' : 'span', status || '周报原文');
+      if (path) {
+        source.href = archive + path;
+        source.setAttribute('aria-label', '第 ' + n + ' 周 · ' + (status || '周报原文'));
+      }
+      row.append(element('b', weekRange(n, n)), element('small', dateRange(n, n)), element('span', note), source);
+      target.append(row);
+    }
+  }
+
+  function showWeeks(button, start, end) {
+    const open = button.getAttribute('aria-expanded') === 'false';
+    for (const item of cards.children) item.setAttribute('aria-expanded', String(open && item === button));
+    details.replaceChildren();
+    details.hidden = !open;
+    if (!open) return;
+    details.append(element('strong', button.querySelector('b').textContent + ' · 逐周依据'));
+    addWeeks(details, start, end);
+  }
+
+  function drawHistory(lastRated) {
+    const expanded = cards.querySelector('[aria-expanded="true"]')?.dataset.from;
+    const focused = cards.contains(document.activeElement);
+    strip.replaceChildren();
+    cards.replaceChildren();
+    find('.gap-weeks').replaceChildren();
+    details.hidden = true;
+    find('[data-asof]').textContent = '最近定位 · 第 ' + lastRated + ' 周';
+    phases.forEach(({ from, label, tone, note }, index) => {
+      const end = (phases[index + 1]?.from || history.length + 1) - 1;
+      for (let n = from; n <= end; n++) {
+        const cell = element('i');
+        cell.dataset.tone = tone;
+        const [path, , status] = history[n - 1];
+        if (!path) cell.classList.add('no-report');
+        else if (!label || ['待核', '单日'].includes(status)) cell.classList.add('partial');
+        if (n === lastRated) cell.classList.add('last-rated');
+        strip.append(cell);
+      }
+      if (!label) return addWeeks(find('.gap-weeks'), from, end);
+      const button = element('button');
+      button.type = 'button';
+      button.dataset.from = from;
+      button.dataset.tone = tone;
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-controls', details.id);
+      if (from <= lastRated && end >= lastRated) button.setAttribute('aria-current', 'step');
+      button.append(element('b', label), element('strong', weekRange(from, end)),
+        element('small', dateRange(from, end)), element('span', note));
+      button.addEventListener('click', () => showWeeks(button, from, end));
+      cards.append(button);
+    });
+    if (expanded) {
+      const button = cards.querySelector('[data-from="' + expanded + '"]');
+      button?.click();
+      if (focused) button?.focus({ preventScroll: true });
+    }
+  }
+  drawHistory(history.length);
+
   // Import only text, emphasis and links to the weekly archive, never the source page's markup.
   function copyText(from, to, url) {
     for (const node of from.childNodes) {
@@ -81,7 +232,7 @@
     }
   }
 
-  function update(html, folder, current) {
+  function update(html, folder, current, display) {
     const template = document.createElement('template');
     template.innerHTML = html;
     const panel = template.content.querySelector('#learning-progress');
@@ -91,6 +242,15 @@
     const evidence = panel.querySelectorAll('.learning-evidence > div');
     const sources = [panel.querySelector('h2'), panel.querySelector(':scope > p'), evidence[0], evidence[1], panel.querySelector('.practice')];
     if (stage < 0 || sources.some(el => !el?.textContent.trim())) return false;
+    if (![...evidence].slice(0, 2).every(el => el.querySelector('h3') && el.querySelector('p'))) return false;
+    const title = sources[0].textContent.trim();
+    const valley = stage === 1 && title.match(/绝望之谷\s*([前中后])[段期]/)?.[1];
+    const rating = {
+      label: valley ? '绝望之谷' + valley + '段' : stages[stage],
+      tone: valley ? { 前: 'early', 中: 'middle', 后: 'late' }[valley] : ['entry', 'middle', 'growth', 'plain'][stage],
+      note: (sources[1].querySelector('strong') || sources[1]).textContent.trim()
+    };
+    if (!display) return rating;
     const url = archive + folder + '/';
     const fields = [find('h2'), find('[data-summary]'), ...section.querySelectorAll('.growth-evidence > div'), find('.growth-practice')];
     const content = sources.map((source, i) => {
@@ -111,13 +271,30 @@
     fields.forEach((field, i) => field.replaceChildren(content[i]));
     find('[data-period]').textContent = panel.querySelector('.eyebrow')?.textContent.replace(/^交易成长\s*·\s*/, '') || '交割复盘研判';
     position(folder, stage, x, current);
-    return true;
+    return rating;
   }
 
-  async function get(path) {
-    const response = await fetch(archive + path, { cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(10000) });
+  async function get(path, cache = 'no-store') {
+    const response = await fetch(archive + path, { cache, credentials: 'omit', signal: AbortSignal.timeout(10000) });
     if (!response.ok) throw Error('周报暂不可用');
     return response;
+  }
+
+  // A merged report rates its closing week only. Earlier weeks need their own evidence.
+  function extendHistory(reviews) {
+    let lastRated = history.length;
+    const latest = Math.max(...reviews.keys());
+    for (let n = history.length + 1; n <= latest; n++) {
+      const { folder, rating } = reviews.get(n) || {};
+      const note = rating?.note || (folder ? '周报暂未取得有效的成长研判。' : '未见单独周报，不推断阶段。');
+      const label = rating?.label || '待研判';
+      if (rating) lastRated = n;
+      history.push([folder ? folder + (rating ? '/#learning-progress' : '/') : '', note, rating ? '' : folder ? '待核' : '缺报']);
+      if (phases.at(-1).label !== label) {
+        phases.push({ from: n, label, tone: rating?.tone || 'pending', note });
+      }
+    }
+    drawHistory(lastRated);
   }
 
   async function sync() {
@@ -126,17 +303,28 @@
       .filter(folder => folder >= initial).sort().reverse();
     if (!folders.length) throw Error('缺少周报索引');
     if (folders[0] === initial) return;
+    const reviews = new Map();
+    const thisWeek = weekOf(new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10));
+    for (const folder of folders) {
+      const week = weekOf(folder.slice(11));
+      if (week > history.length && week <= thisWeek + 1 && !reviews.has(week)) reviews.set(week, { folder });
+    }
+    if (!reviews.size) return;
     position(initial, 1, 43, false);
     find('[data-period]').textContent = '沿用上次研判';
-    for (const folder of folders.filter(folder => folder > initial).slice(0, 4)) {
+    let displayed = false;
+    for (const entry of reviews.values()) {
       try {
-        const report = await get(folder + '/');
-        if (update(await report.text(), folder, folder === folders[0])) {
-          if (folder !== folders[0]) find('[data-period]').textContent = '沿用上次研判';
-          break;
+        const report = await get(entry.folder + '/', displayed ? 'default' : 'no-store');
+        const current = entry.folder === folders[0];
+        entry.rating = update(await report.text(), entry.folder, current, !displayed);
+        if (entry.rating && !displayed) {
+          if (!current) find('[data-period]').textContent = '沿用上次研判';
+          displayed = true;
         }
-      } catch { /* Try the preceding review if this one cannot be read. */ }
+      } catch { /* A missing assessment is not evidence of progress or regression. */ }
     }
+    extendHistory(reviews);
   }
   sync().catch(() => {
     find('[data-period]').textContent = '归档研判 · 周报暂时无法同步';
