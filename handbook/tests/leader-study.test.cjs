@@ -6,6 +6,15 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const script = fs.readFileSync(path.join(root, 'assets/js/leader-study.js'), 'utf8');
+test('weekly learning assessment preserves its dated evidence and is separate from the checklist', () => {
+  const source = fs.readFileSync(path.join(root, 'assets/js/growth.js'), 'utf8');
+  assert.equal((html.match(/href="#learning-progress"/g) || []).length, 2);
+  assert.match(html, /<section id="learning-progress" aria-label="交易成长">/);
+  for (const text of ['2026-12-07_2026-12-11', '第 2/4 段：绝望之谷后段', '向成长期过渡', '时间｜原定条件｜眼前信号｜卖或等的理由', '具体卖点仍待核实', '不代表账户收益或累计练习时长', '沿用上次研判']) {
+    assert.ok(source.includes(text), text);
+  }
+  assert.doesNotMatch(source, /weekPct|localStorage|accountReturn/);
+});
 const study = html.match(/<section[^>]*id="leader-study"[^>]*>[\s\S]*?<\/section>/)?.[0] || '';
 const original = ['philosophy','market','themes','tape','leader','relay','entries','methods','intuition','flow','operators','sizing','self','linkage','risk'];
 const added = ['tape-chips-practice','scenario-2-3-days','market-big-picture','minimal-conditional-plan'];

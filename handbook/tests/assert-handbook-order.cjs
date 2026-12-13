@@ -7,5 +7,5 @@ module.exports = function assertHandbookOrder(html) {
     .matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(match => match[1]);
   assert.match(main, /<section class="trading-discipline"/);
   assert.match(intro, /id="life-strategy-entry"[\s\S]*<!-- life-strategy-inline:start -->[\s\S]*<!-- life-strategy-inline:end -->\s*<section id="leader-essence"/);
-  assert.deepEqual(sections, ['life-strategy-entry', 'leader-essence', 'weekly-execution-essence', 'mainline-rhythm', 'leader-study']);
+  assert.deepEqual(sections, ['life-strategy-entry', 'leader-essence', 'weekly-execution-essence', 'mainline-rhythm', 'leader-study', 'learning-progress']);
 };
