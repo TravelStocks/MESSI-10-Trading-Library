@@ -7,7 +7,12 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
  assert.match(fragment,/不是|不等于/);assert.match(fragment,/首板/);assert.match(fragment,/大盘量能/);
  assert.ok(fragment.includes('2026-12-06-weekly-execution-essence.md'));
  const baseline=cp.execFileSync('git',['-c','safe.directory='+root,'show','adee4c47197d3807574438f96542b880f75387aa:handbook/index.html'],{encoding:'utf8',cwd:root,maxBuffer:10000000}).replace(/\r\n/g,'\n');
- assert.equal(html.replace(match[0],''),baseline,'old rules, examples and history remain unchanged');
+ const rhythm=html.match(/<section class="weekly-rules" id="mainline-rhythm"[\s\S]*?<\/section>\n/)[0];
+ const link='<a class="toc-link toc-sub" href="#mainline-rhythm">大主线的标准节奏</a>';
+ assert.equal(html.split(link).length-1,2,'desktop and mobile both link to the new rhythm');
+ assert.equal(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,''),baseline,'old rules, examples and history remain unchanged');
+ assert.equal((rhythm.match(/<li>/g)||[]).length,4);
+ for(const text of ['首次放量开板','回封失败不接','不等尾盘','没有二阶段补涨龙','退潮就停止接回','龙头抱团为主，题材轮动为辅','没有参与这次启动','2026-12-07_2026-12-11/#theme-cycle']) assert.ok(rhythm.includes(text),text);
  const source=fs.readFileSync(path.join(root,'handbook/docs/2026-12-06-weekly-execution-essence.md'),'utf8');
  assert.ok(source.includes('本人本次原话'));assert.ok(source.includes('50/30/15/5'));assert.ok(source.includes('不是所有核心回流都应卖'));
 });
