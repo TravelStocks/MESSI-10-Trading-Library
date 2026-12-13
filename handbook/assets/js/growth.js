@@ -68,12 +68,13 @@
   }
 
   function dateRange(start, end) {
-    const a = start === 3 ? '2026-05-08' : dateOf(start);
-    const b = dateOf(end, 4);
-    if (a === b) return '05.08';
+    const a = rateAt(start)?.start || (start === 3 ? '2026-05-08' : dateOf(start));
+    const friday = dateOf(end, 4);
+    const through = rateAt(end)?.end;
+    const b = through && through < friday ? through : friday;
     const year = a.slice(0, 4) !== b.slice(0, 4);
     const format = d => d.slice(year ? 0 : 5).replaceAll('-', '.');
-    return format(a) + ' – ' + format(b);
+    return a === b ? format(a) : format(a) + ' – ' + format(b);
   }
 
   // Keep the first assessment available even if a weekly report is reorganized.
@@ -91,6 +92,7 @@
     '<div class="growth-history" aria-labelledby="growth-history-title">' +
     '<div class="history-heading"><h3 id="growth-history-title">交割复盘 · 阶段回看</h3><strong data-asof></strong></div>' +
     '<div class="week-strip" aria-hidden="true"></div><div class="growth-phases"></div>' +
+    '<p class="history-key" data-rate-note>周均为本阶段完整周收益率的算术平均，含标注的估算值。单日和缺报不计入，盈亏不用于成长定级。</p>' +
     '<div id="growth-weeks" hidden></div>' +
     '<details class="growth-gaps"><summary>第 2 周缺报 · 第 18–22 周依据不足，暂不分段</summary>' +
     '<div class="gap-weeks"></div></details>' +
@@ -143,6 +145,7 @@
   }
   position(initial, 1, 43, true);
 
+  const block = find('.growth-history');
   const strip = find('.week-strip');
   const cards = find('.growth-phases');
   const details = find('#growth-weeks');
@@ -151,6 +154,69 @@
     const node = document.createElement(tag);
     if (text) node.textContent = text;
     return node;
+  }
+
+  // Join by Monday, not by report index. Returns never enter the stage assessment.
+  let returns;
+  const rateAt = week => returns?.get(dateOf(week));
+
+  function rateText(value) {
+    if (!Number.isFinite(value)) return returns === undefined ? '读取中' : '待补';
+    const rounded = Number(value.toFixed(2));
+    return (rounded > 0 ? '+' : '') + rounded.toFixed(2) + '%';
+  }
+
+  function writeRate(node, value) {
+    node.textContent = rateText(value);
+    node.dataset.sign = value >= 0.005 ? 'gain' : value <= -0.005 ? 'loss' : 'flat';
+  }
+
+  function weekRate(node) {
+    const n = Number(node.dataset.week);
+    const row = rateAt(n);
+    const value = element('em');
+    writeRate(value, row?.rate ?? row?.dayRate);
+    const basis = row?.basis || (!history[n - 1][0] ? '缺报' : '周收益率');
+    node.replaceChildren(value, element('small', basis));
+    node.previousElementSibling.textContent = dateRange(n, n);
+  }
+
+  function phaseRate(node) {
+    const from = Number(node.dataset.from), end = Number(node.dataset.end);
+    const rates = [];
+    for (let n = from; n <= end; n++) {
+      const rate = rateAt(n)?.rate;
+      if (Number.isFinite(rate)) rates.push(rate);
+    }
+    const value = element('em');
+    writeRate(value, rates.length ? WeeklyReturns.mean(rates) : null);
+    const sample = returns === undefined ? '' : '计入 ' + rates.length + '/' + (end - from + 1) + ' 周';
+    node.replaceChildren('周均 ', value, element('small', sample));
+    node.previousElementSibling.textContent = dateRange(from, end);
+  }
+
+  function refreshRates() {
+    block.querySelectorAll('.phase-rate').forEach(phaseRate);
+    block.querySelectorAll('.week-rate').forEach(weekRate);
+    for (const [i, cell] of [...strip.children].entries()) {
+      const row = rateAt(i + 1);
+      cell.title = weekRange(i + 1, i + 1) + ' · ' + (row?.basis || '周收益率') + ' ' + rateText(row?.rate ?? row?.dayRate);
+    }
+  }
+
+  function unavailable() {
+    returns = null;
+    find('[data-rate-note]').textContent = '周收益暂时无法同步，未计入阶段均值。';
+    refreshRates();
+  }
+
+  async function syncRates(overview) {
+    try {
+      returns = await WeeklyReturns.byMonday(overview, dateOf(1));
+    } catch {
+      return unavailable();
+    }
+    refreshRates();
   }
 
   function addWeeks(target, start, end) {
@@ -162,7 +228,11 @@
         source.href = archive + path;
         source.setAttribute('aria-label', '第 ' + n + ' 周 · ' + (status || '周报原文'));
       }
-      row.append(element('b', weekRange(n, n)), element('small', dateRange(n, n)), element('span', note), source);
+      const rate = element('span');
+      rate.className = 'week-rate';
+      rate.dataset.week = n;
+      row.append(element('b', weekRange(n, n)), element('small'), rate, element('span', note), source);
+      weekRate(rate);
       target.append(row);
     }
   }
@@ -173,7 +243,7 @@
     details.replaceChildren();
     details.hidden = !open;
     if (!open) return;
-    details.append(element('strong', button.querySelector('b').textContent + ' · 逐周依据'));
+    details.append(element('strong', button.querySelector('b').textContent + ' · 周收益率与复盘依据'));
     addWeeks(details, start, end);
   }
 
@@ -204,8 +274,12 @@
       button.setAttribute('aria-expanded', 'false');
       button.setAttribute('aria-controls', details.id);
       if (from <= lastRated && end >= lastRated) button.setAttribute('aria-current', 'step');
+      const average = element('span');
+      average.className = 'phase-rate';
+      average.dataset.from = from;
+      average.dataset.end = end;
       button.append(element('b', label), element('strong', weekRange(from, end)),
-        element('small', dateRange(from, end)), element('span', note));
+        element('small'), average, element('span', note));
       button.addEventListener('click', () => showWeeks(button, from, end));
       cards.append(button);
     });
@@ -214,6 +288,7 @@
       button?.click();
       if (focused) button?.focus({ preventScroll: true });
     }
+    refreshRates();
   }
   drawHistory(history.length);
 
@@ -299,6 +374,7 @@
 
   async function sync() {
     const overview = await (await get('weekly-trading-review/overview-data.json')).json();
+    syncRates(overview);
     const folders = overview.weeks.map(w => /^\.\.\/(\d{4}-\d\d-\d\d_\d{4}-\d\d-\d\d)\/$/.exec(w.href)?.[1])
       .filter(folder => folder >= initial).sort().reverse();
     if (!folders.length) throw Error('缺少周报索引');
@@ -326,8 +402,13 @@
     }
     extendHistory(reviews);
   }
-  sync().catch(() => {
-    find('[data-period]').textContent = '归档研判 · 周报暂时无法同步';
-    find('.growth-plot b').textContent = '归档位置';
-  });
+  // The detailed handbook also loads the returns calculator as a deferred script.
+  function start() {
+    sync().catch(() => {
+      find('[data-period]').textContent = '归档研判 · 周报暂时无法同步';
+      find('.growth-plot b').textContent = '归档位置';
+      if (returns === undefined) unavailable();
+    });
+  }
+  document.addEventListener('DOMContentLoaded', start, { once: true });
 })();

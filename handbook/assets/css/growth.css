@@ -159,6 +159,27 @@
 #learning-progress .growth-phases strong { display: block; font-size: 20px; margin-top: 3px; }
 #learning-progress .growth-history small { color: #556477; font-size: 13px; }
 #learning-progress .growth-phases span { display: block; margin-top: 5px; font-size: 14px; }
+#learning-progress .growth-phases .phase-rate {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  margin: 9px 0 3px;
+  border-block: 1px solid var(--rule);
+  padding: 6px 0;
+  font-size: 13px;
+}
+#learning-progress .phase-rate small { font-size: 12px; margin-left: auto; }
+#learning-progress .growth-history em {
+  font: 700 18px/1.45 var(--font-mono, monospace);
+  color: #445668;
+  white-space: nowrap;
+}
+#learning-progress .growth-history [data-sign="gain"] { color: #ae3226; }
+#learning-progress .growth-history [data-sign="loss"] { color: #12664d; }
+#learning-progress .week-rate { text-align: right; }
+#learning-progress .week-rate em { font-size: 16px; }
+#learning-progress .week-rate small { display: block; font-size: 12px; }
 #learning-progress .history-key { margin-top: 10px; font-size: 13px; color: #546477; }
 #learning-progress .growth-gaps {
   border: none;
@@ -180,7 +201,7 @@
 #growth-weeks { margin: 12px 0; font-size: 14px; }
 :is(#growth-weeks, .gap-weeks) > div {
   display: grid;
-  grid-template-columns: 68px 120px 1fr max-content;
+  grid-template-columns: 65px 114px 84px 1fr max-content;
   gap: 3px 12px;
   align-items: baseline;
   padding: 8px 0;
@@ -196,7 +217,11 @@
   #learning-progress .history-heading h3 { font-size: 16px; }
   #learning-progress [data-asof] { font-size: 13px; }
   :is(#growth-weeks, .gap-weeks) > div { grid-template-columns: max-content 1fr max-content; gap: 3px 7px; }
-  :is(#growth-weeks, .gap-weeks) > div > span:nth-child(3) { grid-row: 2; grid-column: 1 / -1; }
+  :is(#growth-weeks, .gap-weeks) > div > span:nth-child(4) { grid-row: 2; grid-column: 1 / -1; }
+  :is(#growth-weeks, .gap-weeks) > div > :last-child { grid-column: 1 / -1; justify-self: start; }
+}
+@media (max-width: 520px), (min-width: 1141px) and (max-width: 1320px) {
+  #learning-progress .phase-rate small { width: 100%; }
 }
 @media (min-width: 901px) and (max-width: 1140px) {
   #learning-progress .growth-phases { grid-template-columns: repeat(2,minmax(0,1fr)); }

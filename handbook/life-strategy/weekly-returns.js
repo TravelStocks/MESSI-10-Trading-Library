@@ -55,9 +55,25 @@ const WeeklyReturns = (() => {
     return response.json();
   }
 
-  async function load(read = readJSON) {
-    const overview = await read(base + 'weekly-trading-review/overview-data.json');
-    const reports = overview.weeks.map(period).filter(r => r.start >= firstWeek);
+  // The May archive starts on Friday. Its calendar carries one recorded day
+  // followed by five full sessions; don't mix in reconstructed spring estimates.
+  function mayRate(row, calendar) {
+    const single = row.start === '2026-05-08';
+    const dates = single ? ['2026-05-08'] : ['2026-05-11', '2026-05-12', '2026-05-13', '2026-05-14', '2026-05-15'];
+    const days = calendar?.days?.filter(d => dates.includes(d.date));
+    if (days?.length !== dates.length || new Set(days.map(d => d.date)).size !== dates.length ||
+        days.some(d => d.income?.kind !== 'recorded' || !valid(d.income.rate) ||
+          !d.income.source?.startsWith('2026-05-08_2026-05-16/'))) return null;
+    row.end = dates.at(-1);
+    if (single) {
+      row.dayRate = days[0].income.rate;
+      return null;
+    }
+    return compound(days.map(d => d.income.rate));
+  }
+
+  async function byMonday(overview, since, read = readJSON) {
+    const reports = overview.weeks.map(period).filter(r => r.end >= since);
     if (!reports.length) throw Error('没有周报');
     const byWeek = new Map();
     const daily = reports.some(r => r.w.dailySource)
@@ -66,22 +82,31 @@ const WeeklyReturns = (() => {
       const { w, start, end, url } = report;
       const split = monday(start) !== monday(end);
       const useDays = split || w.dailySource || w.rateBasis === '日收益率相加';
-      const summary = useDays && !w.dailySource ? await read(url + 'data/summary.json').catch(() => null) : null;
+      const earlyMay = start === '2026-05-08' && end === '2026-05-16' && !w.dailySource;
+      const detailUrl = earlyMay ? base + 'large-loss-review/calendar-data.json' : url + 'data/summary.json';
+      const summary = useDays && !w.dailySource ? await read(detailUrl).catch(() => null) : null;
       // A provisional report can cover the full week, with an estimated closing balance.
       const completeEstimate = w.conditional === false && w.coveredThrough === end && /本人确认/.test(w.equityStatus);
       const pending = w.conditional || (w.provisional && !completeEstimate) || w.closedOnly ||
         (w.coveredThrough && w.coveredThrough < end) || !valid(w.weekPct);
       for (let t = Date.parse(monday(start)); t <= Date.parse(end); t += 7 * day) {
         const key = iso(t);
+        if (key < since) continue;
         const row = { ...report, start: key > start ? key : start, end: iso(Math.min(t + 6 * day, Date.parse(end))) };
-        row.rate = pending ? null : useDays ? dailyRate(row, await daily, summary) : w.weekPct;
-        row.basis = !valid(row.rate) ? '待核对' : w.provisional ? '全周暂估' : /费用前/.test(w.equityStatus) ? '费用前估算'
+        row.rate = pending ? null : earlyMay ? mayRate(row, summary) : useDays ? dailyRate(row, await daily, summary) : w.weekPct;
+        row.basis = valid(row.dayRate) ? '单日，不计均值' : !valid(row.rate) ? '待核对' : w.provisional ? '全周暂估' : /费用前/.test(w.equityStatus) ? '费用前估算'
           : /估算|估值/.test(w.equityStatus) ? '周报估值' : useDays ? '日收益连乘' : '周报收益';
         if (byWeek.has(key)) throw Error('周报区间重复');
         byWeek.set(key, row);
       }
     }));
 
+    return byWeek;
+  }
+
+  async function load(read = readJSON) {
+    const overview = await read(base + 'weekly-trading-review/overview-data.json');
+    const byWeek = await byMonday(overview, firstWeek, read);
     const ledger = [];
     let nav = 1, peak = 1;
     const last = Math.max(...Array.from(byWeek.keys(), key => Date.parse(key)));
@@ -106,6 +131,6 @@ const WeeklyReturns = (() => {
     return ledger.slice(-12);
   }
 
-  return { load, mean, compound };
+  return { load, byMonday, mean, compound };
 })();
 if (typeof module !== 'undefined') module.exports = WeeklyReturns;

@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { load } = require('../life-strategy/weekly-returns.js');
+const { load, byMonday } = require('../life-strategy/weekly-returns.js');
 
 const week = (i, weekPct = 0) => {
   const date = offset => new Date(Date.UTC(2026, 4, 18 + 7 * i + offset)).toISOString().slice(0, 10);
@@ -11,6 +11,31 @@ const read = (weeks, extra) => async url => {
   if (!extra) throw Error('Missing daily detail');
   return extra;
 };
+
+test('growth includes April, keeps May 8 separate and compounds only the complete May week', async () => {
+  const weeks = [
+    { href: '../2026-04-20_2026-04-24/', weekPct: 0 },
+    { href: '../2026-05-08_2026-05-16/', weekPct: 50 },
+    { href: '../2026-05-15_2026-05-22/', label: '05.18-05.22', weekPct: 3 }
+  ];
+  const days = [8, 11, 12, 13, 14, 15].map((day, i) => ({
+    date: '2026-05-' + String(day).padStart(2, '0'),
+    income: { kind: 'recorded', source: '2026-05-08_2026-05-16/index.html#daily', rate: [-2, 10, -10, 0, 0, 0][i] }
+  }));
+  const get = () => byMonday({ weeks }, '2026-04-20', read(weeks, { days }));
+  const result = await get();
+  assert.equal(result.get('2026-04-20').rate, 0);
+  assert.ok(!result.has('2026-04-27'));
+  assert.equal(result.get('2026-05-04').rate, null);
+  assert.equal(result.get('2026-05-04').dayRate, -2);
+  assert.equal(result.get('2026-05-11').rate.toFixed(2), '-1.00');
+  assert.equal(result.get('2026-05-18').rate, 3);
+  days[2].income.kind = 'estimated';
+  assert.equal((await get()).get('2026-05-11').rate, null);
+  days.pop();
+  assert.equal((await get()).get('2026-05-11').rate, null);
+  assert.equal((await load(read(weeks))).length, 1);
+});
 
 test('a new report rolls off the oldest week without resetting the NAV peak', async () => {
   const weeks = Array.from({ length: 12 }, (_, i) => week(i));
