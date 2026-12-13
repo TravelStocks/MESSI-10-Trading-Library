@@ -14,7 +14,14 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
  const withoutReturns=page=>page.replace(/^.*(?:href|src)="\.\/life-strategy\/weekly-returns\.(?:css|js)".*\n/gm,'')
    .replace('app.js?v=20261213-weekly','app.js?v=20261128-inline')
    .replace(/(<div class="step2-result"[^\n]+\n<\/div>\n)[\s\S]*?(?=<\/section>\n<!-- life-strategy-inline:end -->)/,'$1');
- assert.equal(withoutReturns(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),withoutReturns(baseline),'old rules, examples and history remain unchanged');
+ // Only the current branch, its summary and cross-references changed on Dec 13.
+ const unchanged=page=>withoutReturns(page)
+   .replace(/<div id="core-dip-buying"[\s\S]*?\n<\/div>/,'')
+   .replace(/<th scope="row">[^\n]*主线二之三[\s\S]*?<\/tr>/,'')
+   .replace(/<p class="label">个人执行口径 \/ 2026.11.28模式侧重[^<]*<\/p>/,'')
+   .replace(/<article><small>主线二 \/ [\s\S]*?<\/article>/,'')
+   .replace(/<p\b[^>]*>(?:(?!<\/p>)[^\n])*?href="#core-dip-buying"[^\n]*?<\/p>/g,'');
+ assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(baseline),'old rules, examples and history remain unchanged');
  assert.equal((rhythm.match(/<li>/g)||[]).length,4);
  for(const text of ['首次放量开板','回封失败不接','不等尾盘','没有二阶段补涨龙','退潮就停止接回','龙头抱团为主，题材轮动为辅','没有参与这次启动','2026-12-07_2026-12-11/#theme-cycle']) assert.ok(rhythm.includes(text),text);
  const source=fs.readFileSync(path.join(root,'handbook/docs/2026-12-06-weekly-execution-essence.md'),'utf8');

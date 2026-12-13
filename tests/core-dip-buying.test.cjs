@@ -7,13 +7,17 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
 test('the current handbook gives core dip buying its own scope without inventing an allocation', () => {
   const html = read('handbook/index.html');
-  const section = html.slice(html.indexOf('id="core-dip-buying"'), html.indexOf('id="leader-study"'));
+  const section = html.slice(html.indexOf('id="core-dip-buying"'), html.indexOf('<!-- weekly-execution-essence:start -->'));
+  const title = '主线二之三：核心与龙头的高抛低吸，越后期越只做龙头';
+  assert.ok(section.includes(title));
+  for (const phrase of ['首次放量开板', '回封失败不接', '高抛', '卖出与接回分开判断', '停止接回']) assert.ok(section.includes(phrase), phrase);
   for (const phrase of ['主线二之三', '大级别题材', '低吸', '不追高', '不在板上追求确认', '择日', '分时', '仓位', '未设独立', '更严']) {
     assert.ok(section.includes(phrase), phrase);
   }
   assert.doesNotMatch(section, /仅作研究|只能观察|必须.*平台突破/);
   const catalog = JSON.parse(read('catalog.json'));
   assert.equal(catalog.filter(item => item.url.endsWith('#core-dip-buying')).length, 1);
+  assert.equal(catalog.find(item => item.url.endsWith('#core-dip-buying')).title, title);
   assert.match(read('handbook/docs/2026-12-06-core-dip-buying.md'), /2026-12-06/);
 });
 

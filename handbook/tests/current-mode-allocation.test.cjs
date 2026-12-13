@@ -93,7 +93,8 @@ test('every mode exposes separate day and intraday entry and exit conditions', (
   assert.match(text[3], /总龙退出/);
   assert.match(text[3], /题材持续/);
   assert.match(text[3], /核验成交/);
-  assert.match(text[4], /核心低吸/);
+  assert.match(text[4], /核心与龙头的高抛低吸.*后期只做龙头/);
+  assert.match(text[4], /回流冲高转弱.*退潮不接回/);
   assert.match(text[4], /不追高/);
   assert.match(text[4], /未设独立/);
 });

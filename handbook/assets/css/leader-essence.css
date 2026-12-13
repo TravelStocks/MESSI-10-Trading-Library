@@ -1,6 +1,9 @@
 #leader-essence { padding: 18px 0 24px; border-top: 3px solid #17634f; scroll-margin-top: 80px; line-height: 1.65; }
 #leader-essence h2 { margin: 3px 0 10px; font-size: 30px; }
 #leader-essence h3 { margin: 5px 0; font-size: 19px; }
+@media (max-width: 600px) {
+  #core-dip-buying-title { max-width: 17em; }
+}
 #leader-essence p { margin: 6px 0 10px; }
 .essence-rule strong, .essence-foot b { color: #98273b; }
 .essence-paths { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 24px; }
