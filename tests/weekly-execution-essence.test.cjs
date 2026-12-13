@@ -1,5 +1,14 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
 const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'handbook/index.html'),'utf8').replace(/\r\n/g,'\n');
+test('the premarket map covers six situations and preserves the weekly case references', () => {
+ const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
+ assert.equal(html.split('<a class="toc-link toc-sub" href="#mode-map">主线级别与交易模式</a>').length - 1, 2);
+ assert.ok(html.includes('<section id="mode-map"><h3>主线级别与交易模式对照表</h3></section>'));
+ assert.equal((map.match(/^    \['/gm)||[]).length, 6);
+ for (const id of ["cs-1127","robot-1020","kelai-1126","counterflow","robot-second","cs-1207","md-cases","md-reacceleration","mf-reseal","reclaim","dongfang-turns","kelai-review","cs-1211"]) assert.ok(map.includes("['" + id + "',"), id);
+ for (const rule of ['越后期越只做龙头，退潮不接回','竞争未决不做','仍属主升再加速','横住没跌不算启动','空仓观望']) assert.ok(map.includes(rule), rule);
+});
+
 test('full handbook separates leader reseal, core dip and passive repair exits',()=>{
  const match=html.match(/<!-- weekly-execution-essence:start -->[\s\S]*?<!-- weekly-execution-essence:end -->\n/);assert.ok(match);
  const fragment=match[0];
@@ -16,6 +25,9 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace(/(<div class="step2-result"[^\n]+\n<\/div>\n)[\s\S]*?(?=<\/section>\n<!-- life-strategy-inline:end -->)/,'$1');
  // Only the current branch, its summary and cross-references changed on Dec 13.
  const unchanged=page=>withoutReturns(page)
+   .replace('<link href="./assets/css/mode-map.css" rel="stylesheet"/>\n<script defer src="./assets/js/mode-map.js"></script>\n','')
+   .replaceAll('<a class="toc-link toc-sub" href="#mode-map">主线级别与交易模式</a>','')
+   .replace('<section id="mode-map"><h3>主线级别与交易模式对照表</h3></section>\n','')
    .replace('<link href="./assets/css/growth.css" rel="stylesheet"/>\n<script defer src="./assets/js/growth.js"></script>\n','')
    .replaceAll('<a class="toc-link toc-sub" href="#learning-progress">交易成长</a>','')
    .replace('<section id="learning-progress" aria-label="交易成长"><a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-07_2026-12-11/">交易成长 · 查看交割周报</a></section>\n','')
