@@ -38,6 +38,8 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace(/<p\b[^>]*>(?:(?!<\/p>)[^\n])*?href="#core-dip-buying"[^\n]*?<\/p>/g,'');
  assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(baseline),'old rules, examples and history remain unchanged');
  assert.equal((rhythm.match(/<li>/g)||[]).length,5);
+ assert.match(rhythm,/05　后期：[\s\S]*一个公认核心跌停，放弃尾段做 T.*已清仓.*可卖部分.*同一风险来源.*2026-12-14_2026-12-18\/#exit-clock/);
+ assert.ok(html.includes('href="#late-mainline-exit"'));
  assert.deepEqual([...rhythm.matchAll(/<li>\s*<h4>\d+\s+([^<]+)<\/h4>/g)].map(m=>m[1]),
    ['前期：启动＋高潮','前中期：高潮＋分化','中期：分化＋分歧→回流','中后期：分歧→回流＋分歧延续','后期：轮动分歧接回流']);
  for(const text of ['首次放量开板','回封失败不接','不等尾盘','没有二阶段补涨龙','退潮就停止接回','龙头抱团为主，题材轮动为辅','没有参与这次启动','2026-12-07_2026-12-11/#theme-cycle']) assert.ok(rhythm.includes(text),text);

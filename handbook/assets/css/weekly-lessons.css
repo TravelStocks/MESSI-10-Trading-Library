@@ -37,6 +37,8 @@
 #mainline-rhythm h5 { margin: 0 0 6px; font-size: 16px; }
 #mainline-rhythm .essence-paths { margin-top: 16px; }
 #mainline-rhythm :is(li,article) p { margin: 0; font-size: 15.5px; }
+#mainline-rhythm #late-mainline-exit { margin-top: 12px; }
+#late-mainline-exit strong { color: #98273b; }
 #mainline-rhythm a { color: #075fad; text-decoration: underline; text-underline-offset: 3px; }
 #buy-preflight-20261106 .weekly-wave-steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
 .leader-rules-list { margin: 18px 0; }
