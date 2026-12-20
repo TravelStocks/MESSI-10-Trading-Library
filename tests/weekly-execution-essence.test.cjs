@@ -9,6 +9,15 @@ test('the premarket map covers six situations and preserves the weekly case refe
  for (const rule of ['越后期越只做龙头，退潮不接回','竞争未决不做','仍属主升再加速','横住没跌不算启动','空仓观望']) assert.ok(map.includes(rule), rule);
 });
 
+test('continuation separates failed breadth, reversal and defensive exits in both editions', () => {
+ const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
+ const start = map.indexOf('id="mainline-continuation"');
+ assert.ok(start > 0);
+ const decision = map.slice(start);
+ assert.deepEqual([...decision.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]), ['没等到回流','回流后又失守','大主线后期']);
+ for (const text of ['停止按连板加速预期新增','优先退出可卖仓位','已卖清就不买回','不等第三天','不是买点','#mainline-continuation','#repair-context']) assert.ok(decision.includes(text),text);
+});
+
 test('full handbook separates leader reseal, core dip and passive repair exits',()=>{
  const match=html.match(/<!-- weekly-execution-essence:start -->[\s\S]*?<!-- weekly-execution-essence:end -->\n/);assert.ok(match);
  const fragment=match[0];

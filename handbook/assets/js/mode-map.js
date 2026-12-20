@@ -60,4 +60,41 @@
     cell.append(links);
   }
   section.append(lead, table);
+
+  // Both editions place this decision table after the five phases and the exit rule.
+  const exitRule = document.querySelector('#mainline-rhythm > ol + p');
+  const week = 'https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-14_2026-12-18/';
+  exitRule?.insertAdjacentHTML('afterend', `
+    <div id="mainline-continuation" aria-labelledby="continuation-title">
+      <h4 id="continuation-title">回流之后，谁还在接力？</h4>
+      <p><strong>连强两天，先列候选。龙头回封，只确认个股。</strong>第一次大分歧后，核心修复、中军企稳、低位重新接力，才有依据判断题材进入主升二。这是同一轮主升的延续，不是龙头断板后的二波。下次分歧重新验证。</p>
+      <dl>
+        <div><dt>没等到回流</dt>
+          <dd>只有龙头晋级，中位断层，低位没补上。</dd>
+          <dd><strong>停止按连板加速预期新增。</strong>原预案失效就撤掉本轮连板预期，不临时改做趋势。</dd></div>
+        <div><dt>回流后又失守</dt>
+          <dd>昨日涨停股的溢价回吐，龙头反复开板，昨日强票下杀。反抽仍带不回板块。</dd>
+          <dd><strong>按预案优先退出可卖仓位。</strong>不用等溢价翻绿，也不为等二次回封推迟止损。</dd></div>
+        <div class="late-exit"><dt>大主线后期</dt>
+          <dd>冲高越来越弱、回落越来越急，先收缩。一个公认核心跌停，或总龙首次触及跌停，直接执行退出预案。</dd>
+          <dd><strong>不等反抽，不接回做 T。</strong>可卖部分先退，未成交按原计划处理。已卖清就不买回，也不换到同一风险来源的支线。</dd></div>
+      </dl>
+      <p><strong>低位转段失败和高位退潮，分开看。</strong>低位支线先避开老主线的连带卖压。等卖压缓解、回踩有承接、同伴能独立走强，才另评修复。高位退潮后的拉起先按反抽看，不重启原交易。</p>
+      <details>
+        <summary>有利好时，盘前怎么写预案？</summary>
+        <p><strong>先写谁该强、谁该跟。</strong>竞价和封单用来筛候选。同身位竞争未决，不押赢家；领先者能否封稳、板块能否接力，分开检查。</p>
+        <p><strong>比预期强：</strong>前排和梯队一起走强，不因消息追高。<strong>符合预期：</strong>开板后有人接，同伴及时回流，按原计划观察。</p>
+        <p><strong>不及预期：</strong>修复偏慢但仍有承接，暂停新增。<strong>严重不及预期：</strong>前排普遍丢掉溢价，最强的也回封无力，取消买入，按预案退出可卖仓位。</p>
+        <p>持有、加仓、卖清后重买，分别核对条件。后来的回封不能补成早盘加仓的理由，风控限制始终优先。<a href="${week}#news-plan">利好后的四档预案 ↗</a> · <a href="${week}#peer-pk">同身位竞争 ↗</a></p>
+      </details>
+      <details>
+        <summary>两个“三天”从哪天算？</summary>
+        <p><strong>看接力，从首次强度收缩算起。</strong>若分化后承接持续变差，到第三个观察日尾盘仍无有效回流，就撤掉本轮连板预期。风控或退潮信号先到，先退，不等第三天。</p>
+        <p><strong>看退潮后的反抽，从总龙首次触及跌停当天算起。</strong>前三个交易日以防守为主。跌停打开先看退出机会，第四天只是重新观察，不是买点。这是个人复盘窗口，不是固定周期。</p>
+      </details>
+      <p class="continuation-ref">第 35 周复盘
+        <a href="${week}#mainline-continuation">北纬与首开：两种回流失效 ↗</a>
+        <a href="${week}#repair-context">浙大与常山：修复还是反抽 ↗</a>
+      </p>
+    </div>`);
 })();
