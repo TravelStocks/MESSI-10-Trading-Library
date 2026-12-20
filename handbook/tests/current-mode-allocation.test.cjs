@@ -49,7 +49,7 @@ test('the execution summary separates current modes from historical tiers', () =
   const html = read('handbook/index.html');
   const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
   const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
-  assert.equal((body.match(/<tr\b/g) || []).length, 5);
+  assert.equal((body.match(/<tr\b/g) || []).length, 6);
   const text = section.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
   for (const phrase of ['相对昨收', '尾盘确认', '七至八成', '五成', '单位净值', '高点回撤', '盘前', '冰点转暖']) assert.ok(text.includes(phrase), phrase);
   assert.match(text, /不是.*仓位/);
@@ -68,7 +68,7 @@ test('every mode exposes separate day and intraday entry and exit conditions', (
   const section = html.slice(html.indexOf('id="mode-focus-priority"'), html.indexOf('id="framework-entry"'));
   const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
   const rows = [...body.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map(m => m[1]);
-  assert.equal(rows.length, 5);
+  assert.equal(rows.length, 6);
   for (const row of rows) {
     for (const column of ['买点', '卖点']) {
       const cell = row.match(new RegExp(`<td[^>]*data-label="${column}"[^>]*>([\\s\\S]*?)<\\/td>`))?.[1];
@@ -97,4 +97,23 @@ test('every mode exposes separate day and intraday entry and exit conditions', (
   assert.match(text[4], /回流冲高转弱.*退潮不接回/);
   assert.match(text[4], /不追高/);
   assert.match(text[4], /未设独立/);
+  assert.match(text[5], /首触十日线.*首触日与次日修复分开记/);
+  assert.match(text[5], /不构成风控例外.*不预设龙头二波/);
+});
+
+test('the rebound branch distinguishes first touch, next-day repair and unconfirmed execution', () => {
+  const guide = read('handbook/assets/js/mode-map.js');
+  const mode = guide.split('id="first-ma10"')[1].split('</details>')[0];
+  const samples = [...mode.matchAll(/<th scope="row">([^<]+)<\/th><td>([^<]+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td>/g)];
+  assert.deepEqual(samples.map(m => m.slice(1,5)), [
+    ['常山北明','12/14','22.70','23.125'], ['西安饮食','12/17','8.07','8.083'],
+    ['西安饮食','12/18','8.88','8.545'], ['浙大网新','12/18','7.56','7.894']
+  ]);
+  for (const [, , , low, ma, label] of samples) {
+    assert.equal(+low <= +ma, label.startsWith('首触'));
+  }
+  for (const phrase of ['前九个交易日','没有成交','缺逐笔','未见事前写明的例外','不预设龙头二波']) assert.ok(mode.includes(phrase), phrase);
+  const target = 'handbook/strategy-6-rebound/index.html';
+  assert.equal(JSON.parse(read('catalog.json')).filter(row => row.url === target + '#first-ma10').length, 1);
+  assert.ok(read(target).includes('id="first-ma10"'));
 });

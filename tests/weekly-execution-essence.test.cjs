@@ -61,6 +61,7 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace('<link href="./assets/css/growth.css" rel="stylesheet"/>\n<script defer src="./assets/js/growth.js"></script>\n','')
    .replaceAll('<a class="toc-link toc-sub" href="#learning-progress">交易成长</a>','')
    .replace('<section id="learning-progress" aria-label="交易成长"><a href="https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-07_2026-12-11/">交易成长 · 查看交割周报</a></section>\n','')
+   .replace(/<tr data-tier="repair" id="ma10-comparison">[\s\S]*?<\/tr>\n/,'')
    .replace(/<div id="core-dip-buying"[\s\S]*?\n<\/div>/,'')
    .replace(/<th scope="row">[^\n]*主线二之三[\s\S]*?<\/tr>/,'')
    .replace(/<p class="label">个人执行口径 \/ 2026.11.28模式侧重[^<]*<\/p>/,'')

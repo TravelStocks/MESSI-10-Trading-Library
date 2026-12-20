@@ -152,6 +152,55 @@
       </p>
     </div>`);
 
+  const coreDip = document.getElementById('core-dip-buying');
+  if (coreDip) {
+    const strategy = document.getElementById('mode-comparison')
+      ? '../MESSI-10-Trading-Library/handbook/strategy-6-rebound/'
+      : './strategy-6-rebound/';
+    coreDip.insertAdjacentHTML('afterend', `
+      <div id="first-ma10" role="region" aria-labelledby="ma10-title">
+        <div class="ma-meta"><b>战法 7 · 超跌修复模式</b><a href="${week}#first-ma10" target="_blank" rel="noopener">第 35 周复盘原文 ↗</a></div>
+        <h3 id="ma10-title">高辨识度龙头首触十日线</h3>
+        <p class="ma-rule"><strong>首触只看位置，低吸先看承接，次日按修复预案兑现。</strong>只看超跌后的一段反抽，不预设龙头二波，不把高位退潮改成低吸机会。</p>
+        <ol class="ma-plan">
+          <li><h4>01　择日：旧题材稳住了吗？</h4>
+            <p>没有更合适的新主线，再看旧题材里辨识度高、地位明确的连板龙头。先核对观察期内是否首次触线。核心仍在补跌、负反馈还在扩散，放弃。</p></li>
+          <li><h4>02　买点：收回后，再探能稳住吗？</h4>
+            <p>观察下探后能否收回、再次回踩是否有承接、同题材能否一起修复。只有单票急拉、再探仍破低点，取消低吸预案。次日走强另记，不补算首触买点。</p></li>
+          <li><h4>03　仓位：今天允许开仓吗？</h4>
+            <p>先核对盘前计划、天时和周回撤。周报里的一至两成是试仓设想，不是固定仓位或新增额度。只退不开时不买；周回撤触及 5% 后，碰线不构成例外。</p></li>
+          <li><h4>04　卖点：修复到哪一步就走？</h4>
+            <p>按原设想，次日平盘附近或冲高时兑现。下单前写明未修复时的退出信号和最迟等待时间；未写清就不做。触发保护按可卖数量执行，不等回本、不加仓摊低。</p></li>
+        </ol>
+        <h4>首触当天与次日修复，分开记</h4>
+        <table aria-label="2026 年 12 月首触十日线样本，价格单位为元">
+          <thead><tr><th scope="col">个股</th><th scope="col">日期</th><th scope="col">最低价</th><th scope="col">动态十日线</th><th scope="col">当日判断</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">常山北明</th><td>12/14</td><td>22.70</td><td>23.125</td><td>首触，老主线退潮</td></tr>
+            <tr><th scope="row">西安饮食</th><td>12/17</td><td>8.07</td><td>8.083</td><td>首触，收回线上</td></tr>
+            <tr class="ma-next"><th scope="row">西安饮食</th><td>12/18</td><td>8.88</td><td>8.545</td><td>次日修复，未触线</td></tr>
+            <tr><th scope="row">浙大网新</th><td>12/18</td><td>7.56</td><td>7.894</td><td>首触，收回后再探</td></tr>
+          </tbody>
+        </table>
+        <p class="ma-basis">动态十日线＝（前九个交易日收盘价之和＋当时价格）÷ 10。表中用当日最低价还原低点时的均线，单位为元。首次低于或等于该线记为首触，不用收盘均线倒推买点。</p>
+        <details>
+          <summary>三只股票，为什么不能算成三笔合格买点？</summary>
+          <p><strong>常山北明 · 11/27 起观察。</strong>12/14 首触，收回到 25.18 元，次日收跌停。当天有反弹，不代表老主线退潮结束，也不能据此接回做 T。</p>
+          <p><strong>西安饮食 · 12/09 起观察。</strong>12/17 首触后收在 9.48 元。18 日最低仍在十日线上方，竞价想买但没有成交。错过的修复不能算收益。</p>
+          <p><strong>浙大网新 · 12/10 起观察。</strong>12/18 开盘已在线下，09:35 站回，10:20 和 10:25 两个五分钟区间又探到 7.56 元。已买入，但缺逐笔，不能断定买在承接确认后。</p>
+          <p><strong>当周执行复核：</strong>周二已采样到超过 5% 的周内回撤，周五盘前只计划退出，未见事前写明的例外。临盘看懂修复，不等于具备开仓资格。</p>
+          <a href="${week}data/first-ma10-replay.json" target="_blank" rel="noopener">核对观察期与逐日价格 ↗</a>
+        </details>
+        <div class="ma-links">
+          <a href="#preorder-check">周风险与买前四问</a>
+          <a href="${strategy}index.html#first-ma10">战法 7 · 反抽与首触的区别</a>
+        </div>
+      </div>`);
+    const entry = '<a class="ma-entry" href="#first-ma10">超跌修复 · 高辨识度龙头首触十日线</a>';
+    document.querySelector('#mode-comparison-note')?.insertAdjacentHTML('beforeend', ' ' + entry);
+    section.querySelector('#theme-grade > .grade-links')?.insertAdjacentHTML('beforeend', entry);
+  }
+
   // The compact edition stacks its pillars; the full edition needs both columns for the comparison.
   const people = document.querySelector('#wv-people > .wv-list, #worldview-pillars');
   if (!people) return;
