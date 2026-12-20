@@ -51,7 +51,7 @@ test('the execution summary separates current modes from historical tiers', () =
   const body = section.match(/<tbody>([\s\S]*?)<\/tbody>/)[1];
   assert.equal((body.match(/<tr\b/g) || []).length, 6);
   const text = section.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ');
-  for (const phrase of ['相对昨收', '尾盘确认', '七至八成', '五成', '单位净值', '高点回撤', '盘前', '冰点转暖']) assert.ok(text.includes(phrase), phrase);
+  for (const phrase of ['相对昨收', '尾盘确认', '七至八成', '五成', '单位净值', '当周累计亏损', '盘前', '冰点转暖']) assert.ok(text.includes(phrase), phrase);
   assert.match(text, /不是.*仓位/);
   assert.match(text, /更严/);
   assert.doesNotMatch(section, /weekly-mode-grid|weekly-budget|旧确认分档|唯一主模式|合计≤20%/);
@@ -112,7 +112,7 @@ test('the rebound branch distinguishes first touch, next-day repair and unconfir
   for (const [, , , low, ma, label] of samples) {
     assert.equal(+low <= +ma, label.startsWith('首触'));
   }
-  for (const phrase of ['前九个交易日','没有成交','缺逐笔','未见事前写明的例外','不预设龙头二波']) assert.ok(mode.includes(phrase), phrase);
+  for (const phrase of ['前九个交易日','没有成交','缺逐笔','当天原定只退出','不预设龙头二波']) assert.ok(mode.includes(phrase), phrase);
   const target = 'handbook/strategy-6-rebound/index.html';
   assert.equal(JSON.parse(read('catalog.json')).filter(row => row.url === target + '#first-ma10').length, 1);
   assert.ok(read(target).includes('id="first-ma10"'));

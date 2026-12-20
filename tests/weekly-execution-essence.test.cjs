@@ -29,6 +29,12 @@ test('continuation separates failed breadth, reversal and defensive exits in bot
  for (const text of ['停止按连板加速预期新增','优先退出可卖仓位','公认核心跌停或出现深水信号','清仓，放弃龙头尾段做 T','已卖清就不买回','不等第三天','不是买点','#mainline-continuation','#repair-context']) assert.ok(decision.includes(text),text);
 });
 
+test('week 35 measures cumulative loss from Monday, separately from the Friday exit plan', () => {
+ const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
+ assert.match(map, /从周一开盘前算.*周二 09:45 累计亏损 1\.41%.*周三 09:55 为 3\.77%.*未触及 5%.*周五缺盘中净值.*只退出/);
+ assert.doesNotMatch(map, /周二已采样到超过 5%|5\.24% 的周内回撤/);
+});
+
 test('peer PK distinguishes an overnight result from a four-to-five opening split', () => {
  const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
  assert.match(map, /#wv-people > \.wv-list, #worldview-pillars/);
@@ -53,7 +59,15 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
  const withoutReturns=page=>page.replace(/^.*(?:href|src)="\.\/life-strategy\/weekly-returns\.(?:css|js)".*\n/gm,'')
    .replace('app.js?v=20261213-weekly','app.js?v=20261128-inline')
    .replace(/(<div class="step2-result"[^\n]+\n<\/div>\n)[\s\S]*?(?=<\/section>\n<!-- life-strategy-inline:end -->)/,'$1');
- // Only the current branch, its summary and cross-references changed on Dec 13.
+ // Translate only the superseded weekly rule in the frozen reference before comparing.
+ const fixedWeek = baseline
+   .replace('现行周回撤口径已按本定稿更新','周累计亏损以周一开盘前的单位净值为基准')
+   .replace('以当周最高单位净值计算，周初净值计入高点','以周一开盘前的单位净值为固定基准，周内盈利先抵亏损')
+   .replaceAll('周初净值计入当周高点','以周一开盘前的单位净值为固定基准')
+   .replace('现行周线按当周净值高点回撤5%执行','周风险按当周累计亏损5%执行')
+   .replace(/当周单位净值从当周高点回撤|距?当周(?:单位净值|净值)?高点回撤/g,'当周累计亏损')
+   .replace('周单位净值高点回撤','周累计亏损')
+   .replaceAll('周回撤5%','周亏损5%');
  const unchanged=page=>withoutReturns(page)
    .replace('<link href="./assets/css/mode-map.css" rel="stylesheet"/>\n<script defer src="./assets/js/mode-map.js"></script>\n','')
    .replaceAll('<a class="toc-link toc-sub" href="#mode-map">主线级别与交易模式</a>','')
@@ -67,7 +81,7 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace(/<p class="label">个人执行口径 \/ 2026.11.28模式侧重[^<]*<\/p>/,'')
    .replace(/<article><small>主线二 \/ [\s\S]*?<\/article>/,'')
    .replace(/<p\b[^>]*>(?:(?!<\/p>)[^\n])*?href="#core-dip-buying"[^\n]*?<\/p>/g,'');
- assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(baseline),'old rules, examples and history remain unchanged');
+ assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(fixedWeek),'old rules, examples and history remain unchanged');
  assert.equal((rhythm.match(/<li>/g)||[]).length,5);
  assert.match(rhythm,/05　后期：[\s\S]*一个公认核心跌停或出现深水信号，就清仓，放弃龙头尾段做 T.*已清仓.*可卖部分.*同一风险来源.*2026-12-14_2026-12-18\/#exit-clock/);
  assert.ok(html.includes('href="#late-mainline-exit"'));

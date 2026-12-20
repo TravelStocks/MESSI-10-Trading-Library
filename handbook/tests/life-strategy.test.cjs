@@ -43,11 +43,11 @@ test('all three full chapters are visible before the leader strategy, with one s
   assert.ok(inline.includes('href="./life-strategy/source.html"'));
 });
 
-test('current home risk uses weekly NAV high water and the bounded thaw exception', () => {
-  assert.doesNotMatch(home, /不是周内高点回撤|周亏按周初权益|以周初账户权益为基准|本周剩余时间停止新开仓/);
+test('current home risk uses fixed weekly opening NAV and the bounded thaw exception', () => {
+  assert.doesNotMatch(home, /周(?:内|单位净值|净值)?高点回撤|周初净值计入|当周最高单位净值|周亏按周初权益|以周初账户权益为基准|本周剩余时间停止新开仓/);
   const start = home.indexOf('class="preorder-gate"');
   const gate = home.slice(start, home.indexOf('</div>', start));
-  for (const text of ['当周净值高点', '5%', '盘前明确定义', '冰点转暖强信号', '一至两成', '更严规则优先']) assert.ok(gate.includes(text), text);
+  for (const text of ['周一开盘前的单位净值为固定基准', '当周累计亏损达到5%', '盘前明确定义', '冰点转暖强信号', '一至两成', '更严规则优先']) assert.ok(gate.includes(text), text);
   assert.ok(home.includes('切换新开仓预算0'));
 });
 
@@ -90,21 +90,24 @@ test('monthly caution is separate from account and recession drawdown stops', ()
   assert.match(source, /达到 15% 时直接执行红牌停手规则/);
 });
 
-test('all current handbook views unify weekly 5 percent high-water drawdown and historical doc keeps correction notice', () => {
+test('all current handbook views unify weekly 5 percent cumulative loss and historical doc keeps correction notice', () => {
   const framework = read('framework-model/index.html');
-  const obsoleteWeekly = /不是周内高点回撤|周亏按周初权益|以周初权益为基准|以周初账户权益为基准|本周剩余时间停止新开仓|本周停止新开仓|周亏停开仓/;
+  const obsoleteWeekly = /周(?:内|单位净值|净值)?高点回撤|周初净值计入|当周最高单位净值|周亏按周初权益|以周初权益为基准|以周初账户权益为基准|本周剩余时间停止新开仓|本周停止新开仓|周亏停开仓/;
   for (const [name, content] of [['handbook/index.html', home], ['handbook/life-strategy/index.html', page], ['handbook/framework-model/index.html', framework]]) {
     assert.doesNotMatch(content, obsoleteWeekly, name);
+    assert.match(content, /周一开盘前的单位净值为固定基准/, name);
   }
+  assert.match(page, /1 − 当前单位净值 ÷ 周初单位净值/);
+  assert.match(read('life-strategy/source.html'), /data-weekly-risk-correction/);
   const weather = home.slice(home.indexOf('id="weather-budget-1120"'), home.indexOf('id="mode-budget-limits"'));
-  for (const phrase of ['扣除交易费用、剔除出入金影响的单位净值', '周初净值计入当周高点', '当周高点回撤达到5%', '暂停本周常规试错与计划外新开仓', '盘前明确定义的冰点转暖强信号', '1–2成', '其他更严风控优先']) {
+  for (const phrase of ['扣除交易费用、剔除出入金影响的单位净值', '周一开盘前的单位净值为固定基准', '当周累计亏损达到5%', '暂停本周常规试错与计划外新开仓', '盘前明确定义的冰点转暖强信号', '1–2成', '其他更严风控优先']) {
     assert.ok(weather.includes(phrase), phrase);
   }
   const doc = read('docs/2026-11-22-signal-logic-notion.md');
   assert.match(doc, /更正旁注（2026-11-29）/);
-  assert.match(doc, /当周单位净值高点回撤达到5%/);
+  assert.match(doc, /当周累计亏损达到5%/);
   assert.match(doc, /冰点转暖强信号/);
-  assert.match(doc, /周初净值计入当周高点/);
+  assert.match(doc, /周一开盘前的单位净值为固定基准/);
   assert.ok(doc.indexOf('更正旁注（2026-11-29）') < doc.indexOf('周亏仍以周初权益为基准'));
   assert.match(doc, /周亏仍以周初权益为基准，达到5%后本周停止新开仓、预算为0/);
 });
