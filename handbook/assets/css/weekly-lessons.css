@@ -32,8 +32,7 @@
 #mainline-rhythm { line-height: 1.8; }
 #mainline-rhythm .weekly-wave-steps { grid-template-columns: 1fr; gap: 14px; }
 #mainline-rhythm .weekly-wave-steps li { border-top: 1px solid var(--line); }
-#mainline-rhythm .weekly-wave-steps h4 { margin-bottom: 4px; color: #17634f; font-size: 17px; }
-#mainline-rhythm .weekly-wave-steps li:nth-child(3) h4 { color: #98273b; }
+#mainline-rhythm .weekly-wave-steps h4 { margin-bottom: 4px; color: #17634f; font-size: 17px; text-wrap: balance; }
 #mainline-rhythm > h4 { margin: 24px 0 8px; font-size: 19px; }
 #mainline-rhythm h5 { margin: 0 0 6px; font-size: 16px; }
 #mainline-rhythm .essence-paths { margin-top: 16px; }

@@ -37,7 +37,9 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace(/<article><small>主线二 \/ [\s\S]*?<\/article>/,'')
    .replace(/<p\b[^>]*>(?:(?!<\/p>)[^\n])*?href="#core-dip-buying"[^\n]*?<\/p>/g,'');
  assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(baseline),'old rules, examples and history remain unchanged');
- assert.equal((rhythm.match(/<li>/g)||[]).length,4);
+ assert.equal((rhythm.match(/<li>/g)||[]).length,5);
+ assert.deepEqual([...rhythm.matchAll(/<li>\s*<h4>\d+\s+([^<]+)<\/h4>/g)].map(m=>m[1]),
+   ['前期：启动＋高潮','前中期：高潮＋分化','中期：分化＋分歧→回流','中后期：分歧→回流＋分歧延续','后期：轮动分歧接回流']);
  for(const text of ['首次放量开板','回封失败不接','不等尾盘','没有二阶段补涨龙','退潮就停止接回','龙头抱团为主，题材轮动为辅','没有参与这次启动','2026-12-07_2026-12-11/#theme-cycle']) assert.ok(rhythm.includes(text),text);
  const source=fs.readFileSync(path.join(root,'handbook/docs/2026-12-06-weekly-execution-essence.md'),'utf8');
  assert.ok(source.includes('本人本次原话'));assert.ok(source.includes('50/30/15/5'));assert.ok(source.includes('不是所有核心回流都应卖'));
