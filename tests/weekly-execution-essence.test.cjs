@@ -15,7 +15,7 @@ test('continuation separates failed breadth, reversal and defensive exits in bot
  assert.ok(start > 0);
  const decision = map.slice(start);
  assert.deepEqual([...decision.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]), ['没等到回流','回流后又失守','大主线后期']);
- for (const text of ['停止按连板加速预期新增','优先退出可卖仓位','已卖清就不买回','不等第三天','不是买点','#mainline-continuation','#repair-context']) assert.ok(decision.includes(text),text);
+ for (const text of ['停止按连板加速预期新增','优先退出可卖仓位','公认核心跌停或出现深水信号','清仓，放弃龙头尾段做 T','已卖清就不买回','不等第三天','不是买点','#mainline-continuation','#repair-context']) assert.ok(decision.includes(text),text);
 });
 
 test('full handbook separates leader reseal, core dip and passive repair exits',()=>{
@@ -47,7 +47,7 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace(/<p\b[^>]*>(?:(?!<\/p>)[^\n])*?href="#core-dip-buying"[^\n]*?<\/p>/g,'');
  assert.equal(unchanged(html.replace(match[0],'').replace(rhythm,'').replaceAll(link,'')),unchanged(baseline),'old rules, examples and history remain unchanged');
  assert.equal((rhythm.match(/<li>/g)||[]).length,5);
- assert.match(rhythm,/05　后期：[\s\S]*一个公认核心跌停，放弃尾段做 T.*已清仓.*可卖部分.*同一风险来源.*2026-12-14_2026-12-18\/#exit-clock/);
+ assert.match(rhythm,/05　后期：[\s\S]*一个公认核心跌停或出现深水信号，就清仓，放弃龙头尾段做 T.*已清仓.*可卖部分.*同一风险来源.*2026-12-14_2026-12-18\/#exit-clock/);
  assert.ok(html.includes('href="#late-mainline-exit"'));
  assert.deepEqual([...rhythm.matchAll(/<li>\s*<h4>\d+\s+([^<]+)<\/h4>/g)].map(m=>m[1]),
    ['前期：启动＋高潮','前中期：高潮＋分化','中期：分化＋分歧→回流','中后期：分歧→回流＋分歧延续','后期：轮动分歧接回流']);
