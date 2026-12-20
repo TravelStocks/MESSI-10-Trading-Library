@@ -9,6 +9,17 @@ test('the premarket map covers six situations and preserves the weekly case refe
  for (const rule of ['越后期越只做龙头，退潮不接回','竞争未决不做','仍属主升再加速','横住没跌不算启动','空仓观望']) assert.ok(map.includes(rule), rule);
 });
 
+test('the six grade rows keep an ungraded combination and distinguish weak markets from rotation', () => {
+ const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
+ const table = map.match(/<table id="theme-levels"[\s\S]*?<\/table>/)[0];
+ const rows = [...table.matchAll(/<tr><td>([^<]+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)];
+ assert.deepEqual(rows.map(row=>row.slice(1)), [
+  ['强','强','大主线'], ['强','中','中大主线'], ['中','强','中主线'],
+  ['中','中','中小主线'], ['中','弱','小主线'], ['弱','任意','无主线，空仓等待']
+ ]);
+ for (const rule of ['天时强、地利弱，暂未定级','天时不再弱时观察','主线级别不直接决定仓位','不为等翻红而撤掉保护','#wangxin-exit','#wangxin-ledger']) assert.ok(map.includes(rule),rule);
+});
+
 test('continuation separates failed breadth, reversal and defensive exits in both editions', () => {
  const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
  const start = map.indexOf('id="mainline-continuation"');

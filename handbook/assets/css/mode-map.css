@@ -64,6 +64,68 @@
 #mode-map th strong { display: block; margin-top: 2px; color: #086751; }
 #mode-map tr:last-child th strong { color: #ad351b; }
 #mode-map td div { margin-top: 5px; }
+#theme-grade, #grade-signals, #grade-modes {
+  scroll-margin-top: calc(var(--header-height, 62px) + 66px);
+}
+#theme-grade {
+  container: grade / inline-size;
+  margin: 20px 0 26px;
+  color: #354b5c;
+}
+#mode-map h4 {
+  margin: 0 0 10px;
+  color: #17232e;
+  font-size: 18px;
+  line-height: 1.5;
+}
+#theme-grade .grade-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 18px 28px;
+}
+#theme-grade :is(p, dl, dd) { max-width: none; margin: 0; color: inherit; font: inherit; }
+#theme-grade strong { color: #182e40; }
+#theme-grade .grade-note { margin-top: 10px; font-size: 14px; color: #516476; }
+#theme-grade dl > div {
+  display: grid;
+  grid-template-columns: 3.6em 1fr;
+  gap: 8px;
+  padding: 9px 0;
+  border-top: 1px solid var(--map-line);
+}
+#theme-grade dt { font-weight: 700; color: #096953; }
+#theme-grade .grade-actions { grid-template-columns: 1fr 1fr; margin: 17px 0; }
+#theme-grade .grade-actions p { border-top: 1px solid var(--map-line); padding-top: 10px; }
+#theme-grade .grade-actions strong { display: block; margin-bottom: 3px; }
+#theme-grade details { border-block: 1px solid var(--map-line); padding: 10px 0; }
+#theme-grade summary { cursor: pointer; font-weight: 700; color: #12674f; }
+#theme-grade details p { margin: 8px 0; }
+#theme-grade .grade-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; }
+#grade-modes { border-top: 2px solid #12674f; padding-top: 14px; }
+#grade-modes h4 { margin: 0; }
+@container grade (max-width: 760px) {
+  #theme-grade .grade-grid { grid-template-columns: 1fr; }
+}
+@container grade (max-width: 360px) {
+  #theme-grade dl > div { grid-template-columns: 1fr; gap: 2px; }
+}
+#mode-map #theme-levels { display: table; table-layout: fixed; margin: 0; border: 1px solid var(--map-line); }
+#theme-levels thead { display: table-header-group; position: static; clip: auto; height: auto; width: auto; overflow: visible; }
+#mode-map #theme-levels tbody { display: table-row-group; }
+#mode-map #theme-levels tr { display: table-row; }
+#mode-map #theme-levels :is(th,td) {
+  display: table-cell;
+  width: auto;
+  min-width: 0;
+  vertical-align: middle;
+  text-align: center;
+  padding: 9px 3px;
+  color: #243d52;
+  font-size: 15px;
+}
+#mode-map #theme-levels th { font-size: 14px; font-weight: 700; background: #f3f6f9; }
+#mode-map #theme-levels :is(th,td):last-child { width: 52%; font-weight: 700; }
+#mode-map #theme-levels tr:last-child td { color: #8d4111; background: #fff3db; font-weight: 700; }
 #peer-pk {
   container: peer / inline-size;
   margin: 24px 0;

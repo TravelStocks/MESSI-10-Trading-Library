@@ -3,6 +3,7 @@
   if (!section) return;
 
   const review = 'https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-07_2026-12-11/';
+  const week = 'https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-14_2026-12-18/';
   const rows = [
     ['大主线 · 启动与续强', '主线二之三',
       '龙头封一字买不到，先看资金有没有流向主板核心和弹性核心。只等主动走强的核心回踩企稳、有力拉回；跟着板块被动反弹的不接。',
@@ -16,11 +17,11 @@
     ['中小主线 · 回封与反包', '主线一 / 主线二',
       '连板未断，一字后的分歧回封看主线一。原龙头断板后重新带队，按主线二另核反包。题材在连板途中二次发酵，仍属主升再加速。',
       [['md-cases', '中主线四组对照'], ['md-reacceleration', '传智二次加速'], ['mf-reseal', '闽发五板回封'], ['reclaim', '反包对照']]],
-    ['无主线 · 轮动或防御抱团', '主线二',
-      '先看大盘是否止跌，确认已不在下跌波段。题材有新预期，找有资金记忆的老龙；防御抱团，看能独立走强的抱团龙。等平台突破或断板反包，横住没跌不算启动。',
+    ['无主线 · 企稳后轮动或防御抱团', '主线二',
+      '仅在大盘止跌、天时不再弱时观察。题材有新预期，找有资金记忆的老龙；防御抱团，看能独立走强的抱团龙。等平台突破或断板反包，横住没跌不算启动。',
       [['dongfang-turns', '东方海洋双拐点'], ['kelai-review', '克来反抽对照']]],
-    ['天时、地利都极弱', '空仓观望',
-      '指数和情绪都弱，题材也没有承接，就不新开仓。已有仓位按退出预案处理，等环境企稳后再判断。不因一只票逆势上涨就提前恢复交易。',
+    ['天时弱 · 不论地利', '空仓观望',
+      '不新开仓。已有仓位按退出预案处理，等环境企稳后再判断。不因一只票逆势上涨就提前恢复交易。',
       [['cs-1211', '退潮信号复盘']]]
   ];
 
@@ -29,13 +30,67 @@
   section.setAttribute('aria-labelledby', heading.id);
   const meta = document.createElement('div');
   meta.className = 'map-meta';
-  meta.innerHTML = '<span>盘前选择 · 四种环境，六种情形</span>' +
-    '<a href="' + review + '#mode-map" target="_blank" rel="noopener">周复盘原文 ↗</a>';
+  meta.innerHTML = '<span>盘前选择 · 先分级，再选模式</span>' +
+    '<a href="#grade-modes">查看六种交易情形 ↓</a>';
   section.prepend(meta);
   const lead = document.createElement('p');
-  lead.innerHTML = '<strong>先判断市场给了什么机会，再选模式。</strong>同样是龙头封一字，大主线前期看核心有没有承接，中小主线等龙头自己开板回封。没有主线，先分清是企稳轮动，还是下跌途中的反抽。';
+  lead.innerHTML = '<strong>大盘有没有一起走强？分歧时，是一只票在拉，还是整个题材有人接？</strong>前者决定主线预期，后者决定这次回流能不能延续。';
+  section.append(lead);
+  section.insertAdjacentHTML('beforeend', `
+    <div id="theme-grade" role="region" aria-labelledby="grade-signals">
+      <div class="grade-grid">
+        <div>
+          <h4 id="grade-signals">主线级别速查表</h4>
+          <table id="theme-levels" aria-labelledby="grade-signals">
+            <thead><tr><th scope="col">天时</th><th scope="col">地利</th><th scope="col">主线级别</th></tr></thead>
+            <tbody>
+              <tr><td>强</td><td>强</td><td>大主线</td></tr>
+              <tr><td>强</td><td>中</td><td>中大主线</td></tr>
+              <tr><td>中</td><td>强</td><td>中主线</td></tr>
+              <tr><td>中</td><td>中</td><td>中小主线</td></tr>
+              <tr><td>中</td><td>弱</td><td>小主线</td></tr>
+              <tr><td>弱</td><td>任意</td><td>无主线，空仓等待</td></tr>
+            </tbody>
+          </table>
+          <p class="grade-note"><strong>天时</strong>看大盘、量能、情绪和监管压力。<strong>地利</strong>看题材强度、容量和持续性。天时强、地利弱，暂未定级。</p>
+        </div>
+        <div>
+          <h4>分歧之后，谁还在接力？</h4>
+          <dl>
+            <div><dt>大主线</dt><dd><strong>指数放量上行，板块成片修复。</strong>华为算力和机器人两轮大行情里，不只前排涨停，中军和多只容量股也一起走强。常见节奏是“强强弱强”。</dd></div>
+            <div><dt>中主线</dt><dd><strong>指数横盘，题材连续走强。</strong>对照时代万恒、克来机电和第 35 周的机器人：可能强弱交替，也可能一直不弱。连强两三天先列候选，分歧后再看梯队能否接上。</dd></div>
+            <div><dt>小主线</dt><dd><strong>强弱切换快，回流偏轮动。</strong>启动偏弱，高潮时迅速强化，分化、分歧后又回流，常见“强弱强弱”。中军和后排接不住，就不把一次高潮当成持续主升。</dd></div>
+          </dl>
+          <p class="grade-note"><strong>同样是“强强弱强”，中、大主线都可能走出来。</strong>比较指数放量、涨停覆盖面、中军表现和修复持续性。节奏不是固定天数，同一题材换一轮也要重判。</p>
+        </div>
+      </div>
+      <div class="grade-grid grade-actions">
+        <p><strong>模式和买点</strong>小主线聚焦明确的龙头，没机会就放弃。中主线核对唯一性和跟随。大主线才另看主动走强、有承接的非龙头核心。龙头等合格回封，核心只看低吸。</p>
+        <p><strong>仓位和卖点</strong>主线级别不直接决定仓位。先核天时、账户回撤和已有风险。主升分歧看回流；大主线后期，公认核心跌停或出现深水信号，清仓，放弃龙头尾段做 T。</p>
+      </div>
+      <details>
+        <summary>浙大网新卖点复盘：同伴回封，还要不要等？</summary>
+        <p><strong>09:49:03 航锦回封，09:49:34 我卖出浙大网新。</strong>当时常山仍弱，浙大自身的承接还不明确。10:11 后越过昨收是后来才看到的，不能反推卖出时已经确认修复。</p>
+        <p><strong>同伴继续走强、回踩有承接：</strong>在原退出条件未触发时，观察下一次冲高是否乏力。<strong>核心持续深水、反弹无人接：</strong>先保住退出机会，不为等翻红而撤掉保护。</p>
+        <div class="grade-links">
+          <a href="${week}#chip-rotation" target="_blank" rel="noopener">筹码逻辑 ↗</a>
+          <a href="${week}#wangxin-exit" target="_blank" rel="noopener">卖点回放 ↗</a>
+          <a href="${week}#wangxin-ledger" target="_blank" rel="noopener">盈亏核对 ↗</a>
+        </div>
+      </details>
+      <div class="grade-links">
+        <a href="${week}#theme-grade" target="_blank" rel="noopener">第 35 周 · 主线分级原文 ↗</a>
+        <a href="#mainline-continuation">回流失效与后期退出</a>
+      </div>
+    </div>
+    <div class="map-meta" id="grade-modes">
+      <h4>四种环境，六种交易情形</h4>
+      <a href="${review}#mode-map" target="_blank" rel="noopener">第 34 周 · 模式原文 ↗</a>
+    </div>`);
+  document.querySelector('#wv-place .wv-lead, #terrain-checks .worldview-pillar-title p')
+    ?.insertAdjacentHTML('beforeend', ' <a href="#theme-grade">天时 × 地利：主线级别速查表</a>');
   const table = document.createElement('table');
-  table.setAttribute('aria-labelledby', heading.id);
+  table.setAttribute('aria-labelledby', 'grade-modes');
   const body = table.createTBody();
   for (const [situation, mode, plan, cases] of rows) {
     const row = body.insertRow();
@@ -59,11 +114,10 @@
     }
     cell.append(links);
   }
-  section.append(lead, table);
+  section.append(table);
 
   // Both editions place this decision table after the five phases and the exit rule.
   const exitRule = document.querySelector('#mainline-rhythm > ol + p');
-  const week = 'https://travelstocks.github.io/weekly-monthly-quarterly-yearly-trading-review/2026-12-14_2026-12-18/';
   exitRule?.insertAdjacentHTML('afterend', `
     <div id="mainline-continuation" aria-labelledby="continuation-title">
       <h4 id="continuation-title">回流之后，谁还在接力？</h4>
