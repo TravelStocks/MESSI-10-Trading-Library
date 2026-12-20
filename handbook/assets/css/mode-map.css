@@ -64,6 +64,97 @@
 #mode-map th strong { display: block; margin-top: 2px; color: #086751; }
 #mode-map tr:last-child th strong { color: #ad351b; }
 #mode-map td div { margin-top: 5px; }
+#peer-pk {
+  container: peer / inline-size;
+  margin: 24px 0;
+  padding: 16px 0 0;
+  border-top: 2px solid #12674f;
+  color: #354b5c;
+  font-size: 15px;
+  line-height: 1.7;
+  scroll-margin-top: calc(var(--header-height, 62px) + 64px);
+}
+#peer-pk .pk-meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 14px;
+  color: #17634f;
+  font-size: 14px;
+}
+#peer-pk a, a.pk-link {
+  color: #075ead;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#peer-pk h4, #peer-pk h5 {
+  margin: 6px 0 10px;
+  color: #182834;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+#peer-pk p { max-width: none; margin: 8px 0; font: inherit; color: inherit; }
+#peer-pk strong { color: #172d3c; }
+#peer-pk .pk-rule { background: #eff7f5; border-left: 3px solid #09765f; padding: 10px 14px; }
+#peer-pk .pk-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; margin: 18px 0 6px; }
+#peer-pk .pk-example { min-width: 0; }
+#peer-pk h4 { max-width: none; text-wrap: balance; }
+#peer-pk h5 { font-size: 18px; margin: 0; }
+#peer-pk .pk-verdict { font-weight: 700; color: #155e52; margin: 2px 0 10px; }
+#peer-pk table {
+  display: table;
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  margin: 0 0 12px;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+}
+/* The compact handbook stacks other tables on phones. These four columns stay aligned. */
+#peer-pk thead {
+  display: table-header-group;
+  position: static;
+  width: auto;
+  height: auto;
+  clip: auto;
+  overflow: visible;
+}
+#peer-pk tbody { display: table-row-group; }
+#peer-pk tr { display: table-row; border: 0; }
+#peer-pk :is(th, td) {
+  display: table-cell;
+  width: auto;
+  border: 0;
+  border-bottom: 1px solid #d7e1e5;
+  padding: 9px 5px;
+  text-align: right;
+  background: transparent;
+  font: inherit;
+  white-space: nowrap;
+  color: #354b5c;
+}
+#peer-pk th:first-child { width: 27%; text-align: left; }
+#peer-pk thead th { background: #f4f6f8; font-weight: 700; }
+#peer-pk tbody tr:last-child > * { background: #fff3d9; font-weight: 700; }
+#peer-pk td.pk-up { color: #b62421; }
+#peer-pk td.pk-down { color: #067053; }
+#peer-pk .pk-source { font-size: 13px; color: #566976; }
+#peer-pk .pk-check { padding-top: 12px; border-top: 1px solid #d7e1e5; }
+@container peer (max-width: 830px) {
+  #peer-pk .pk-pair { grid-template-columns: minmax(0, 1fr); }
+  #peer-pk .pk-example + .pk-example { padding-top: 16px; border-top: 1px solid #d7e1e5; }
+}
+@container peer (max-width: 400px) {
+  #peer-pk h4 { font-size: 20px; }
+  #peer-pk table { font-size: 13px; }
+  #peer-pk :is(th, td) { padding: 6px 2px; }
+  #peer-pk th:first-child { width: 21%; }
+  #peer-pk th span { display: block; }
+}
 #mainline-continuation {
   margin: 22px 0;
   border-top: 2px solid #17634f;

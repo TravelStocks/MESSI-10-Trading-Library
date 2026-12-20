@@ -18,6 +18,16 @@ test('continuation separates failed breadth, reversal and defensive exits in bot
  for (const text of ['停止按连板加速预期新增','优先退出可卖仓位','公认核心跌停或出现深水信号','清仓，放弃龙头尾段做 T','已卖清就不买回','不等第三天','不是买点','#mainline-continuation','#repair-context']) assert.ok(decision.includes(text),text);
 });
 
+test('peer PK distinguishes an overnight result from a four-to-five opening split', () => {
+ const map = fs.readFileSync(path.join(root,'handbook/assets/js/mode-map.js'),'utf8');
+ assert.match(map, /#wv-people > \.wv-list, #worldview-pillars/);
+ assert.ok(map.includes('id="peer-pk"'));
+ assert.ok(map.includes('${week}#peer-pk'));
+ assert.match(map, /龙版传媒', '欢瑞世纪', '大晟文化'[\s\S]*?'09\/04', '\+0\.57%', '−6\.10%', '−9\.91%'/);
+ assert.match(map, /襄阳轴承', '赛福天', '多伦科技'[\s\S]*?'10\/28', '\+5\.93%', '−6\.97%', '−3\.55%'/);
+ for (const rule of ['三进四收盘分胜负，次日开盘验证','三只并列四板，四进五开盘才分胜负','对手追平，就回到未决','样本涨跌幅不是固定门槛','开盘差距也不是买点']) assert.ok(map.includes(rule),rule);
+});
+
 test('full handbook separates leader reseal, core dip and passive repair exits',()=>{
  const match=html.match(/<!-- weekly-execution-essence:start -->[\s\S]*?<!-- weekly-execution-essence:end -->\n/);assert.ok(match);
  const fragment=match[0];

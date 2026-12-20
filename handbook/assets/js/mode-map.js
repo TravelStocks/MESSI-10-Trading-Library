@@ -85,7 +85,7 @@
         <p><strong>先写谁该强、谁该跟。</strong>竞价和封单用来筛候选。同身位竞争未决，不押赢家；领先者能否封稳、板块能否接力，分开检查。</p>
         <p><strong>比预期强：</strong>前排和梯队一起走强，不因消息追高。<strong>符合预期：</strong>开板后有人接，同伴及时回流，按原计划观察。</p>
         <p><strong>不及预期：</strong>修复偏慢但仍有承接，暂停新增。<strong>严重不及预期：</strong>前排普遍丢掉溢价，最强的也回封无力，取消买入，按预案退出可卖仓位。</p>
-        <p>持有、加仓、卖清后重买，分别核对条件。后来的回封不能补成早盘加仓的理由，风控限制始终优先。<a href="${week}#news-plan">利好后的四档预案 ↗</a> · <a href="${week}#peer-pk">同身位竞争 ↗</a></p>
+        <p>持有、加仓、卖清后重买，分别核对条件。后来的回封不能补成早盘加仓的理由，风控限制始终优先。<a href="${week}#news-plan">利好后的四档预案 ↗</a> · <a href="#peer-pk">同身位 PK 对照</a></p>
       </details>
       <details>
         <summary>两个“三天”从哪天算？</summary>
@@ -97,4 +97,64 @@
         <a href="${week}#repair-context">浙大与常山：修复还是反抽 ↗</a>
       </p>
     </div>`);
+
+  // The compact edition stacks its pillars; the full edition needs both columns for the comparison.
+  const people = document.querySelector('#wv-people > .wv-list, #worldview-pillars');
+  if (!people) return;
+  const cases = [
+    {
+      title: '九月传媒', verdict: '三进四收盘分胜负，次日开盘验证',
+      names: ['龙版传媒', '欢瑞世纪', '大晟文化'],
+      opens: [
+        ['09/02', '+1.46%', '+9.94%', '+10.08%'],
+        ['09/03', '+1.01%', '+5.19%', '平开'],
+        ['09/04', '+0.57%', '−6.10%', '−9.91%']
+      ],
+      before: '9 月 3 日欢瑞高开最多，三只都触板。我在板上买欢瑞时，对手还没出局。收盘只有龙版封住四板。',
+      after: '9 月 4 日龙版接近平开，两只对手深水低开。开盘验证了前晚的结果，后来欢瑞反包也补不回断掉的连板。'
+    },
+    {
+      title: '十月机器人', verdict: '三只并列四板，四进五开盘才分胜负',
+      names: ['襄阳轴承', '赛福天', '多伦科技'],
+      opens: [
+        ['10/26', '+7.26%', '+9.95%', '+9.95%'],
+        ['10/27', '+4.74%', '+10.01%', '+10.06%'],
+        ['10/28', '+5.93%', '−6.97%', '−3.55%']
+      ],
+      before: '10 月 27 日襄阳换手追上两只涨停开盘的对手，三只都封住四板。我当天买襄阳，仍是在猜谁会赢。',
+      after: '10 月 28 日只有襄阳高开，两只对手同时低开，随后只有襄阳晋级五板。同一只股票，前一天买和这天买，依据不同。'
+    }
+  ];
+  const stages = ['二进三', '三进四', '四进五'];
+  const renderCase = ({ title, verdict, names, opens, before, after }) => `
+    <div class="pk-example">
+      <h5>${title}</h5>
+      <p class="pk-verdict">${verdict}</p>
+      <table aria-label="${title}开盘相对前收涨跌幅">
+        <thead><tr><th scope="col">节点</th>${names.map(name => `<th scope="col">${name}</th>`).join('')}</tr></thead>
+        <tbody>${opens.map(([date, ...rates], i) => `
+          <tr><th scope="row">${date} <span>${stages[i]}</span></th>${rates.map(rate =>
+            `<td class="${rate.startsWith('+') ? 'pk-up' : rate.startsWith('−') ? 'pk-down' : ''}">${rate}</td>`).join('')}</tr>`).join('')}
+        </tbody>
+      </table>
+      <p><strong>三进四：</strong>${before}</p>
+      <p><strong>四进五：</strong>${after}</p>
+    </div>`;
+  people.insertAdjacentHTML('afterend', `
+    <div id="peer-pk" role="region" aria-labelledby="peer-pk-title">
+      <div class="pk-meta"><b>人和 · 经典案例</b><a href="${week}#peer-pk" target="_blank" rel="noopener">第 35 周复盘原文 ↗</a></div>
+      <h4 id="peer-pk-title">同身位 PK：开盘差距明显，才算分出胜负</h4>
+      <p class="pk-rule"><strong>先上板只算领先，对手掉队才算胜出。</strong>一只平开或高开，其余明显低开，开盘后仍追不上，我才认定同身位 PK 有了结果。对手追平，就回到未决。</p>
+      <div class="pk-pair">${cases.map(renderCase).join('')}</div>
+      <p class="pk-source">2026 年开盘涨跌幅，均相对前收。节点标记当天争取的板数，只比较表内三只。样本涨跌幅不是固定门槛。</p>
+      <p class="pk-check"><strong>分出胜负，只确定看谁。</strong>还要看领先者能否主动封板、承受抛压，核心和中军有没有响应。孤立高标不能证明题材仍在主升，开盘差距也不是买点。</p>
+    </div>`);
+
+  const link = '<a class="pk-link" href="#peer-pk">同身位 PK：龙版传媒与襄阳轴承</a>';
+  document.querySelector('.worldview-people .worldview-signal-list section p')?.insertAdjacentHTML('beforeend', ' ' + link);
+  document.querySelector('#case-pk .handbook-note')?.insertAdjacentHTML('afterend',
+    `<p class="handbook-note"><strong>第 35 周补充：</strong>暂时炸板不算出局。看开盘是否明显拉开差距，对手能否追平。 ${link}</p>`);
+  document.querySelector('.case-directory a[href="#case-pk"]')?.insertAdjacentHTML('afterend',
+    '<a href="#peer-pk"><span>经典对照 · 同身位 PK</span><strong>龙版传媒与襄阳轴承：四进五的开盘差距</strong><i aria-hidden="true">↗</i></a>');
+  document.querySelector('#preorder-check .preorder-stop')?.insertAdjacentHTML('beforeend', ' ' + link);
 })();
