@@ -69,6 +69,15 @@ test('full handbook separates leader reseal, core dip and passive repair exits',
    .replace('周单位净值高点回撤','周累计亏损')
    .replaceAll('周回撤5%','周亏损5%');
  const unchanged=page=>withoutReturns(page)
+   // Only the dated training block and the labels that count it differ from the archived checklist.
+   .replace('leader-study.css?v=focus5','leader-study.css?v=front')
+   .replace('leader-study.js?v=20261225','leader-study.js')
+   .replaceAll('周复盘9项训练','周复盘4项训练')
+   .replace('已完成 0 / 24</output>','已完成 0 / 19</output>')
+   .replace(/<p class="study-intro">[^\n]*weekly-focus[^\n]*<\/p>/,'<p class="study-intro">前15项按《龙头信仰》读书提纲整理，后4项为11/23–11/27周复盘重点训练。每项都用真实案例检验：我能否说清当时的判断、依据，以及看错后怎么处理？</p>')
+   .replace('<div class="study-subhead"><h3>《龙头信仰》15项基础</h3></div>\n','')
+   .replace('id="leader-study-week-1127">重点训练','id="leader-study-week-1127">本周重点训练')
+   .replace(/<div class="study-subhead">\n<h3 id="leader-study-week-1225">[\s\S]*?<\/ol>\n/,'')
    .replace('<link href="./assets/css/mode-map.css" rel="stylesheet"/>\n<script defer src="./assets/js/mode-map.js"></script>\n','')
    .replaceAll('<a class="toc-link toc-sub" href="#mode-map">主线级别与交易模式</a>','')
    .replace('<section id="mode-map"><h3>主线级别与交易模式对照表</h3></section>\n','')
